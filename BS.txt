@@ -1,6 +1,7 @@
 #profile-title: Stteklo_Vpn | PRO 🏳
 #profile-update-interval: 6
-#support-url: 
+#support-url: https://t.me/free_vpn123456
+#profile-web-page-url: https://steklo-vpn-official-store.apruxdomain.store/
 #announce: Перед использованием нажмите 🔃 А затем на значек спидометра и выберети сервер с минимальным числом
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
