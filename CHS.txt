@@ -1,0 +1,14 @@
+#profile-title: Stteklo_Vpn | Platinum 🏴
+#profile-update-interval: 6
+#support-url: 
+#announce: Перед использованием нажмите 🔃 А затем на значек спидометра и выберети сервер с минимальным числом
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+
+vless://6570dab9-b4e3-4841-8a8c-58faac070128@141.0.187.220:11443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=141.0.187.220&fp=firefox&pbk=GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE&sid=26ca0f0ba115925d&type=tcp&headerType=none#🇪🇪 Эстония | обычн
+vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@153.52.84.118:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=mother-earth.fyi&fp=ios&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=tcp&headerType=none#🇫🇷 Франция | обычн
+vless://1fb67fa2-19c1-4dc8-9761-3f09d63e3a4a@179.255.186.93:2053?encryption=none&security=reality&sni=cdn.bobrui.ca&fp=firefox&pbk=XwaezAKw_APVi8TnZZK5awWzIQolSuXU_lChaXdY1yQ&sid=fa4d4384c8965775&type=xhttp&mode=stream-up&host=cdn.bobrui.ca&path=%2Fx2053route&extra=%7B%22scMaxEachPostBytes%22%3A1000000.0%2C%22xPaddingBytes%22%3A%221000-5000%22%7D#🇩🇪 Германия | обычн
+vless://9de48e62-d466-4db8-80ad-f5ee10d9db74@45.15.152.197:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=az-fi-01-nok2dy4p.farmerly.cc&fp=firefox&pbk=97CMGywXeHWMpnvLx59xcg6Pqb4_ZN7aqPyeaek8D2U&sid=0aeec6de7d3d1a15&type=tcp&headerType=none#🇫🇮 Финляндия | обычн
+vless://8df59ae7-bf0b-42a4-90f1-824eb747a794@176.126.122.236:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=worldoftanks.eu&fp=firefox&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&type=tcp&headerType=none#🇺🇸 США | обычн
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@one.alpheratzz.org:8443?flow=xtls-rprx-vision&encryption=none&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&alpn=h2&fp=firefox&type=tcp&headerType=none#🇪🇪 Эстония | ютуб
+vless://09cf3270-bf1a-42fd-b70b-4b41a6ca25a3@nl1.jetservaki.fit:443?encryption=none&security=reality&sni=nl1.jetservaki.fit&fp=firefox&pbk=qYmjDdoe-W9e55-Rs6u_G4HCHMk31G_qj0t1Q4_BcUg&sid=884b938083b628d2&type=grpc&mode=gun&authority=&serviceName=grpc#🇳🇱 Нидерланды | ютуб
+vless://018cc321-b683-400c-84df-9f94fc14e44f@c3f5cb9e.fi23.h1clayd.shop:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=c3f5cb9e.fi23.h1clayd.shop&fp=firefox&pbk=IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4&sid=aaf5efcafe9a1b1e&type=tcp&headerType=none#🇺🇲 США | ютуб
