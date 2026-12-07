@@ -2,7 +2,7 @@
 #profile-update-interval: 6
 #support-url: https://t.me/free_vpn123456
 #profile-web-page-url: https://steklo-vpn-official-store.apruxdomain.store/
-#announce: @@free_vpn123456 !!!! Передд использованием нажмите 🔃 А затем на значек спидометра и выберети сервер с минимальным числом
+#announce: ТГК: @free_vpn123456 !!!! Передд использованием нажмите 🔃 А затем на значек спидометра и выберети сервер с минимальным числом
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 vless://41e8129a-1ed0-4902-ab2f-0c3f81419456@95.129.234.108:8443?encryption=none&security=tls&sni=linden-crest.cdn.cachefleet.com&fp=firefox&type=xhttp&mode=auto&host=fafeqdhlett2p5la6d.cdn.cachefleet.com&path=%2Fccxf5snr06b8xxb6#🇷🇦 LTE | БС 🎄
