@@ -5,9 +5,9 @@
 #announce: ТГК: @free_vpn123456 !!!! Передд использованием нажмите 🔃 А затем на значек спидометра и выберети сервер с минимальным числом
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-vless://3dbd2e43-dd29-40ba-aead-3ed188c8406c@tobsec.pro:443?encryption=none&security=tls&sni=tobsec.pro&alpn=http%2F1.1&fp=chrome&type=ws&host=tobsec.pro&path=%2Fvless-ws&headers=%7B%0A%20%20%22Host%22%3A%20%22tobsec.pro%22%0A%7D#Майоров
-vless://b992a31d-b5ed-4df9-ba75-628ee095fa37@179.253.81.232:443?flow=xtls-rprx-vision&encryption=none&security=tls&sni=tgemergency.avecenturio.com&alpn=http%2F1.1&fp=firefox&type=tcp&headerType=none#Майоров
-vless://5616efe6-28e9-445c-be5b-51c7e78d7d17@189.12.55.204:443?encryption=none&security=reality&sni=ee.paso-pay.com&fp=firefox&pbk=eGoh6ukLVC6liNJmu6sT5LpMRP4LIadY9QLWsEzRZFM&type=grpc&mode=gun&authoity=&serviceName=grpc-tunnel#🇪🇪 Эстония | БС 🎄
+vless://3dbd2e43-dd29-40ba-aead-3ed188c8406c@tobsec.pro:443?encryption=none&security=tls&sni=tobsec.pro&alpn=http%2F1.1&fp=chrome&type=ws&host=tobsec.pro&path=%2Fvless-ws&headers=%7B%0A%20%20%22Host%22%3A%20%22tobsec.pro%22%0A%7D#🇮🇱 Израиль | БС 🎄
+vless://b992a31d-b5ed-4df9-ba75-628ee095fa37@179.253.81.232:443?flow=xtls-rprx-vision&encryption=none&security=tls&sni=tgemergency.avecenturio.com&alpn=http%2F1.1&fp=firefox&type=tcp&headerType=none#🇪🇪 Эстония | БС 🎄
+vless://5616efe6-28e9-445c-be5b-51c7e78d7d17@189.12.55.204:443?encryption=none&security=reality&sni=ee.paso-pay.com&fp=firefox&pbk=eGoh6ukLVC6liNJmu6sT5LpMRP4LIadY9QLWsEzRZFM&type=grpc&mode=gun&authority=&serviceName=grpc-tunnel#🇪🇪 Эстония | БС 🎄
 vless://0be49dd6-c41e-0001-ab67-ed9c016e3267@81.177.219.2:443?encryption=none&security=tls&sni=bbrhmzjxidqzvbtorr.fcloudservices.site&alpn=h2%2C%20http%2F1.1&fp=firefox&type=tcp&headerType=none#🇳🇱 Нидерланды | БС 🎄
 hysteria2://31efe350-5dc4-0001-aa7b-d633100c52c8@45.152.113.35:443?security=tls&fm=%7B%7D&sni=svrwuvoncuaapgubkr.fcloudservices.site#🇫🇮 Финляндия | БС 🎄
 vless://d4d7e494-2459-0001-93b5-060d997554af@81.177.219.2:443?encryption=none&security=tls&sni=bbrhmzjxidqzvbtorr.fcloudservices.site&alpn=h2%2C%20http%2F1.1&fp=firefox&type=tcp&headerType=none#🇳🇱 Нидерланды | БС 🎄
