@@ -1,0 +1,2 @@
+#provider-id
+#hide-settings
