@@ -1,2 +1,2 @@
-#provider-id
-#hide-settings
+providerid: ТВОЙ_PROVIDER_ID
+hide-settings: 1
