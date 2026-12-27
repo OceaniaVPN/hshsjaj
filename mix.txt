@@ -1,3 +1,10 @@
+#profile-title: Steklo VPN Mix 💎
+#profile-update-interval: 6
+#support-url: https://t.me/free_vpn123456
+#profile-web-page-url: https://steklo-vpn-official-store.apruxdomain.store/
+#announce: ТГК: @free_vpn123456 Перед использованием нажмите 🔃 А затем на значек спидометра и выберети сервер с минимальным числом
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+
 vless://79413245-e238-41f3-a8e3-58f14a66e47a@45.198.0.91:443?encryption=none&type=grpc&security=reality&sni=dl.google.com&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4&fp=chrome&serviceName=grpc#🇵🇱 Польша¹
 vless://79413245-e238-41f3-a8e3-58f14a66e47a@130.78.31.161:443?encryption=none&type=grpc&security=reality&sni=dl.google.com&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4&fp=chrome&serviceName=grpc#🇵🇱 Польша²
 vless://79413245-e238-41f3-a8e3-58f14a66e47a@145.225.79.105:443?encryption=none&type=grpc&security=reality&sni=cdn.kingzab.online&pbk=HdJ8NiqlodlRkeQHDjlwo20svNHRac6yOjoEQEELUhc&fp=chrome&serviceName=grpc#🇳🇴 Норвегия
