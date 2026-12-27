@@ -1,0 +1,46 @@
+name: Sync mix.txt
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/sync-mix.yml"
+      - "scripts/update_mix.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mix-subscription-sync
+  cancel-in-progress: false
+
+jobs:
+  update-mix:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Download and extract URI lines
+        run: python scripts/update_mix.py
+
+      - name: Commit mix.txt when changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mix.txt
+          if git diff --cached --quiet; then
+            echo "mix.txt is already up to date."
+          else
+            git commit -m "Update mix.txt from subscription"
+            git push
+          fi
