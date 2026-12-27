@@ -18,3 +18,5 @@ vless://79413245-e238-41f3-a8e3-58f14a66e47a@2.27.14.26:443?encryption=none&type
 vless://79413245-e238-41f3-a8e3-58f14a66e47a@102.130.127.194:443?encryption=none&type=grpc&security=reality&sni=ad.oneitv.cfd&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4&fp=chrome&serviceName=grpc#🇿🇦 ЮАР
 
 vless://00000000-0000-0000-0000-000000000000@example.invalid:1?encryption=none#Белые списки ⬇️
+
+wdtt://212.102.102.175:56000:56001:9000:xcdsk2gs:F96BrG6ootg_ka9Nn8u_aMVhMST1XbPwTvvm2B_4CIk
