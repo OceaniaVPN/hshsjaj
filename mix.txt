@@ -102,7 +102,7 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@57.129.76.106:8443?flow=xtls-rprx-v
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.245:443?security=reality&sni=717252g.nl8.h1clayd.click&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&type=grpc&serviceName=204adda7e3da#🇳🇱 Нидерланды
 vless://2c6a3a26-6971-4011-8f09-3caa3338d775@185.244.163.19:443?flow=xtls-rprx-vision&security=reality&sni=assets-ss-4.worlds-aii-agents.com&fp=randomized&pbk=3aoFhS4h13tXzuhV71yIkBmMPe_MJEv-6qGgcTV07Tc&sid=1cbed99e4d3aec06#🇩🇪 Германия
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@15.204.108.116:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇺🇸 США
-vless://55bd4521-3f45-4749-9855-6f37d0140984@199.19.77.70:443?flow=xtls-rprx-vision&security=reality&sni=da1c91t.es2.hopnode.icu&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3#🇳🇬
+vless://55bd4521-3f45-4749-9855-6f37d0140984@199.19.77.70:443?flow=xtls-rprx-vision&security=reality&sni=da1c91t.es2.hopnode.icu&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3#🇳🇬 Нигерия
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.109.228.180:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇫🇷 Франция
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@95.155.131.43:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇳🇱 Нидерланды
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.160:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇨🇭 Швейцария
@@ -152,12 +152,12 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@50.3.39.7:52014?flow=xtls-rprx-visi
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.7:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇧🇷 Бразилия
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@50.3.39.34:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇺🇸 США
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@207.210.103.16:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇺🇸 США
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.13.7:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇵🇪
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.13.7:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇵🇪 Перу
 vless://d3ef4b75-1bd6-4e0f-9c85-f30acd846006@194.77.69.247:443?flow=xtls-rprx-vision&security=tls&sni=de11.hagrid-connected.com&fp=firefox#🇩🇪 Германия
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@109.66.98.241:443?security=reality&sni=09637fg.de31.lindqvist.icu&fp=firefox&pbk=jFoWXDHauJSQTLobEkhRrE5wzeM_W7xEHDdMyCG0nnU&sid=4b3401620f5a3ce6&type=grpc&serviceName=3be7160bb740#🇩🇪 Германия
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@46.105.222.155:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇫🇷 Франция
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@57.128.117.185:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇫🇷 Франция
-vless://55bd4521-3f45-4749-9855-6f37d0140984@109.66.98.32:443?flow=xtls-rprx-vision&security=reality&sni=da1c91t.es2.hopnode.icu&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3#🇳🇬
+vless://55bd4521-3f45-4749-9855-6f37d0140984@109.66.98.32:443?flow=xtls-rprx-vision&security=reality&sni=da1c91t.es2.hopnode.icu&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3#🇳🇬 Нигерия
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@91.134.35.25:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇫🇷 Франция
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@46.105.222.157:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇫🇷 Франция
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@46.105.222.153:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇫🇷 Франция
@@ -277,7 +277,7 @@ vless://d3ef4b75-1bd6-4e0f-9c85-f30acd846006@194.77.69.247:443?flow=xtls-rprx-vi
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@78.105.114.16:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇨🇴 Колумбия
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.2:443?security=reality&sni=fc82dfx.nl8.h1clayd.click&fp=firefox&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&type=xhttp&path=%2F0616f2d729aa&mode=auto#🇳🇱 Нидерланды
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.136:443?security=reality&sni=fc82dfx.nl8.h1clayd.click&fp=ios&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&type=xhttp&path=%2F0616f2d729aa&mode=auto&packetEncoding=xudp#🇳🇱 Нидерланды
-vless://55bd4521-3f45-4749-9855-6f37d0140984@109.66.98.32:443?security=reality&sni=ec5a2bg.es2.hopnode.icu&fp=firefox&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&sid=5bdc33e6167b1475&type=grpc&serviceName=fbff9296e4c2#🇳🇬
+vless://55bd4521-3f45-4749-9855-6f37d0140984@109.66.98.32:443?security=reality&sni=ec5a2bg.es2.hopnode.icu&fp=firefox&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&sid=5bdc33e6167b1475&type=grpc&serviceName=fbff9296e4c2#🇳🇬 Нигерия
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.139:443?security=reality&sni=fc82dfx.nl8.h1clayd.click&fp=firefox&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&type=xhttp&path=%2F0616f2d729aa&mode=auto#🇳🇱 Нидерланды
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.70.190:443?security=reality&sni=fc82dfx.nl8.h1clayd.click&fp=firefox&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&type=xhttp&path=%2F0616f2d729aa&mode=auto&packetEncoding=xudp#🇳🇱 Нидерланды
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.114.120.97:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&packetEncoding=xudp#🇬🇧 Великобритания
@@ -376,7 +376,7 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@167.17.69.214:52014?flow=xtls-rprx-
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@84.75.64.190:443?security=reality&sni=717252g.nl8.h1clayd.click&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&type=grpc&serviceName=204adda7e3da&mode=gun#🇳🇱 Нидерланды
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.110:443?security=reality&sni=717252g.nl8.h1clayd.click&fp=edge&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&type=grpc&serviceName=204adda7e3da&mode=gun&packetEncoding=xudp#🇳🇱 Нидерланды
 vless://f9f26b6f-f237-46f6-9eab-fc348c913f4f@64.188.91.137:36443?security=reality&sni=nlne57.skiki.pro&fp=firefox&pbk=DaC3Kt07WNn8M7WRvTGptRbC2O2XfsTavFOkv6rB3D8&sid=c8e26d0e14f37e82&type=grpc&serviceName=neth3grpc128590114c&mode=gun#🇳🇱 Нидерланды
-vless://55bd4521-3f45-4749-9855-6f37d0140984@109.66.98.32:443?security=reality&sni=ec5a2bg.es2.hopnode.icu&fp=firefox&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&sid=5bdc33e6167b1475&type=grpc&serviceName=fbff9296e4c2&mode=gun#🇳🇬
+vless://55bd4521-3f45-4749-9855-6f37d0140984@109.66.98.32:443?security=reality&sni=ec5a2bg.es2.hopnode.icu&fp=firefox&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&sid=5bdc33e6167b1475&type=grpc&serviceName=fbff9296e4c2&mode=gun#🇳🇬 Нигерия
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@169.197.141.191:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇺🇸 США
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.109.228.130:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇫🇷 Франция
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@82.24.145.151:443?security=reality&sni=bdc5a0t.lt3.h1clayd.click&fp=firefox&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3#🇱🇹 Литва
@@ -396,16 +396,16 @@ vless://06a3a1e6-5ab7-425c-8e25-15a7845dc59a@185.235.137.80:443?flow=xtls-rprx-v
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@188.208.48.7:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇺🇸 США
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@157.254.25.25:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇭🇰 Гонконг
 vless://004f2313-d484-48f6-9434-f8191d34a5bd@2.56.179.86:880?encryption=mlkem768x25519plus.native.0rtt.Jj83QW2a3F-Qxy1YVVjm63_xqdMtM1eeCBGwzSGVZVw&security=none#🇫🇮 Финляндия
-vless://a08a6704-b6c0-4893-bdf2-da13f935e58f@185.253.118.245:443?flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=firefox&pbk=kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw&sid=cd62f7ddf72a2dcc#🇸🇦
+vless://a08a6704-b6c0-4893-bdf2-da13f935e58f@185.253.118.245:443?flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=firefox&pbk=kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw&sid=cd62f7ddf72a2dcc#🇸🇦 Саудовская Аравия
 vless://590e6dd3-3f76-46fa-ace9-0026c8277703@185.206.250.90:443?security=tls&sni=rac.gosru.com&alpn=h2&fp=firefox&type=xhttp&host=rac.gosru.com&path=%2Fkazakhstan-2%2F&mode=stream-one&extra=%7B%22noSSEHeader%22%3Atrue%2C%22scMaxBufferedPosts%22%3A30%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scStreamUpServerSecs%22%3A%2220-80%22%2C%22xPaddingBytes%22%3A%2264-256%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2212-24%22%2C%22hKeepAlivePeriod%22%3A15%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConcurrency%22%3A1%7D%7D#🇰🇿 Казахстан
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@31.57.98.16:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇳🇬
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@31.57.98.16:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇳🇬 Нигерия
 vless://d18c7dfb-94c9-4caa-9d0d-da0e563a71ea@87.239.135.112:443?security=reality&sni=tel.free-run.club&fp=firefox&pbk=DpCRsmgaFW54dSpiAKYGnN6cNayu9prjZTYGAyiP_jo&sid=025f065c&type=grpc&serviceName=&mode=gun#🇵🇱 Польша
 vless://e5544327-834c-455a-9db5-2454c788fa17@217.60.55.103:443?flow=xtls-rprx-vision&security=reality&sni=mk1.static-s3.org&fp=firefox&pbk=m904i3ti1GCWnFAkmb67LqEktV0dOZtkkmaG3I14djU&sid=c2b6208fdd8c783d#🇲🇰 Северная Македония
-vless://55bd4521-3f45-4749-9855-6f37d0140984@84.75.64.134:443?flow=xtls-rprx-vision&security=reality&sni=da1c91t.es2.hopnode.icu&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3#🇳🇬
-vless://55bd4521-3f45-4749-9855-6f37d0140984@84.75.64.134:443?security=reality&sni=b99f90x.es2.hopnode.icu&fp=firefox&pbk=tr6X8GNw07O9IWZDjEMbpAtZADdxINCV4R_cQe2BlGQ&sid=dcbb9788acdda38b&type=xhttp&path=%2F1ea3c31d6df9&mode=auto#🇳🇬
-vless://55bd4521-3f45-4749-9855-6f37d0140984@84.75.64.134:443?security=reality&sni=ec5a2bg.es2.hopnode.icu&fp=firefox&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&sid=5bdc33e6167b1475&type=grpc&serviceName=fbff9296e4c2#🇳🇬
-vless://55bd4521-3f45-4749-9855-6f37d0140984@84.75.64.134:443?security=reality&sni=ec5a2bg.es2.hopnode.icu&fp=firefox&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&sid=5bdc33e6167b1475&type=grpc&serviceName=fbff9296e4c2&mode=gun#🇳🇬
-vless://0c2f6be2-2152-412f-8919-fb6d5ebecb33@38.54.2.249:443?flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=firefox&pbk=AZtOSag0TsRi6PqB5a8neLmsMZf2i9yRT-CsbTBI0HI&sid=77c67b671efb02c2#🇧🇭
+vless://55bd4521-3f45-4749-9855-6f37d0140984@84.75.64.134:443?flow=xtls-rprx-vision&security=reality&sni=da1c91t.es2.hopnode.icu&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3#🇳🇬 Нигерия
+vless://55bd4521-3f45-4749-9855-6f37d0140984@84.75.64.134:443?security=reality&sni=b99f90x.es2.hopnode.icu&fp=firefox&pbk=tr6X8GNw07O9IWZDjEMbpAtZADdxINCV4R_cQe2BlGQ&sid=dcbb9788acdda38b&type=xhttp&path=%2F1ea3c31d6df9&mode=auto#🇳🇬 Нигерия
+vless://55bd4521-3f45-4749-9855-6f37d0140984@84.75.64.134:443?security=reality&sni=ec5a2bg.es2.hopnode.icu&fp=firefox&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&sid=5bdc33e6167b1475&type=grpc&serviceName=fbff9296e4c2#🇳🇬 Нигерия
+vless://55bd4521-3f45-4749-9855-6f37d0140984@84.75.64.134:443?security=reality&sni=ec5a2bg.es2.hopnode.icu&fp=firefox&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&sid=5bdc33e6167b1475&type=grpc&serviceName=fbff9296e4c2&mode=gun#🇳🇬 Нигерия
+vless://0c2f6be2-2152-412f-8919-fb6d5ebecb33@38.54.2.249:443?flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=firefox&pbk=AZtOSag0TsRi6PqB5a8neLmsMZf2i9yRT-CsbTBI0HI&sid=77c67b671efb02c2#🇧🇭 Бахрейн
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@82.27.77.198:443?security=reality&sni=76574ct.nl8.h1clayd.click&fp=firefox&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&sid=2ca59bdc5121f921#🇳🇱 Нидерланды
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@84.75.64.190:443?security=reality&sni=fc82dfx.nl8.h1clayd.click&fp=firefox&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&type=xhttp&path=%2F0616f2d729aa&mode=auto&packetEncoding=xudp#🇳🇱 Нидерланды
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@82.27.77.199:443?security=reality&sni=717252g.nl8.h1clayd.click&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&type=grpc&serviceName=204adda7e3da#🇳🇱 Нидерланды
@@ -454,7 +454,7 @@ vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.6.128:443?security=tls&sni=
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.169:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇺🇸 США
 vless://8bb9eb74-b75c-42a5-8679-eec47e8169ec@109.66.98.105:443?security=reality&sni=19636dx.pl15.hollins.pics&fp=ios&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&sid=466cbc3ae8aac71c&type=xhttp&path=%2Fb8781628721c&mode=auto#🇵🇱 Польша
 vless://495b36e0-5743-4223-bf64-c910c5d41a45@95.174.68.18:443?flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=firefox&pbk=xTLGeZ8bGEyKrtZayhufEZL3jnmmD6XQTkjL7A3TiGs&sid=c074ddac9d44e25d#🇦🇪 ОАЭ
-vless://55bd4521-3f45-4749-9855-6f37d0140984@199.19.77.70:443?security=reality&sni=ec5a2bg.es2.hopnode.icu&fp=firefox&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&sid=5bdc33e6167b1475&type=grpc&serviceName=fbff9296e4c2&mode=gun#🇳🇬
+vless://55bd4521-3f45-4749-9855-6f37d0140984@199.19.77.70:443?security=reality&sni=ec5a2bg.es2.hopnode.icu&fp=firefox&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&sid=5bdc33e6167b1475&type=grpc&serviceName=fbff9296e4c2&mode=gun#🇳🇬 Нигерия
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@82.41.188.91:443?security=reality&sni=b555a3t.de17.dunmore.icu&fp=firefox&pbk=IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA&sid=d27691e9594ce748#🇩🇪 Германия
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@109.66.98.241:443?security=reality&sni=09637fg.de31.lindqvist.icu&fp=firefox&pbk=jFoWXDHauJSQTLobEkhRrE5wzeM_W7xEHDdMyCG0nnU&sid=4b3401620f5a3ce6&type=grpc&serviceName=3be7160bb740&mode=gun&packetEncoding=xudp#🇩🇪 Германия
 vless://55bd4521-3f45-4749-9855-6f37d0140984@83.171.241.164:443?flow=xtls-rprx-vision&security=reality&sni=da1c91t.es2.hopnode.icu&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3#🇪🇸 Испания
@@ -465,7 +465,7 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.242.31.142:52014?flow=xtls-rprx
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.91.100.222:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇺🇸 США
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.242.31.124:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&packetEncoding=xudp#🇩🇪 Германия
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.107.226.242:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&packetEncoding=xudp#🇺🇸 США
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.13.16:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇵🇪
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.13.16:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇵🇪 Перу
 vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.7.8:443?security=tls&sni=bc28780a.ferrin.uk&alpn=h2&fp=firefox&type=xhttp&host=bc28780a.ferrin.uk&path=%2Ffi&mode=stream-one#🇫🇮 Финляндия
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.240:443?security=reality&sni=e60833x.nl7.h1clayd.click&fp=ios&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&sid=2d2598d60447a967&type=xhttp&path=%2Fd20896a4ce30&mode=auto#🇳🇱 Нидерланды
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?flow=xtls-rprx-vision-udp443&security=reality&sni=fuck.rkn&fp=firefox&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&sid=01#🇳🇱 Нидерланды
@@ -505,7 +505,7 @@ vless://bec1ae7f-b329-4eec-98d2-7b53f36c1d4a@107.181.155.13:8443?encryption=mlke
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.116.173.7:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇺🇸 США
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.116.173.16:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇺🇸 США
 vless://347538df-ce1a-4e17-9229-cc487a7a5161@177.3.211.12:7443?flow=xtls-rprx-vision&security=reality&sni=twitch.tv&fp=firefox&pbk=kzhPwgKmXTIwn9kd3tMnqYnfUAVGmybuXgkRFktcrjE&sid=2eed55aa231b90bd#🇮🇹 Италия
-vless://7580c96e-6597-431b-97ae-6fd9e165c2c4@38.54.116.85:443?flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=firefox&pbk=MwvejApw98risDNwqhXXIR9_REWhoHaAVv9RoLr5s2w&sid=352359a4d52e0dd0#🇴🇲
+vless://7580c96e-6597-431b-97ae-6fd9e165c2c4@38.54.116.85:443?flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=firefox&pbk=MwvejApw98risDNwqhXXIR9_REWhoHaAVv9RoLr5s2w&sid=352359a4d52e0dd0#🇴🇲 Оман
 vless://347538df-ce1a-4e17-9229-cc487a7a5161@177.3.211.22:7443?flow=xtls-rprx-vision&security=reality&sni=duckduckgo.com&fp=firefox&pbk=kzhPwgKmXTIwn9kd3tMnqYnfUAVGmybuXgkRFktcrjE&sid=2eed55aa231b90bd#🇬🇷 Греция
 vless://924bbd8e-09da-4e66-86fd-d7e0311d34db@31.77.201.21:20443?flow=xtls-rprx-vision&security=reality&sni=it.rawivpn.com&fp=firefox&pbk=TI-thw5OuTcaFZpWBTSNcvyx1dcwU0e5saZb9-uoeEc&sid=7c3e1c9c574c663c#🇮🇹 Италия
 vless://924bbd8e-09da-4e66-86fd-d7e0311d34db@78.17.171.192:20443?flow=xtls-rprx-vision&security=reality&sni=pl.rawivpn.com&fp=firefox&pbk=z296vFpgprPayDN_Kg1iqJVRcHwzuR_XEjxp7rVfTjg&sid=7c3e1c9c574c661c#🇵🇱 Польша
@@ -970,13 +970,13 @@ vless://a9039fe4-500a-4740-95fd-2e61eea1a559@31.59.65.192:443?flow=xtls-rprx-vis
 vless://a9039fe4-500a-4740-95fd-2e61eea1a559@31.59.83.195:443?flow=xtls-rprx-vision&security=reality&sni=mk11.static-s3.org&fp=firefox&pbk=bg9Y2Dkt2kZd8SL9VLqjhiRIw4qN4X4XoAWejqmf6SQ&sid=3998a4cbf794fb44#🇲🇰 Северная Македония
 vless://a9039fe4-500a-4740-95fd-2e61eea1a559@204.115.18.18:443?flow=xtls-rprx-vision&security=reality&sni=hk01.static-s3.org&fp=firefox&pbk=TDU0LUoG6X2eOPzvq6h7-PfYhX3cD3KoLcZtK9g7jU0&sid=f009662b662b7d47#🇭🇰 Гонконг
 vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@130.49.11.4:8443?security=reality&sni=download.nvidia.com&fp=firefox&pbk=skXBkyphBIt0TWVM0R5U3U-8UG0cuW00ONkaQpJ-OxU&type=grpc&serviceName=TunService&mode=gun#🇵🇱 Польша
-vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@157.22.19.7:8443?security=reality&sni=download.nvidia.com&fp=firefox&pbk=wcOBPSgoOKptWa9ZHpFpmbrPfLqobBNpCgLH88Ptjhk&type=grpc&serviceName=TunService&mode=gun#🇨🇳
+vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@157.22.19.7:8443?security=reality&sni=download.nvidia.com&fp=firefox&pbk=wcOBPSgoOKptWa9ZHpFpmbrPfLqobBNpCgLH88Ptjhk&type=grpc&serviceName=TunService&mode=gun#🇨🇳 Китай
 vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@88.218.44.9:8443?security=reality&sni=www.epson.com&fp=firefox&pbk=Rt2wltCWOxIroFggNWMudZDBJXls8DsF4icaWqxKDk8&type=grpc&serviceName=TunService&mode=gun#🇺🇸 США
 vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@130.49.10.9:8443?security=reality&sni=www.hp.com&fp=firefox&pbk=QzFNQqkvBnDKIyjXUHJQe9jruaw9G5AV44vDC-qvnlo&type=grpc&serviceName=TunService&mode=gun#🇩🇪 Германия
 vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@157.22.19.8:443?security=reality&sni=cdn.steamstatic.com&fp=firefox&pbk=3DYkxUg9fBA6cONioJOPrsklcMQEImEsurR6air4swo&type=xhttp&path=%2F&mode=auto#🇫🇷 Франция
 vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@130.49.11.4:443?security=reality&sni=download.nvidia.com&fp=firefox&pbk=skXBkyphBIt0TWVM0R5U3U-8UG0cuW00ONkaQpJ-OxU&type=xhttp&path=%2F&mode=auto#🇵🇱 Польша
 vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@130.49.10.9:443?security=reality&sni=www.hp.com&fp=firefox&pbk=QzFNQqkvBnDKIyjXUHJQe9jruaw9G5AV44vDC-qvnlo&type=xhttp&path=%2F&mode=auto#🇩🇪 Германия
-vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@157.22.19.7:443?security=reality&sni=download.nvidia.com&fp=firefox&pbk=wcOBPSgoOKptWa9ZHpFpmbrPfLqobBNpCgLH88Ptjhk&type=xhttp&path=%2F&mode=auto#🇨🇳
+vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@157.22.19.7:443?security=reality&sni=download.nvidia.com&fp=firefox&pbk=wcOBPSgoOKptWa9ZHpFpmbrPfLqobBNpCgLH88Ptjhk&type=xhttp&path=%2F&mode=auto#🇨🇳 Китай
 vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@140.235.0.7:8443?security=reality&sni=download.nvidia.com&fp=firefox&pbk=JeVpfwIwteGa8xfysPJUzrbHgmOPyLGomRqyH8Pi7W0&type=grpc&serviceName=TunService&mode=gun#🇵🇰 Пакистан
 vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@88.218.44.9:443?security=reality&sni=www.epson.com&fp=firefox&pbk=Rt2wltCWOxIroFggNWMudZDBJXls8DsF4icaWqxKDk8&type=xhttp&path=%2F&mode=auto#🇺🇸 США
 vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@140.235.169.9:443?security=reality&sni=download.nvidia.com&fp=firefox&pbk=fCVnWVMTCS5fzMMTwk7EaBLlg4a2kAVDt2CG2jwobQ0&type=xhttp&path=%2F&mode=auto#🇺🇸 США
@@ -1003,7 +1003,7 @@ vless://bbcc5e0a-5813-4f1a-ae18-a93b91c295de@84.32.23.135:443?flow=xtls-rprx-vis
 vless://bbcc5e0a-5813-4f1a-ae18-a93b91c295de@45.133.73.234:443?flow=xtls-rprx-vision&security=tls&sni=loudarch.net#🇭🇰 Гонконг
 vless://bbcc5e0a-5813-4f1a-ae18-a93b91c295de@108.165.15.87:443?flow=xtls-rprx-vision&security=tls&sni=stunglacier.net#🇺🇸 США
 vless://bbcc5e0a-5813-4f1a-ae18-a93b91c295de@209.33.170.128:443?flow=xtls-rprx-vision&security=tls&sni=earthypearl.com#🇯🇵 Япония
-vless://bbcc5e0a-5813-4f1a-ae18-a93b91c295de@5.230.236.22:443?flow=xtls-rprx-vision&security=tls&sni=limemeadow.com#🇳🇬
+vless://bbcc5e0a-5813-4f1a-ae18-a93b91c295de@5.230.236.22:443?flow=xtls-rprx-vision&security=tls&sni=limemeadow.com#🇳🇬 Нигерия
 vless://841a2e45-035a-47db-ba13-caee5ef958ba@138.124.8.176:443?flow=xtls-rprx-vision&security=reality&sni=cloudfi1.tvss-911.com&fp=firefox&pbk=ljNsGJUPHe6Afz_sAK-ZuAxaN5RH5jqOv8HD_-lN9xs#🇫🇮 Финляндия
 vless://841a2e45-035a-47db-ba13-caee5ef958ba@213.165.57.103:443?flow=xtls-rprx-vision&security=reality&sni=cloudfi2.tvss-911.com&fp=firefox&pbk=F5pCTej0PzXbk2lAh8A3eUw6HOYjZ09onHvO-hILslc#🇫🇮 Финляндия
 vless://841a2e45-035a-47db-ba13-caee5ef958ba@138.124.17.146:443?flow=xtls-rprx-vision&security=reality&sni=cloudfi4.tvss-911.com&fp=firefox&pbk=adVZ3Nwn5JK61zRj45aCJXroga4UDYAHz-mJeKnriBY#🇫🇮 Финляндия
@@ -1084,7 +1084,7 @@ hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@117.18.125.227:33000?sni=hy0.ki
 hysteria2://NL2026hy@147.45.149.88:8443?obfs=salamander&obfs-password=SalamanderNL2026&sni=nl.nobelchat.ru#🇳🇱 Нидерланды
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@195.128.101.253:2443?sni=ka2.freeguard.org#🇩🇪 Германия
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@15.204.243.106:2443?sni=rs5.freeguard.org#🇺🇸 США
-hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@103.97.91.17:2443?sni=la.freeguard.org#🇳🇬
+hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@103.97.91.17:2443?sni=la.freeguard.org#🇳🇬 Нигерия
 hysteria2://f02a875a-844b-44ed-9052-fb122ad88473@74.0.60.46:443?sni=nld3.pink-service.ru#🇺🇸 США
 hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru#🇳🇱 Нидерланды
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@86.106.119.23:2443?sni=gr.freeguard.org#🇦🇹 Австрия
@@ -1126,7 +1126,7 @@ vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiOTMuMTc3LjExNS42OSIsInBvcnQiOiIxMTM3MSIs
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMjMuMTc1LjE0NS4yMSIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9#🇺🇸 США
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiNjcuMjIwLjczLjIxMSIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9#🇺🇸 США
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMzguNjQuMTM4LjEzOCIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9#🇺🇸 США
-vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMzEuNTcuOTguMTUiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=#🇳🇬
+vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMzEuNTcuOTguMTUiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=#🇳🇬 Нигерия
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiNTcuMTMxLjE1MS4xMjYiLCJwb3J0IjoiNDQ0MyIsImlkIjoiMzQ1NDJhN2ItYTRhMS00MjRiLWEyMDEtZjFhNDQyZWJiOTAzIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoiIn0=#🇩🇪 Германия
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMTc4LjgzLjIwOS4xNSIsInBvcnQiOiIxMTM3MSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==#🇨🇭 Швейцария
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMTc4LjgzLjIwOS4xMTQiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=#🇨🇭 Швейцария
@@ -1257,8 +1257,8 @@ vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMjAyLjUwLjI1My45NiIsInBvcnQiOiIxMTM3MSIs
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiNDUuNDMuMjA2LjQ0IiwicG9ydCI6IjEyNzAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=#🇺🇸 США
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMTc4LjgzLjExNC40MiIsInBvcnQiOiIxMTM3MSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==#🇸🇬 Сингапур
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMTc4LjgzLjExNC44NyIsInBvcnQiOiIxMTM3MSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==#🇸🇬 Сингапур
-vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiODIuNDcuMTMuMTciLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==#🇵🇪
-vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiODIuNDcuMTMuMTUiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=#🇵🇪
+vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiODIuNDcuMTMuMTciLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==#🇵🇪 Перу
+vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiODIuNDcuMTMuMTUiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=#🇵🇪 Перу
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiNzYuOS4xMDkuODAiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==#🇺🇸 США
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMTUxLjI0NC4yMTMuMzUiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==#🇧🇷 Бразилия
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMTUxLjI0NC4yMTMuMzMiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=#🇧🇷 Бразилия
@@ -1307,7 +1307,7 @@ vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMjA3LjIxMC4xMDMuMTciLCJwb3J0IjoiMTI3MCIs
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMjA3LjIxMC4xMDMuMTUiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=#🇺🇸 США
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMTY5LjE5Ny4xNDIuMjIiLCJwb3J0IjoiMTgwMDAiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImFpZCI6IjY0Iiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiIifQ==#🇺🇸 США
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMTY5LjE5Ny4xNDEuMTA2IiwicG9ydCI6IjEyNzAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=#🇺🇸 США
-vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiNzkuMTI3LjE3Ni42NSIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjoiZmlyZWZveCJ9#🇵🇪
+vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiNzkuMTI3LjE3Ni42NSIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjoiZmlyZWZveCJ9#🇵🇪 Перу
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMjMuOTUuMTY1LjIxIiwicG9ydCI6IjUyMDgwIiwiaWQiOiIyOTZjZTg5ZS0wM2M4LTQwZWQtYWNhMS03MzYwMDU4ODQ0NjAiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJodHRwIiwiaG9zdCI6IiIsInBhdGgiOiIvUVFxdW4tNzM3ODA1NDQzIiwidGxzIjoiIn0=#🇺🇸 США
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMjMuOTUuMTY1LjIxIiwicG9ydCI6IjMyMDgwIiwiaWQiOiIzODgyMGM3NC01ZTFlLTQ0ZjctYTViMy1iZmY3ZjdjNjYyODYiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJodHRwIiwiaG9zdCI6IiIsInBhdGgiOiIvUVFxdW4tNzM3ODA1NDQzIiwidGxzIjoiIn0=#🇺🇸 США
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiODkuNDAuMTY2LjE3IiwicG9ydCI6IjEyNzAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOiJmaXJlZm94In0=#🇦🇷 Аргентина
@@ -1723,7 +1723,7 @@ vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMzguNjQuMTM4LjIyNCIsInBvcnQiOiIxMjcwIiwi
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiNjcuMjIwLjg1LjE5OCIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjoiZmlyZWZveCJ9#🇺🇸 США
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiNzYuOS4xMDkuNTMiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6Im5vbmUiLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==#🇺🇸 США
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMTg1LjIxNS4xMzMuOCIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5Ijoibm9uZSIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9#🇺🇸 США
-vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMzEuNTcuOTguMTciLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==#🇳🇬
+vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMzEuNTcuOTguMTciLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==#🇳🇬 Нигерия
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMTcyLjk5LjE5MC4xMzciLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=#🇬🇧 Великобритания
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMjMuMTYyLjE1Mi4xOTEiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==#🇫🇷 Франция
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMzguMTA5LjIyOC41MyIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9#🇫🇷 Франция
@@ -1751,7 +1751,7 @@ vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMzguNjQuMTM4LjExOSIsInBvcnQiOiIxMjcwIiwi
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMzguODYuMTM1LjE1OSIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5Ijoibm9uZSIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9#🇺🇸 США
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMTUyLjIzMy4zLjMzIiwicG9ydCI6IjEyNzAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJub25lIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=#🇲🇾 Малайзия
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMTUxLjI0NC4xNC4xNyIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5Ijoibm9uZSIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9#🇲🇾 Малайзия
-vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMzEuNTcuOTguMTUiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJub25lIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=#🇳🇬
+vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMzEuNTcuOTguMTUiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJub25lIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=#🇳🇬 Нигерия
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMzguMTE0LjEyMC4yMTIiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6Im5vbmUiLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==#🇬🇧 Великобритания
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMTYyLjI1MS42MS41IiwicG9ydCI6IjEyNzAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJub25lIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=#🇺🇸 США
 vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiMTc4LjkzLjIxMi4xMDciLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6Im5vbmUiLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==#🇨🇦 Канада
@@ -1852,7 +1852,7 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.9:19999#🇺🇸 США
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.175.145.150:19999#🇺🇸 США
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@87.83.171.18:19999#🇭🇰 Гонконг
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@31.57.98.9:19999#🇳🇬
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@31.57.98.9:19999#🇳🇬 Нигерия
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.244.213.9:19999#🇧🇷 Бразилия
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.64.138.84:19999#🇺🇸 США
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.244.213.27:19999#🇧🇷 Бразилия
@@ -1893,7 +1893,7 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.181:443#🇬🇧 Великобритания
 ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@57.131.27.21:8388#🇮🇹 Италия
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@217.119.143.11:19999#🇵🇭 Филиппины
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@31.57.98.18:19999#🇳🇬
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@31.57.98.18:19999#🇳🇬 Нигерия
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.124.168.9:19999#🇸🇬 Сингапур
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.244.213.54:19999#🇧🇷 Бразилия
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@87.82.61.81:19999#🇬🇧 Великобритания
@@ -1933,7 +1933,7 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@15.204.106.165:19999#🇺🇸 США
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.88.61.58:19999#🇺🇸 США
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.244.14.18:19999#🇲🇾 Малайзия
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.47.13.9:19999#🇵🇪
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.47.13.9:19999#🇵🇪 Перу
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.92:19999#🇮🇹 Италия
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.134.35.25:19999#🇫🇷 Франция
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@46.105.222.157:19999#🇫🇷 Франция
@@ -2037,7 +2037,7 @@ ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.64.198:8119#🇨🇦 Канад�
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.101.42:19999#🇺🇸 США
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.48.98:19999#🇺🇸 США
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.63:19999#🇺🇸 США
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.47.13.18:19999#🇵🇪
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.47.13.18:19999#🇵🇪 Перу
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.49.106:19999#🇺🇸 США
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.176.197:19999#🇺🇸 США
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.100.224:19999#🇺🇸 США
