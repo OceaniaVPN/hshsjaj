@@ -5,11 +5,14 @@ from __future__ import annotations
 
 import base64
 import re
+import socket
 import sys
+import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
-from urllib.parse import unquote
+from urllib.parse import unquote, urlsplit
 
 MAIN_SOURCE_URL = "https://pozor.bond/sub/200a704d3e594c1ab2ef"
 WHITELIST_SOURCE_URL = "https://hub.mos.ru/rkp/subs/-/raw/main/wl"
@@ -34,11 +37,11 @@ WHITELIST_MARKER = (
 
 MAX_BYTES = 10 * 1024 * 1024
 
-SCHEMES = (
-    "vless", "vmess", "trojan", "ss", "ssr",
-    "hysteria", "hysteria2", "tuic", "wg", "wireguard", "amneziawg",
-    "socks", "socks5", "http", "https", "happ", "qwdtt", "wdtt",
-)
+# Only these URI protocols are allowed in the generated subscription.
+SCHEMES = ("vless", "hysteria2", "qwdtt")
+TCP_PROBE_SCHEMES = {"vless", "qwdtt"}
+TCP_TIMEOUT_SECONDS = 1.6
+TCP_MAX_WORKERS = 96
 URI_LINE = re.compile(
     r"^(?P<uri>(?:" + "|".join(map(re.escape, SCHEMES)) + r")://\S.*)$",
     re.IGNORECASE,
@@ -256,6 +259,70 @@ def merge_unique(groups: list[list[str]]) -> list[str]:
     return merged
 
 
+def tcp_endpoint(uri: str) -> tuple[str, int] | None:
+    """Return host/port for a TCP-capable URI; invalid endpoints are skipped."""
+    try:
+        parsed = urlsplit(uri)
+        host = parsed.hostname
+        port = parsed.port
+        if parsed.scheme.lower() not in TCP_PROBE_SCHEMES or not host or not port:
+            return None
+        return host, port
+    except ValueError:
+        return None
+
+
+def tcp_connect_latency(endpoint: tuple[str, int]) -> float | None:
+    """Measure TCP connection setup time in milliseconds."""
+    started = time.perf_counter()
+    try:
+        with socket.create_connection(endpoint, timeout=TCP_TIMEOUT_SECONDS):
+            return (time.perf_counter() - started) * 1000
+    except OSError:
+        return None
+
+
+def probe_and_order(uris: list[str]) -> tuple[list[str], int, int]:
+    """
+    Keep TCP-reachable VLESS/QWDT endpoints, fastest first.
+    Hysteria2 is UDP/QUIC, so retain it without pretending a TCP probe validates it.
+    """
+    hysteria2: list[tuple[int, str]] = []
+    endpoint_uris: dict[tuple[str, int], list[tuple[int, str]]] = {}
+    skipped_invalid = 0
+
+    for index, uri in enumerate(uris):
+        scheme = urlsplit(uri).scheme.lower()
+        if scheme == "hysteria2":
+            hysteria2.append((index, uri))
+            continue
+        endpoint = tcp_endpoint(uri)
+        if endpoint is None:
+            skipped_invalid += 1
+            continue
+        endpoint_uris.setdefault(endpoint, []).append((index, uri))
+
+    responsive: list[tuple[float, int, str]] = []
+    with ThreadPoolExecutor(max_workers=TCP_MAX_WORKERS) as executor:
+        futures = {
+            executor.submit(tcp_connect_latency, endpoint): endpoint
+            for endpoint in endpoint_uris
+        }
+        for future in as_completed(futures):
+            endpoint = futures[future]
+            latency = future.result()
+            if latency is None:
+                continue
+            for index, uri in endpoint_uris[endpoint]:
+                responsive.append((latency, index, uri))
+
+    responsive.sort(key=lambda item: (item[0], item[1]))
+    hysteria2.sort(key=lambda item: item[0])
+    ordered = [uri for _, _, uri in responsive]
+    ordered.extend(uri for _, uri in hysteria2)
+    return ordered, len(responsive), len(hysteria2)
+
+
 def profile_headers() -> list[str]:
     if not HEADER_TEMPLATE.exists():
         raise FileNotFoundError("CHS.txt is missing; cannot build profile headers.")
@@ -294,17 +361,26 @@ def main() -> int:
 
     # The main subscription and blacklist sources remain between the two markers.
     middle_uris = merge_unique([blacklist_uris, main_uris])
+    all_uri_groups = middle_uris + whitelist_uris
+    allowed_uris = merge_unique([all_uri_groups])
+    checked_uris, tcp_alive, hysteria2_kept = probe_and_order(allowed_uris)
+
+    # Keep section placement intact: blacklist/main group first, whitelist group second.
+    checked_middle, middle_tcp_alive, middle_hysteria2 = probe_and_order(middle_uris)
+    checked_whitelist, white_tcp_alive, white_hysteria2 = probe_and_order(whitelist_uris)
     lines = (
         profile_headers()
         + ["", BLACKLIST_MARKER, ""]
-        + middle_uris
+        + checked_middle
         + ["", WHITELIST_MARKER, ""]
-        + whitelist_uris
+        + checked_whitelist
     )
     OUTPUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(
-        f"Updated {OUTPUT}: {len(main_uris)} main, "
-        f"{len(blacklist_uris)} blacklist and {len(whitelist_uris)} whitelist URI(s)."
+        f"Updated {OUTPUT}: {len(checked_middle)} main/blacklist and "
+        f"{len(checked_whitelist)} whitelist URI(s); "
+        f"TCP-responsive VLESS/QWDT: {middle_tcp_alive + white_tcp_alive}, "
+        f"Hysteria2 kept without TCP validation: {middle_hysteria2 + white_hysteria2}."
     )
     return 0
 
