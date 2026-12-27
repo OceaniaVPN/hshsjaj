@@ -14,6 +14,15 @@ SOURCE_URL = "https://pozor.bond/sub/200a704d3e594c1ab2ef"
 OUTPUT = Path("mix.txt")
 HEADER_TEMPLATE = Path("CHS.txt")
 PROFILE_TITLE = "Steklo VPN Mix 💎"
+# Non-connectable VLESS placeholders used only as visual section separators in Happ.
+BLACKLIST_MARKER = (
+    "vless://00000000-0000-0000-0000-000000000000@example.invalid:1"
+    "?encryption=none#Черные списки ⬇️ (ВСЕГДА!!!)"
+)
+WHITELIST_MARKER = (
+    "vless://00000000-0000-0000-0000-000000000000@example.invalid:1"
+    "?encryption=none#Белые списки ⬇️"
+)
 MAX_BYTES = 10 * 1024 * 1024
 
 SCHEMES = (
@@ -113,7 +122,8 @@ def main() -> int:
         print("No supported URI lines found; mix.txt was not changed.", file=sys.stderr)
         return 1
 
-    content = "\n".join(profile_headers() + [""] + uris) + "\n"
+    lines = profile_headers() + ["", BLACKLIST_MARKER, ""] + uris + ["", WHITELIST_MARKER]
+    content = "\n".join(lines) + "\n"
     OUTPUT.write_text(content, encoding="utf-8")
     print(f"Updated {OUTPUT}: {len(uris)} unique URI(s) and profile headers.")
     return 0
