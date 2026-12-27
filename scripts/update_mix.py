@@ -4,15 +4,21 @@
 from __future__ import annotations
 
 import base64
+import json
+import os
 import re
+import shutil
 import socket
+import ssl
+import subprocess
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
-from urllib.parse import unquote, urlsplit
+from urllib.parse import parse_qsl, unquote, urlsplit
 
 MAIN_SOURCE_URL = "https://pozor.bond/sub/200a704d3e594c1ab2ef"
 WHITELIST_SOURCE_URL = "https://hub.mos.ru/rkp/subs/-/raw/main/wl"
@@ -39,9 +45,13 @@ MAX_BYTES = 10 * 1024 * 1024
 
 # Only these URI protocols are allowed in the generated subscription.
 SCHEMES = ("vless", "hysteria2", "qwdtt")
-TCP_PROBE_SCHEMES = {"vless", "qwdtt"}
-TCP_TIMEOUT_SECONDS = 1.6
-TCP_MAX_WORKERS = 96
+PROXY_GET_URL = "https://www.gstatic.com/generate_204"
+PROXY_GET_TIMEOUT_SECONDS = 6.0
+PROXY_START_TIMEOUT_SECONDS = 5.0
+PROXY_GET_BATCH_SIZE = 48
+PROXY_GET_MAX_WORKERS = 48
+QWDTT_CONNECT_TIMEOUT_SECONDS = 18.0
+QWDTT_SOCKS_PORT = 1080
 URI_LINE = re.compile(
     r"^(?P<uri>(?:" + "|".join(map(re.escape, SCHEMES)) + r")://\S.*)$",
     re.IGNORECASE,
@@ -187,9 +197,32 @@ def normalize_uri_name(uri: str) -> str:
     return f"{base}#{cleaned}" if cleaned else base
 
 
+def duplicate_key(uri: str) -> tuple:
+    """Canonical identity for a complete node key; display names and query order are ignored."""
+    try:
+        parsed = urlsplit(uri)
+        ignored_query_names = {"name", "remark", "remarks", "profile-title", "profile_title"}
+        query = tuple(sorted(
+            (key.lower(), value)
+            for key, value in parse_qsl(parsed.query, keep_blank_values=True)
+            if key.lower() not in ignored_query_names
+        ))
+        return (
+            parsed.scheme.lower(),
+            unquote(parsed.username or ""),
+            unquote(parsed.password or ""),
+            (parsed.hostname or "").lower(),
+            parsed.port,
+            unquote(parsed.path or ""),
+            query,
+        )
+    except ValueError:
+        return ("raw", uri.strip())
+
+
 def extract_uris(text: str) -> list[str]:
     found: list[str] = []
-    seen: set[str] = set()
+    seen: set[tuple] = set()
     for raw_line in text.splitlines():
         line = raw_line.strip().lstrip("\ufeff")
         if line.startswith("- "):
@@ -197,8 +230,9 @@ def extract_uris(text: str) -> list[str]:
         match = URI_LINE.match(line)
         if match:
             uri = normalize_uri_name(match.group("uri").strip())
-            if uri and uri not in seen:
-                seen.add(uri)
+            key = duplicate_key(uri)
+            if uri and key not in seen:
+                seen.add(key)
                 found.append(uri)
     return found
 
@@ -250,81 +284,497 @@ def fetch_source_uris(url: str) -> list[str]:
 
 def merge_unique(groups: list[list[str]]) -> list[str]:
     merged: list[str] = []
-    seen: set[str] = set()
+    seen: set[tuple] = set()
     for group in groups:
         for uri in group:
-            if uri not in seen:
-                seen.add(uri)
+            key = duplicate_key(uri)
+            if key not in seen:
+                seen.add(key)
                 merged.append(uri)
     return merged
 
 
-def tcp_endpoint(uri: str) -> tuple[str, int] | None:
-    """Return host/port for a TCP-capable URI; invalid endpoints are skipped."""
+def query_params(uri: str) -> dict[str, str]:
+    return dict(parse_qsl(urlsplit(uri).query, keep_blank_values=True))
+
+
+def truthy(value: str | None) -> bool:
+    return (value or "").strip().lower() in {"1", "true", "yes", "on"}
+
+
+def split_csv(value: str | None) -> list[str]:
+    return [part.strip() for part in (value or "").split(",") if part.strip()]
+
+
+def tls_settings(params: dict[str, str], server_name: str, reality: bool = False) -> dict:
+    tls: dict = {"enabled": True}
+    sni = params.get("sni") or params.get("serverName") or server_name
+    if sni:
+        tls["server_name"] = sni
+    if truthy(params.get("allowInsecure") or params.get("insecure")):
+        tls["insecure"] = True
+    alpn = split_csv(params.get("alpn"))
+    if alpn:
+        tls["alpn"] = alpn
+    fingerprint = params.get("fp") or params.get("fingerprint")
+    if fingerprint:
+        tls["utls"] = {"enabled": True, "fingerprint": fingerprint}
+    if reality:
+        public_key = params.get("pbk") or params.get("publicKey")
+        if not public_key:
+            raise ValueError("Reality VLESS URI has no public key")
+        tls["reality"] = {
+            "enabled": True,
+            "public_key": public_key,
+            "short_id": params.get("sid") or params.get("shortId") or "",
+        }
+    return tls
+
+
+def sing_box_outbound(uri: str, tag: str) -> dict:
+    """Convert supported VLESS/Hysteria2 share links to a sing-box outbound."""
+    parsed = urlsplit(uri)
+    scheme = parsed.scheme.lower()
+    host = parsed.hostname
+    port = parsed.port
+    params = query_params(uri)
+
+    if not host:
+        raise ValueError("Missing server host")
+
+    if scheme == "vless":
+        user_id = unquote(parsed.username or "")
+        if not user_id or not port:
+            raise ValueError("VLESS URI is missing UUID or port")
+        outbound: dict = {
+            "type": "vless",
+            "tag": tag,
+            "server": host,
+            "server_port": port,
+            "uuid": user_id,
+        }
+        flow = params.get("flow", "")
+        if flow:
+            if flow != "xtls-rprx-vision":
+                raise ValueError("Unsupported VLESS flow")
+            outbound["flow"] = flow
+        packet_encoding = params.get("packetEncoding") or params.get("packet_encoding")
+        if packet_encoding in {"xudp", "packetaddr"}:
+            outbound["packet_encoding"] = packet_encoding
+
+        security = (params.get("security") or "none").lower()
+        if security in {"tls", "reality"}:
+            outbound["tls"] = tls_settings(params, host, reality=security == "reality")
+        elif security not in {"none", ""}:
+            raise ValueError("Unsupported VLESS security mode")
+
+        transport_type = (params.get("type") or "tcp").lower()
+        path = params.get("path", "")
+        transport_host = params.get("host", "")
+        if transport_type in {"", "tcp", "raw"}:
+            pass
+        elif transport_type == "ws":
+            transport: dict = {"type": "ws"}
+            if path:
+                transport["path"] = path
+            if transport_host:
+                transport["headers"] = {"Host": transport_host}
+            outbound["transport"] = transport
+        elif transport_type in {"grpc", "gun"}:
+            service_name = params.get("serviceName") or params.get("service_name") or path.lstrip("/")
+            transport = {"type": "grpc"}
+            if service_name:
+                transport["service_name"] = service_name
+            outbound["transport"] = transport
+        elif transport_type in {"http", "h2"}:
+            transport = {"type": "http"}
+            if path:
+                transport["path"] = path
+            if transport_host:
+                transport["host"] = [part.strip() for part in transport_host.split(",") if part.strip()]
+            outbound["transport"] = transport
+        elif transport_type in {"httpupgrade", "http-upgrade"}:
+            transport = {"type": "httpupgrade"}
+            if path:
+                transport["path"] = path
+            if transport_host:
+                transport["host"] = transport_host
+            outbound["transport"] = transport
+        elif transport_type == "quic":
+            outbound["transport"] = {"type": "quic"}
+        else:
+            raise ValueError("Unsupported VLESS transport")
+        return outbound
+
+    if scheme == "hysteria2":
+        # In hysteria2 links the URI user-info is the authentication password.
+        password = unquote(parsed.username or parsed.password or "")
+        if not password or not port:
+            raise ValueError("Hysteria2 URI is missing password or port")
+        outbound = {
+            "type": "hysteria2",
+            "tag": tag,
+            "server": host,
+            "server_port": port,
+            "password": password,
+            "tls": tls_settings(params, host),
+        }
+        if not outbound["tls"].get("alpn"):
+            outbound["tls"]["alpn"] = ["h3"]
+        obfs_type = params.get("obfs", "")
+        if obfs_type:
+            obfs_password = params.get("obfs-password") or params.get("obfs_password")
+            if obfs_type == "salamander" and not obfs_password:
+                raise ValueError("Hysteria2 salamander obfuscation has no password")
+            outbound["obfs"] = {"type": obfs_type}
+            if obfs_password:
+                outbound["obfs"]["password"] = obfs_password
+        for key in ("up_mbps", "down_mbps"):
+            value = params.get(key) or params.get(key.replace("_", ""))
+            if value:
+                try:
+                    outbound[key] = int(value)
+                except ValueError:
+                    pass
+        if params.get("hop_interval"):
+            outbound["hop_interval"] = params["hop_interval"]
+        return outbound
+
+    raise ValueError("Unsupported proxy scheme")
+
+
+def find_binary(name: str) -> str | None:
+    env_name = name.upper().replace("-", "_") + "_BIN"
+    configured = os.environ.get(env_name)
+    if configured and Path(configured).is_file():
+        return configured
+    found = shutil.which(name)
+    if found:
+        return found
+    local = Path(".tools") / name
+    return str(local.resolve()) if local.is_file() else None
+
+
+def allocate_local_ports(count: int) -> list[int]:
+    """Reserve distinct ephemeral loopback ports before starting sing-box."""
+    reservations: list[socket.socket] = []
+    ports: list[int] = []
     try:
-        parsed = urlsplit(uri)
-        host = parsed.hostname
-        port = parsed.port
-        if parsed.scheme.lower() not in TCP_PROBE_SCHEMES or not host or not port:
-            return None
-        return host, port
-    except ValueError:
-        return None
+        for _ in range(count):
+            reservation = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+            reservation.bind(("127.0.0.1", 0))
+            reservations.append(reservation)
+            ports.append(reservation.getsockname()[1])
+    finally:
+        for reservation in reservations:
+            reservation.close()
+    return ports
 
 
-def tcp_connect_latency(endpoint: tuple[str, int]) -> float | None:
-    """Measure TCP connection setup time in milliseconds."""
+def recv_exact(sock: socket.socket, length: int) -> bytes:
+    chunks = bytearray()
+    while len(chunks) < length:
+        chunk = sock.recv(length - len(chunks))
+        if not chunk:
+            raise OSError("Unexpected EOF from SOCKS proxy")
+        chunks.extend(chunk)
+    return bytes(chunks)
+
+
+def proxy_get_via_socks(port: int, timeout: float = PROXY_GET_TIMEOUT_SECONDS) -> float | None:
+    """Perform an actual HTTPS GET through a local SOCKS5 proxy and return RTT in ms."""
+    target_host = "www.gstatic.com"
+    target_port = 443
     started = time.perf_counter()
+    raw: socket.socket | None = None
     try:
-        with socket.create_connection(endpoint, timeout=TCP_TIMEOUT_SECONDS):
-            return (time.perf_counter() - started) * 1000
-    except OSError:
+        raw = socket.create_connection(("127.0.0.1", port), timeout=min(timeout, 2.0))
+        raw.settimeout(timeout)
+        raw.sendall(b"\x05\x01\x00")
+        if recv_exact(raw, 2) != b"\x05\x00":
+            return None
+
+        host_bytes = target_host.encode("idna")
+        request = (
+            b"\x05\x01\x00\x03"
+            + bytes((len(host_bytes),))
+            + host_bytes
+            + target_port.to_bytes(2, "big")
+        )
+        raw.sendall(request)
+        response = recv_exact(raw, 4)
+        if response[0] != 5 or response[1] != 0:
+            return None
+        address_type = response[3]
+        if address_type == 1:
+            recv_exact(raw, 4)
+        elif address_type == 3:
+            address_length = recv_exact(raw, 1)[0]
+            recv_exact(raw, address_length)
+        elif address_type == 4:
+            recv_exact(raw, 16)
+        else:
+            return None
+        recv_exact(raw, 2)
+
+        tls_socket = ssl.create_default_context().wrap_socket(raw, server_hostname=target_host)
+        raw = None
+        with tls_socket:
+            tls_socket.sendall(
+                b"GET /generate_204 HTTP/1.1\r\n"
+                b"Host: www.gstatic.com\r\n"
+                b"User-Agent: StekloMix-Proxy-Check/1.0\r\n"
+                b"Accept: */*\r\n"
+                b"Connection: close\r\n\r\n"
+            )
+            reader = tls_socket.makefile("rb")
+            try:
+                status_line = reader.readline(4096)
+            finally:
+                reader.close()
+        match = re.match(rb"^HTTP/1\\.[01]\\s+(\\d{3})\\b", status_line)
+        if not match:
+            return None
+        status_code = int(match.group(1))
+        if not 200 <= status_code < 300:
+            return None
+        return (time.perf_counter() - started) * 1000
+    except (OSError, ssl.SSLError, ValueError, TimeoutError):
         return None
+    finally:
+        if raw is not None:
+            raw.close()
 
 
-def probe_and_order(uris: list[str]) -> tuple[list[str], int, int]:
+def local_port_ready(port: int) -> bool:
+    try:
+        with socket.create_connection(("127.0.0.1", port), timeout=0.15):
+            return True
+    except OSError:
+        return False
+
+
+def run_singbox_batch(entries: list[dict], binary: str) -> dict[int, float] | None:
+    """Run one sing-box process with a dedicated SOCKS inbound per outbound.
+
+    None means sing-box rejected the batch config; the caller will split it to
+    isolate an incompatible share link. An empty dict means valid config but
+    no successful Via Proxy GET response.
     """
-    Keep TCP-reachable VLESS/QWDT endpoints, fastest first.
-    Hysteria2 is UDP/QUIC, so retain it without pretending a TCP probe validates it.
-    """
-    hysteria2: list[tuple[int, str]] = []
-    endpoint_uris: dict[tuple[str, int], list[tuple[int, str]]] = {}
-    skipped_invalid = 0
+    if not entries:
+        return {}
+    ports = allocate_local_ports(len(entries))
+    inbounds: list[dict] = []
+    outbounds: list[dict] = []
+    route_rules: list[dict] = []
+    for position, (entry, local_port) in enumerate(zip(entries, ports)):
+        inbound_tag = f"probe-in-{position}"
+        outbound_tag = f"probe-out-{position}"
+        outbound = dict(entry["outbound"])
+        outbound["tag"] = outbound_tag
+        inbounds.append({
+            "type": "socks",
+            "tag": inbound_tag,
+            "listen": "127.0.0.1",
+            "listen_port": local_port,
+        })
+        outbounds.append(outbound)
+        route_rules.append({
+            "inbound": [inbound_tag],
+            "outbound": outbound_tag,
+        })
+
+    config = {
+        "log": {"level": "error", "timestamp": False},
+        "inbounds": inbounds,
+        "outbounds": outbounds,
+        "route": {
+            "rules": route_rules,
+            "final": outbounds[0]["tag"],
+        },
+    }
+
+    with tempfile.TemporaryDirectory(prefix="steklo-proxy-get-") as temp_dir:
+        config_path = Path(temp_dir) / "sing-box.json"
+        config_path.write_text(json.dumps(config, separators=(",", ":")), encoding="utf-8")
+        try:
+            process = subprocess.Popen(
+                [binary, "run", "-c", str(config_path)],
+                stdin=subprocess.DEVNULL,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+            )
+        except OSError:
+            return None
+
+        try:
+            ready_ports: set[int] = set()
+            deadline = time.monotonic() + PROXY_START_TIMEOUT_SECONDS
+            while time.monotonic() < deadline:
+                if process.poll() is not None:
+                    return None
+                for local_port in ports:
+                    if local_port not in ready_ports and local_port_ready(local_port):
+                        ready_ports.add(local_port)
+                if len(ready_ports) == len(ports):
+                    break
+                time.sleep(0.05)
+            if len(ready_ports) != len(ports):
+                return None
+
+            def check_entry(pair: tuple[dict, int]) -> tuple[int, float | None]:
+                entry, local_port = pair
+                return entry["index"], proxy_get_via_socks(local_port)
+
+            with ThreadPoolExecutor(max_workers=min(PROXY_GET_MAX_WORKERS, len(entries))) as executor:
+                results = list(executor.map(check_entry, zip(entries, ports)))
+            return {index: latency for index, latency in results if latency is not None}
+        finally:
+            if process.poll() is None:
+                process.terminate()
+                try:
+                    process.wait(timeout=2)
+                except subprocess.TimeoutExpired:
+                    process.kill()
+                    process.wait(timeout=2)
+
+
+def probe_singbox_entries(entries: list[dict], binary: str) -> dict[int, float]:
+    """Probe batches; recursively split a rejected batch to isolate bad links."""
+    if not entries:
+        return {}
+    result = run_singbox_batch(entries, binary)
+    if result is not None:
+        return result
+    if len(entries) == 1:
+        return {}
+    middle = len(entries) // 2
+    left = probe_singbox_entries(entries[:middle], binary)
+    right = probe_singbox_entries(entries[middle:], binary)
+    left.update(right)
+    return left
+
+
+def qwdtt_proxy_get_latency(uri: str, binary: str) -> float | None:
+    """Use qwdtt-cli's SOCKS mode, then make the same HTTPS GET through it."""
+    profile = "mix-probe"
+    with tempfile.TemporaryDirectory(prefix="steklo-qwdtt-probe-") as temp_dir:
+        work_dir = Path(temp_dir)
+        env = os.environ.copy()
+        env["HOME"] = temp_dir
+        env["XDG_CONFIG_HOME"] = str(work_dir / "config")
+        env["XDG_DATA_HOME"] = str(work_dir / "data")
+        env["XDG_STATE_HOME"] = str(work_dir / "state")
+        Path(env["XDG_CONFIG_HOME"]).mkdir(parents=True, exist_ok=True)
+        Path(env["XDG_DATA_HOME"]).mkdir(parents=True, exist_ok=True)
+        Path(env["XDG_STATE_HOME"]).mkdir(parents=True, exist_ok=True)
+
+        # The URI (which contains the profile's secret fields) is sent only
+        # through stdin and is never added to command-line arguments or logs.
+        try:
+            imported = subprocess.run(
+                [binary, "profile", "import", profile],
+                input=uri + "\n",
+                text=True,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE,
+                timeout=12,
+                cwd=temp_dir,
+                env=env,
+                check=False,
+            )
+        except (OSError, subprocess.TimeoutExpired):
+            return None
+        if imported.returncode != 0:
+            return None
+
+        if local_port_ready(QWDTT_SOCKS_PORT):
+            # Another process already owns qwdtt-cli's fixed SOCKS port.
+            return None
+        try:
+            process = subprocess.Popen(
+                [binary, "connect", profile, "-datapath", "socks"],
+                stdin=subprocess.DEVNULL,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+                cwd=temp_dir,
+                env=env,
+            )
+        except OSError:
+            return None
+
+        try:
+            deadline = time.monotonic() + QWDTT_CONNECT_TIMEOUT_SECONDS
+            while time.monotonic() < deadline:
+                if process.poll() is not None:
+                    return None
+                if local_port_ready(QWDTT_SOCKS_PORT):
+                    latency = proxy_get_via_socks(QWDTT_SOCKS_PORT, timeout=3.0)
+                    if latency is not None:
+                        return latency
+                time.sleep(0.6)
+            return None
+        finally:
+            if process.poll() is None:
+                process.terminate()
+                try:
+                    process.wait(timeout=3)
+                except subprocess.TimeoutExpired:
+                    process.kill()
+                    process.wait(timeout=2)
+
+
+def probe_and_order(
+    uris: list[str],
+    singbox_binary: str,
+    qwdtt_binary: str | None,
+) -> tuple[list[str], int, int]:
+    """Keep nodes that return a real HTTPS GET response through the proxy."""
+    singbox_entries: list[dict] = []
+    qwdtt_entries: list[tuple[int, str]] = []
+    unsupported = 0
 
     for index, uri in enumerate(uris):
         try:
             scheme = urlsplit(uri).scheme.lower()
-        except ValueError:
-            skipped_invalid += 1
-            continue
-        if scheme == "hysteria2":
-            hysteria2.append((index, uri))
-            continue
-        endpoint = tcp_endpoint(uri)
-        if endpoint is None:
-            skipped_invalid += 1
-            continue
-        endpoint_uris.setdefault(endpoint, []).append((index, uri))
+            if scheme in {"vless", "hysteria2"}:
+                outbound = sing_box_outbound(uri, f"out-{index}")
+                singbox_entries.append({
+                    "index": index,
+                    "uri": uri,
+                    "outbound": outbound,
+                })
+            elif scheme == "qwdtt":
+                if qwdtt_binary:
+                    qwdtt_entries.append((index, uri))
+                else:
+                    unsupported += 1
+            else:
+                unsupported += 1
+        except (ValueError, TypeError):
+            unsupported += 1
 
-    responsive: list[tuple[float, int, str]] = []
-    with ThreadPoolExecutor(max_workers=TCP_MAX_WORKERS) as executor:
-        futures = {
-            executor.submit(tcp_connect_latency, endpoint): endpoint
-            for endpoint in endpoint_uris
-        }
-        for future in as_completed(futures):
-            endpoint = futures[future]
-            latency = future.result()
-            if latency is None:
-                continue
-            for index, uri in endpoint_uris[endpoint]:
-                responsive.append((latency, index, uri))
+    results: dict[int, float] = {}
+    for offset in range(0, len(singbox_entries), PROXY_GET_BATCH_SIZE):
+        batch = singbox_entries[offset:offset + PROXY_GET_BATCH_SIZE]
+        results.update(probe_singbox_entries(batch, singbox_binary))
+
+    responsive: list[tuple[float, int, str]] = [
+        (latency, index, uris[index])
+        for index, latency in results.items()
+    ]
+
+    # qwdtt-cli uses a fixed local SOCKS5 port, so qWDTT nodes are tested one
+    # at a time instead of racing over the same listener.
+    for index, uri in qwdtt_entries:
+        latency = qwdtt_proxy_get_latency(uri, qwdtt_binary) if qwdtt_binary else None
+        if latency is not None:
+            responsive.append((latency, index, uri))
 
     responsive.sort(key=lambda item: (item[0], item[1]))
-    hysteria2.sort(key=lambda item: item[0])
     ordered = [uri for _, _, uri in responsive]
-    ordered.extend(uri for _, uri in hysteria2)
-    return ordered, len(responsive), len(hysteria2)
+    failed = max(0, len(uris) - len(ordered))
+    return ordered, len(ordered), failed
 
 
 def profile_headers() -> list[str]:
@@ -363,11 +813,38 @@ def main() -> int:
         print(str(exc), file=sys.stderr)
         return 1
 
-    # The main subscription and blacklist sources remain between the two markers.
+    singbox_binary = find_binary("sing-box")
+    if not singbox_binary:
+        print(
+            "Via Proxy GET requires sing-box. Install it or run the GitHub Actions workflow.",
+            file=sys.stderr,
+        )
+        return 1
+    qwdtt_binary = find_binary("qwdtt-cli")
+
+    # Blacklist/main sources have priority. Duplicate node keys are removed
+    # before probing, including duplicates with different labels or query order.
+    combined_middle = blacklist_uris + main_uris
     middle_uris = merge_unique([blacklist_uris, main_uris])
-    # Keep section placement intact: blacklist/main group first, whitelist group second.
-    checked_middle, middle_tcp_alive, middle_hysteria2 = probe_and_order(middle_uris)
-    checked_whitelist, white_tcp_alive, white_hysteria2 = probe_and_order(whitelist_uris)
+    duplicate_count = len(combined_middle) - len(middle_uris)
+
+    seen_keys = {duplicate_key(uri) for uri in middle_uris}
+    whitelist_candidates: list[str] = []
+    for uri in whitelist_uris:
+        key = duplicate_key(uri)
+        if key in seen_keys:
+            duplicate_count += 1
+            continue
+        seen_keys.add(key)
+        whitelist_candidates.append(uri)
+
+    checked_middle, middle_ok, middle_failed = probe_and_order(
+        middle_uris, singbox_binary, qwdtt_binary
+    )
+    checked_whitelist, white_ok, white_failed = probe_and_order(
+        whitelist_candidates, singbox_binary, qwdtt_binary
+    )
+
     lines = (
         profile_headers()
         + ["", BLACKLIST_MARKER, ""]
@@ -379,11 +856,13 @@ def main() -> int:
     print(
         f"Updated {OUTPUT}: {len(checked_middle)} main/blacklist and "
         f"{len(checked_whitelist)} whitelist URI(s); "
-        f"TCP-responsive VLESS/QWDT: {middle_tcp_alive + white_tcp_alive}, "
-        f"Hysteria2 kept without TCP validation: {middle_hysteria2 + white_hysteria2}."
+        f"Via Proxy GET successful: {middle_ok + white_ok}; "
+        f"failed/unsupported: {middle_failed + white_failed}; "
+        f"duplicate keys removed: {duplicate_count}."
     )
+    if not qwdtt_binary and any(urlsplit(uri).scheme.lower() == "qwdtt" for uri in middle_uris + whitelist_candidates):
+        print("qwdtt-cli is missing; qWDTT entries were excluded from the checked output.")
     return 0
-
 
 if __name__ == "__main__":
     raise SystemExit(main())
