@@ -292,7 +292,11 @@ def probe_and_order(uris: list[str]) -> tuple[list[str], int, int]:
     skipped_invalid = 0
 
     for index, uri in enumerate(uris):
-        scheme = urlsplit(uri).scheme.lower()
+        try:
+            scheme = urlsplit(uri).scheme.lower()
+        except ValueError:
+            skipped_invalid += 1
+            continue
         if scheme == "hysteria2":
             hysteria2.append((index, uri))
             continue
@@ -361,10 +365,6 @@ def main() -> int:
 
     # The main subscription and blacklist sources remain between the two markers.
     middle_uris = merge_unique([blacklist_uris, main_uris])
-    all_uri_groups = middle_uris + whitelist_uris
-    allowed_uris = merge_unique([all_uri_groups])
-    checked_uris, tcp_alive, hysteria2_kept = probe_and_order(allowed_uris)
-
     # Keep section placement intact: blacklist/main group first, whitelist group second.
     checked_middle, middle_tcp_alive, middle_hysteria2 = probe_and_order(middle_uris)
     checked_whitelist, white_tcp_alive, white_hysteria2 = probe_and_order(whitelist_uris)
