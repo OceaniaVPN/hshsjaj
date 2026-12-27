@@ -845,6 +845,15 @@ def main() -> int:
         whitelist_candidates, singbox_binary, qwdtt_binary
     )
 
+    total_candidates = len(middle_uris) + len(whitelist_candidates)
+    total_checked = len(checked_middle) + len(checked_whitelist)
+    if total_candidates and not total_checked:
+        print(
+            "No node passed Via Proxy GET; keeping the previous mix.txt unchanged.",
+            file=sys.stderr,
+        )
+        return 1
+
     lines = (
         profile_headers()
         + ["", BLACKLIST_MARKER, ""]
