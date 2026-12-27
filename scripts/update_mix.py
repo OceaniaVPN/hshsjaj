@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import base64
+import ipaddress
 import json
 import os
 import re
@@ -197,25 +198,18 @@ def normalize_uri_name(uri: str) -> str:
     return f"{base}#{cleaned}" if cleaned else base
 
 
-def duplicate_key(uri: str) -> tuple:
-    """Canonical identity for a complete node key; display names and query order are ignored."""
+def duplicate_ip_key(uri: str) -> tuple:
+    """Deduplicate nodes by server IP, regardless of protocol, port or credentials."""
     try:
-        parsed = urlsplit(uri)
-        ignored_query_names = {"name", "remark", "remarks", "profile-title", "profile_title"}
-        query = tuple(sorted(
-            (key.lower(), value)
-            for key, value in parse_qsl(parsed.query, keep_blank_values=True)
-            if key.lower() not in ignored_query_names
-        ))
-        return (
-            parsed.scheme.lower(),
-            unquote(parsed.username or ""),
-            unquote(parsed.password or ""),
-            (parsed.hostname or "").lower(),
-            parsed.port,
-            unquote(parsed.path or ""),
-            query,
-        )
+        host = (urlsplit(uri).hostname or "").strip().lower().rstrip(".")
+        if not host:
+            return ("raw", uri.strip())
+        try:
+            # Canonicalize IPv4/IPv6 so equivalent textual forms share one key.
+            return ("ip", ipaddress.ip_address(host).compressed)
+        except ValueError:
+            # Keep hostnames distinct without resolving DNS during each sync.
+            return ("hostname", host)
     except ValueError:
         return ("raw", uri.strip())
 
@@ -230,7 +224,7 @@ def extract_uris(text: str) -> list[str]:
         match = URI_LINE.match(line)
         if match:
             uri = normalize_uri_name(match.group("uri").strip())
-            key = duplicate_key(uri)
+            key = duplicate_ip_key(uri)
             if uri and key not in seen:
                 seen.add(key)
                 found.append(uri)
@@ -287,7 +281,7 @@ def merge_unique(groups: list[list[str]]) -> list[str]:
     seen: set[tuple] = set()
     for group in groups:
         for uri in group:
-            key = duplicate_key(uri)
+            key = duplicate_ip_key(uri)
             if key not in seen:
                 seen.add(key)
                 merged.append(uri)
@@ -822,16 +816,16 @@ def main() -> int:
         return 1
     qwdtt_binary = find_binary("qwdtt-cli")
 
-    # Blacklist/main sources have priority. Duplicate node keys are removed
-    # before probing, including duplicates with different labels or query order.
+    # Blacklist/main sources have priority. Duplicate server IPs are removed
+    # before probing, regardless of protocol, port, credentials or labels.
     combined_middle = blacklist_uris + main_uris
     middle_uris = merge_unique([blacklist_uris, main_uris])
     duplicate_count = len(combined_middle) - len(middle_uris)
 
-    seen_keys = {duplicate_key(uri) for uri in middle_uris}
+    seen_keys = {duplicate_ip_key(uri) for uri in middle_uris}
     whitelist_candidates: list[str] = []
     for uri in whitelist_uris:
-        key = duplicate_key(uri)
+        key = duplicate_ip_key(uri)
         if key in seen_keys:
             duplicate_count += 1
             continue
@@ -867,7 +861,7 @@ def main() -> int:
         f"{len(checked_whitelist)} whitelist URI(s); "
         f"Via Proxy GET successful: {middle_ok + white_ok}; "
         f"failed/unsupported: {middle_failed + white_failed}; "
-        f"duplicate keys removed: {duplicate_count}."
+        f"duplicate IP entries removed: {duplicate_count}."
     )
     if not qwdtt_binary and any(urlsplit(uri).scheme.lower() == "qwdtt" for uri in middle_uris + whitelist_candidates):
         print("qwdtt-cli is missing; qWDTT entries were excluded from the checked output.")
