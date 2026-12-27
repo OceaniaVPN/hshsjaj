@@ -532,7 +532,7 @@ def proxy_get_via_socks(port: int, timeout: float = PROXY_GET_TIMEOUT_SECONDS) -
                 status_line = reader.readline(4096)
             finally:
                 reader.close()
-        match = re.match(rb"^HTTP/1\\.[01]\\s+(\\d{3})\\b", status_line)
+        match = re.match(rb"^HTTP/1\.[01]\s+(\d{3})\b", status_line)
         if not match:
             return None
         status_code = int(match.group(1))
