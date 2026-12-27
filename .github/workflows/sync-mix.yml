@@ -30,7 +30,31 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Download and extract URI lines
+      - name: Set up Go for qWDTT checks
+        uses: actions/setup-go@v6
+        with:
+          go-version: "1.26.2"
+
+      - name: Install sing-box
+        run: |
+          mkdir -p .tools
+          curl --fail --location --retry 3 \
+            https://github.com/SagerNet/sing-box/releases/download/v1.14.11/sing-box-1.14.11-linux-amd64.tar.gz \
+            -o /tmp/sing-box.tar.gz
+          tar -xzf /tmp/sing-box.tar.gz -C /tmp
+          install /tmp/sing-box-1.14.11-linux-amd64/sing-box .tools/sing-box
+          echo "$GITHUB_WORKSPACE/.tools" >> "$GITHUB_PATH"
+
+      - name: Build qwdtt-cli for qWDTT Via Proxy GET checks
+        run: |
+          git clone --depth 1 https://github.com/FreedomCats/qwdtt-cli.git /tmp/qwdtt-cli
+          go -C /tmp/qwdtt-cli build -trimpath -ldflags="-s -w" \
+            -o "$GITHUB_WORKSPACE/.tools/qwdtt-cli" ./cmd/qwdtt-cli
+
+      - name: Validate parser syntax
+        run: python -m py_compile scripts/update_mix.py
+
+      - name: Download, deduplicate and Via Proxy GET-check URI lines
         run: python scripts/update_mix.py
 
       - name: Commit mix.txt when changed
