@@ -31,6 +31,7 @@ BLACKLIST_SOURCE_URLS = (
 OUTPUT = Path("mix.txt")
 HEADER_TEMPLATE = Path("CHS.txt")
 PROFILE_TITLE = "Steklo VPN Mix 💎"
+PINNED_WDTT_URI = "wdtt://212.102.102.175:56000:56001:9000:whf82tbs:0NNVc3UzDukgMe_gFaOUrWSKshWLRpFcddc2bglhjZ8#Германия 🇩🇪 (5GB)"
 
 # Non-connectable VLESS placeholders used only as visual section separators in Happ.
 BLACKLIST_MARKER = (
@@ -816,13 +817,22 @@ def main() -> int:
         return 1
     qwdtt_binary = find_binary("qwdtt-cli")
 
+    # Keep the pinned WDTT server as the sole entry for its IP.
+    # It is appended after checked subscription nodes and is not included in
+    # the Via Proxy GET counters because this WDTT format has no probe adapter here.
+    pinned_ip_key = duplicate_ip_key(PINNED_WDTT_URI)
+
     # Blacklist/main sources have priority. Duplicate server IPs are removed
     # before probing, regardless of protocol, port, credentials or labels.
     combined_middle = blacklist_uris + main_uris
-    middle_uris = merge_unique([blacklist_uris, main_uris])
+    middle_uris = [
+        uri for uri in merge_unique([blacklist_uris, main_uris])
+        if duplicate_ip_key(uri) != pinned_ip_key
+    ]
     duplicate_count = len(combined_middle) - len(middle_uris)
 
-    seen_keys = {duplicate_ip_key(uri) for uri in middle_uris}
+    seen_keys = {pinned_ip_key}
+    seen_keys.update(duplicate_ip_key(uri) for uri in middle_uris)
     whitelist_candidates: list[str] = []
     for uri in whitelist_uris:
         key = duplicate_ip_key(uri)
@@ -854,6 +864,7 @@ def main() -> int:
         + checked_middle
         + ["", WHITELIST_MARKER, ""]
         + checked_whitelist
+        + [PINNED_WDTT_URI]
     )
     OUTPUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(
@@ -861,7 +872,8 @@ def main() -> int:
         f"{len(checked_whitelist)} whitelist URI(s); "
         f"Via Proxy GET successful: {middle_ok + white_ok}; "
         f"failed/unsupported: {middle_failed + white_failed}; "
-        f"duplicate IP entries removed: {duplicate_count}."
+        f"duplicate IP entries removed: {duplicate_count}; "
+        "pinned WDTT entries appended: 1 (not Via Proxy GET-tested)."
     )
     if not qwdtt_binary and any(urlsplit(uri).scheme.lower() == "qwdtt" for uri in middle_uris + whitelist_candidates):
         print("qwdtt-cli is missing; qWDTT entries were excluded from the checked output.")
