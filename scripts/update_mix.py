@@ -18,6 +18,7 @@ import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import parse_qsl, unquote, urlsplit
 
@@ -791,6 +792,26 @@ def probe_and_order(
     return ordered, len(ordered), failed
 
 
+
+def country_sort_key(uri: str) -> tuple[int, str]:
+    """Sort nodes by their normalized country label; preserve latency order per country."""
+    raw_name = unquote(urlsplit(uri).fragment).strip()
+    country_name = FLAG_RE.sub("", raw_name).strip()
+    if not country_name:
+        return (1, "")
+    # Treat Ё as Е for a natural Russian alphabetical order.
+    return (0, country_name.casefold().replace("ё", "е"))
+
+
+def update_info_marker(config_count: int) -> str:
+    """Create a non-connectable VLESS label with the sync timestamp and node count."""
+    updated_at = datetime.now(timezone.utc).strftime("%d.%m.%Y %H:%M UTC")
+    label = f"Обновлено: {updated_at} | Конфигов: {config_count}"
+    return (
+        "vless://00000000-0000-0000-0000-000000000000@example.invalid:1"
+        f"?encryption=none#{label}"
+    )
+
 def profile_headers() -> list[str]:
     if not HEADER_TEMPLATE.exists():
         raise FileNotFoundError("CHS.txt is missing; cannot build profile headers.")
@@ -903,6 +924,14 @@ def main() -> int:
         whitelist_candidates, singbox_binary, qwdtt_binary
     )
 
+    # Group servers alphabetically by country. Python's stable sort preserves
+    # the Via Proxy GET latency order among servers from the same country.
+    checked_middle.sort(key=country_sort_key)
+    checked_whitelist.sort(key=country_sort_key)
+
+    total_config_count = len(checked_middle) + len(checked_whitelist) + 1
+    info_marker = update_info_marker(total_config_count)
+
     total_candidates = len(middle_uris) + len(whitelist_candidates)
     total_checked = len(checked_middle) + len(checked_whitelist)
     if total_candidates and not total_checked:
@@ -914,7 +943,7 @@ def main() -> int:
 
     lines = (
         profile_headers()
-        + ["", BLACKLIST_MARKER, ""]
+        + ["", info_marker, "", BLACKLIST_MARKER, ""]
         + checked_middle
         + ["", WHITELIST_MARKER, ""]
         + checked_whitelist
