@@ -1,0 +1,261 @@
+{
+  "mixed-port": 7890,
+  "allow-lan": false,
+  "mode": "rule",
+  "log-level": "warning",
+  "ipv6": true,
+  "external-controller": "127.0.0.1:9090",
+  "profile": {
+    "store-selected": true,
+    "store-fake-ip": true
+  },
+  "proxies": [
+    {
+      "name": "🇬🇧 Великобритания",
+      "type": "vless",
+      "server": "5.178.85.33",
+      "port": 443,
+      "uuid": "17213fe7-767f-40ad-8012-71721994ecd3",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "vk.mensnewspaper.ru",
+      "client-fingerprint": "ios",
+      "network": "tcp"
+    },
+    {
+      "name": "🇬🇧 Великобритания 2",
+      "type": "vless",
+      "server": "188.68.220.238",
+      "port": 443,
+      "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "tea-notes.online",
+      "client-fingerprint": "edge",
+      "reality-opts": {
+        "public-key": "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do",
+        "short-id": "9b4763fb945788d6"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇩🇪 Германия",
+      "type": "vless",
+      "server": "app-ss-4.worlds-aii-agents.com",
+      "port": 443,
+      "uuid": "2c6a3a26-6971-4011-8f09-3caa3338d775",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "assets-ss-4.worlds-aii-agents.com",
+      "reality-opts": {
+        "public-key": "3aoFhS4h13tXzuhV71yIkBmMPe_MJEv-6qGgcTV07Tc",
+        "short-id": "1cbed99e4d3aec06"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇪🇸 Испания",
+      "type": "vless",
+      "server": "188.225.62.37",
+      "port": 443,
+      "uuid": "f1cdc512-1061-4f94-86f7-cac1870f5b9b",
+      "udp": true,
+      "tls": true,
+      "servername": "xcterm.com",
+      "alpn": [
+        "h2"
+      ],
+      "client-fingerprint": "firefox",
+      "network": "grpc",
+      "grpc-opts": {
+        "grpc-service-name": "xcterm.de"
+      }
+    },
+    {
+      "name": "🇪🇸 Испания 2",
+      "type": "vless",
+      "server": "176.108.241.210",
+      "port": 443,
+      "uuid": "d1bf64e9-672c-4eae-9921-5e72aa8a2fed",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "staging.stream-book.com",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
+        "short-id": "0d44312db16a14db"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇳🇱 Нидерланды",
+      "type": "hysteria2",
+      "server": "84.38.185.57",
+      "port": 36109,
+      "password": "1798670539:4d35323b-a292-4fc3-b61d-2d9dc5b51cfe:lZjQyqw25Ig4OsD1SaoOdeXfquAw56wka3ru_vqFayY",
+      "sni": "nl3.lumacache.com",
+      "alpn": [
+        "h3"
+      ],
+      "obfs": "salamander",
+      "obfs-password": "9bb2b3afa0f45b0a269b715272dfddf83fada486866b1d2f"
+    },
+    {
+      "name": "🇳🇴 Норвегия",
+      "type": "vless",
+      "server": "85.249.128.34",
+      "port": 443,
+      "uuid": "3049b857-6869-401a-9e02-9b2b8e4562ff",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "xd2.nimbus.by",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "WRCpRM5w6BgdgEcpezGM3j8X5N_vEEdAE1WAIJcpnVY",
+        "short-id": "607d81a7ac93f3d9"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇷🇺 Россия",
+      "type": "vless",
+      "server": "cdn.playremote.stream",
+      "port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "udp": true,
+      "tls": true,
+      "servername": "cdn.playremote.stream",
+      "alpn": [
+        "http/1.1"
+      ],
+      "client-fingerprint": "chrome",
+      "network": "ws",
+      "ws-opts": {
+        "path": "/session-ws",
+        "headers": {
+          "Host": "cdn.playremote.stream"
+        }
+      }
+    },
+    {
+      "name": "🇫🇮 Финляндия",
+      "type": "vless",
+      "server": "213.171.24.2",
+      "port": 443,
+      "uuid": "a3226481-19b7-55e7-ad93-8aed599d1323",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "clr.mediagenering.online",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "-pCiiUtqBhNYnwH3Kj4TeybTiXJAMSAsUB_lV_3o3SU",
+        "short-id": "2ef05ac5"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇭🇷 Хорватия",
+      "type": "vless",
+      "server": "78.159.250.199",
+      "port": 443,
+      "uuid": "4054fdc2-ee80-4419-8a8e-d937df4719e2",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "free.nalumi.site",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "drY21DHNOr6ezJLA2B10mzTExeJ9-gVBfTBNLwVBtWI",
+        "short-id": ""
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇨🇿 Чехия",
+      "type": "vless",
+      "server": "176.108.244.221",
+      "port": 443,
+      "uuid": "d1bf64e9-672c-4eae-9921-5e72aa8a2fed",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "thumbs.stream-book.com",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
+        "short-id": "0d44312db16a14db"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇸🇪 Швеция",
+      "type": "vless",
+      "server": "85.249.128.33",
+      "port": 80,
+      "uuid": "3049b857-6869-401a-9e02-9b2b8e4562ff",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "xd1.nimbus.by",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "ZbbyRodDnimzZxYMPkxNzJaQPQ14pgkZ0Pm1xEk1FAE",
+        "short-id": "94fe8b2415df7342"
+      },
+      "network": "tcp"
+    }
+  ],
+  "proxy-groups": [
+    {
+      "name": "Авто",
+      "type": "url-test",
+      "proxies": [
+        "🇬🇧 Великобритания",
+        "🇬🇧 Великобритания 2",
+        "🇩🇪 Германия",
+        "🇪🇸 Испания",
+        "🇪🇸 Испания 2",
+        "🇳🇱 Нидерланды",
+        "🇳🇴 Норвегия",
+        "🇷🇺 Россия",
+        "🇫🇮 Финляндия",
+        "🇭🇷 Хорватия",
+        "🇨🇿 Чехия",
+        "🇸🇪 Швеция"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": 300,
+      "tolerance": 100,
+      "lazy": false
+    },
+    {
+      "name": "Выбор",
+      "type": "select",
+      "proxies": [
+        "Авто",
+        "🇬🇧 Великобритания",
+        "🇬🇧 Великобритания 2",
+        "🇩🇪 Германия",
+        "🇪🇸 Испания",
+        "🇪🇸 Испания 2",
+        "🇳🇱 Нидерланды",
+        "🇳🇴 Норвегия",
+        "🇷🇺 Россия",
+        "🇫🇮 Финляндия",
+        "🇭🇷 Хорватия",
+        "🇨🇿 Чехия",
+        "🇸🇪 Швеция",
+        "DIRECT"
+      ]
+    }
+  ],
+  "rules": [
+    "MATCH,Выбор"
+  ]
+}
