@@ -1286,7 +1286,7 @@ def write_mihomo_file(path: Path, uris: list[str]) -> tuple[bool, int, int]:
         return False, 0, skipped
 
     path.write_text(
-        json.dumps(config, ensure_ascii=False, indent=2) + "\\n",
+        json.dumps(config, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
     return True, len(config["proxies"]), skipped
