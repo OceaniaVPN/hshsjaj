@@ -26,7 +26,7 @@ MAIN_SOURCE_URL = "https://pozor.bond/sub/0kwb61i8c9md"
 WHITELIST_SOURCE_URLS = (
     (
         "PizdukVPN wl",
-        "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/wl",
+        "https://github.com/PizdukMod/PizdukVPN/raw/refs/heads/main/wl",
     ),
 )
 # No additional blacklist feeds: the supplied pozor.bond subscription is the
