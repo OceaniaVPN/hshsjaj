@@ -22,18 +22,16 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import parse_qsl, unquote, urlsplit
 
-MAIN_SOURCE_URL = "https://pozor.bond/sub/200a704d3e594c1ab2ef"
+MAIN_SOURCE_URL = "https://pozor.bond/sub/0kwb61i8c9md"
 WHITELIST_SOURCE_URLS = (
-    ("MOS HUB wl", "https://hub.mos.ru/rkp/subs/-/raw/main/wl"),
     (
         "PizdukVPN wl",
         "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/wl",
     ),
 )
-BLACKLIST_SOURCE_URLS = (
-    "https://hub.mos.ru/rkp/subs/-/raw/main/bl",
-    "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/sub",
-)
+# No additional blacklist feeds: the supplied pozor.bond subscription is the
+# single ЧС source configured above. Keep this tuple for optional extra feeds.
+BLACKLIST_SOURCE_URLS: tuple[tuple[str, str], ...] = ()
 
 OUTPUT = Path("mix.txt")
 HEADER_TEMPLATE = Path("CHS.txt")
@@ -893,13 +891,16 @@ def main() -> int:
     # source do not prevent the other sources from being used.
     main_uris, main_ok = fetch_source_or_skip("ЧС main", MAIN_SOURCE_URL)
 
-    black_mos_uris, black_mos_ok = fetch_source_or_skip(
-        "ЧС MOS HUB bl", BLACKLIST_SOURCE_URLS[0]
+    additional_blacklist_results = [
+        fetch_source_or_skip(f"ЧС {label}", url)
+        for label, url in BLACKLIST_SOURCE_URLS
+    ]
+    blacklist_uris = merge_unique(
+        [uris for uris, _ok in additional_blacklist_results]
     )
-    black_pizduk_uris, black_pizduk_ok = fetch_source_or_skip(
-        "ЧС PizdukVPN", BLACKLIST_SOURCE_URLS[1]
+    additional_blacklist_ok = any(
+        ok for _uris, ok in additional_blacklist_results
     )
-    blacklist_uris = merge_unique([black_mos_uris, black_pizduk_uris])
 
     whitelist_results = [
         fetch_source_or_skip(f"БС {label}", url)
@@ -909,12 +910,11 @@ def main() -> int:
     whitelist_source_ok = [ok for _uris, ok in whitelist_results]
     whitelist_ok = any(whitelist_source_ok)
 
-    blacklist_sources_ok = main_ok or black_mos_ok or black_pizduk_ok
+    blacklist_sources_ok = main_ok or additional_blacklist_ok
 
     successful_sources = (
         int(main_ok)
-        + int(black_mos_ok)
-        + int(black_pizduk_ok)
+        + sum(ok for _uris, ok in additional_blacklist_results)
         + sum(whitelist_source_ok)
     )
     if successful_sources == 0:
