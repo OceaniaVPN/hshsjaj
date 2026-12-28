@@ -23,7 +23,13 @@ from pathlib import Path
 from urllib.parse import parse_qsl, unquote, urlsplit
 
 MAIN_SOURCE_URL = "https://pozor.bond/sub/200a704d3e594c1ab2ef"
-WHITELIST_SOURCE_URL = "https://hub.mos.ru/rkp/subs/-/raw/main/wl"
+WHITELIST_SOURCE_URLS = (
+    ("MOS HUB wl", "https://hub.mos.ru/rkp/subs/-/raw/main/wl"),
+    (
+        "PizdukVPN wl",
+        "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/wl",
+    ),
+)
 BLACKLIST_SOURCE_URLS = (
     "https://hub.mos.ru/rkp/subs/-/raw/main/bl",
     "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/sub",
@@ -895,14 +901,21 @@ def main() -> int:
     )
     blacklist_uris = merge_unique([black_mos_uris, black_pizduk_uris])
 
-    whitelist_uris, whitelist_ok = fetch_source_or_skip(
-        "БС MOS HUB wl", WHITELIST_SOURCE_URL
-    )
+    whitelist_results = [
+        fetch_source_or_skip(f"БС {label}", url)
+        for label, url in WHITELIST_SOURCE_URLS
+    ]
+    whitelist_uris = merge_unique([uris for uris, _ok in whitelist_results])
+    whitelist_source_ok = [ok for _uris, ok in whitelist_results]
+    whitelist_ok = any(whitelist_source_ok)
 
     blacklist_sources_ok = main_ok or black_mos_ok or black_pizduk_ok
 
     successful_sources = (
-        int(main_ok) + int(black_mos_ok) + int(black_pizduk_ok) + int(whitelist_ok)
+        int(main_ok)
+        + int(black_mos_ok)
+        + int(black_pizduk_ok)
+        + sum(whitelist_source_ok)
     )
     if successful_sources == 0:
         print(
