@@ -1014,6 +1014,283 @@ def write_singbox_file(path: Path, uris: list[str]) -> tuple[bool, int, int]:
     return True, len(config["outbounds"]) - 4, skipped
 
 
+
+def mihomo_outbound(uri: str, name: str) -> dict:
+    """Convert supported VLESS/Hysteria2 share links to a native Mihomo proxy."""
+    parsed = urlsplit(uri)
+    scheme = parsed.scheme.lower()
+    host = parsed.hostname
+    port = parsed.port
+    params = query_params(uri)
+
+    if not host or not port:
+        raise ValueError("Missing server host or port")
+
+    if scheme == "vless":
+        user_id = unquote(parsed.username or "")
+        if not user_id:
+            raise ValueError("VLESS URI is missing UUID")
+
+        proxy: dict = {
+            "name": name,
+            "type": "vless",
+            "server": host,
+            "port": port,
+            "uuid": user_id,
+            "udp": True,
+        }
+
+        flow = params.get("flow", "")
+        if flow:
+            if flow != "xtls-rprx-vision":
+                raise ValueError("Unsupported VLESS flow")
+            proxy["flow"] = flow
+
+        packet_encoding = params.get("packetEncoding") or params.get("packet_encoding")
+        if packet_encoding in {"xudp", "packetaddr"}:
+            proxy["packet-encoding"] = packet_encoding
+
+        security = (params.get("security") or "none").lower()
+        if security in {"tls", "reality"}:
+            proxy["tls"] = True
+            server_name = params.get("sni") or params.get("serverName") or host
+            if server_name:
+                proxy["servername"] = server_name
+            if truthy(params.get("allowInsecure") or params.get("insecure")):
+                proxy["skip-cert-verify"] = True
+
+            alpn = split_csv(params.get("alpn"))
+            if alpn:
+                proxy["alpn"] = alpn
+
+            fingerprint = params.get("fp") or params.get("fingerprint")
+            allowed_fingerprints = {
+                "chrome", "firefox", "safari", "ios", "android",
+                "edge", "360", "qq", "random",
+            }
+            if fingerprint and fingerprint.lower() in allowed_fingerprints:
+                proxy["client-fingerprint"] = fingerprint
+
+            if security == "reality":
+                public_key = params.get("pbk") or params.get("publicKey")
+                if not public_key:
+                    raise ValueError("Reality VLESS URI has no public key")
+                proxy["reality-opts"] = {
+                    "public-key": public_key,
+                    "short-id": params.get("sid") or params.get("shortId") or "",
+                }
+        elif security not in {"none", ""}:
+            raise ValueError("Unsupported VLESS security mode")
+
+        encryption = params.get("encryption", "")
+        if encryption and encryption.lower() != "none":
+            proxy["encryption"] = encryption
+
+        transport_type = (params.get("type") or "tcp").lower()
+        path = params.get("path", "")
+        transport_host = params.get("host", "")
+        hosts = [part.strip() for part in transport_host.split(",") if part.strip()]
+
+        if transport_type in {"", "tcp", "raw"}:
+            proxy["network"] = "tcp"
+        elif transport_type == "ws":
+            proxy["network"] = "ws"
+            ws_opts: dict = {}
+            if path:
+                ws_opts["path"] = path
+            if transport_host:
+                ws_opts["headers"] = {"Host": transport_host}
+            early_data = params.get("ed")
+            if early_data:
+                try:
+                    ws_opts["max-early-data"] = int(early_data)
+                except ValueError:
+                    pass
+            early_data_header = params.get("eh")
+            if early_data_header:
+                ws_opts["early-data-header-name"] = early_data_header
+            if ws_opts:
+                proxy["ws-opts"] = ws_opts
+        elif transport_type in {"grpc", "gun"}:
+            proxy["network"] = "grpc"
+            service_name = params.get("serviceName") or params.get("service_name") or path.lstrip("/")
+            if service_name:
+                proxy["grpc-opts"] = {"grpc-service-name": service_name}
+        elif transport_type == "http":
+            proxy["network"] = "http"
+            http_opts: dict = {}
+            if path:
+                http_opts["path"] = [path]
+            if hosts:
+                http_opts["headers"] = {"Host": hosts}
+            if http_opts:
+                proxy["http-opts"] = http_opts
+        elif transport_type == "h2":
+            proxy["network"] = "h2"
+            h2_opts: dict = {}
+            if hosts:
+                h2_opts["host"] = hosts
+            if path:
+                h2_opts["path"] = path
+            if h2_opts:
+                proxy["h2-opts"] = h2_opts
+        elif transport_type == "xhttp":
+            proxy["network"] = "xhttp"
+            xhttp_opts: dict = {}
+            if path:
+                xhttp_opts["path"] = path
+            if transport_host:
+                xhttp_opts["host"] = transport_host
+            mode = params.get("mode")
+            if mode in {"auto", "stream-one", "stream-up", "packet-up"}:
+                xhttp_opts["mode"] = mode
+            if xhttp_opts:
+                proxy["xhttp-opts"] = xhttp_opts
+        else:
+            raise ValueError(f"Unsupported Mihomo VLESS transport: {transport_type}")
+
+        return proxy
+
+    if scheme == "hysteria2":
+        # In Hysteria2 share links, the URI user-info is the authentication password.
+        password = unquote(parsed.username or parsed.password or "")
+        if not password:
+            raise ValueError("Hysteria2 URI is missing password")
+
+        proxy = {
+            "name": name,
+            "type": "hysteria2",
+            "server": host,
+            "port": port,
+            "password": password,
+        }
+
+        sni = params.get("sni") or params.get("serverName") or host
+        if sni:
+            proxy["sni"] = sni
+        if truthy(params.get("allowInsecure") or params.get("insecure")):
+            proxy["skip-cert-verify"] = True
+
+        alpn = split_csv(params.get("alpn"))
+        if alpn:
+            proxy["alpn"] = alpn
+
+        obfs_type = params.get("obfs", "")
+        if obfs_type:
+            if obfs_type not in {"salamander", "gecko"}:
+                raise ValueError("Unsupported Hysteria2 obfuscation type")
+            proxy["obfs"] = obfs_type
+            obfs_password = params.get("obfs-password") or params.get("obfs_password")
+            if obfs_password:
+                proxy["obfs-password"] = obfs_password
+            elif obfs_type == "salamander":
+                raise ValueError("Hysteria2 salamander obfuscation has no password")
+
+        for output_key, candidates in (
+            ("up", ("up", "up_mbps", "upMbps")),
+            ("down", ("down", "down_mbps", "downMbps")),
+        ):
+            value = next((params[key] for key in candidates if params.get(key)), "")
+            if value:
+                proxy[output_key] = value
+
+        hop_interval = params.get("hop_interval") or params.get("hop-interval")
+        if hop_interval:
+            proxy["hop-interval"] = hop_interval
+        ports = params.get("ports")
+        if ports:
+            proxy["ports"] = ports
+
+        return proxy
+
+    raise ValueError("Unsupported proxy scheme")
+
+
+def build_mihomo_config(uris: list[str]) -> tuple[dict | None, int]:
+    """Build a Mihomo profile from nodes already checked by Via Proxy GET.
+
+    Mihomo supports native VLESS and Hysteria2 outbounds. qWDTT and the
+    separately pinned WDTT entry are intentionally omitted.
+    """
+    proxies: list[dict] = []
+    proxy_names: list[str] = []
+    name_counts: dict[str, int] = {}
+    skipped = 0
+
+    for uri in uris:
+        scheme = urlsplit(uri).scheme.lower()
+        if scheme not in {"vless", "hysteria2"}:
+            skipped += 1
+            continue
+
+        base_name = clean_server_name(unquote(urlsplit(uri).fragment))
+        if not base_name:
+            base_name = f"Сервер {len(proxies) + 1}"
+        next_count = name_counts.get(base_name, 0) + 1
+        name_counts[base_name] = next_count
+        display_name = base_name if next_count == 1 else f"{base_name} {next_count}"
+
+        try:
+            proxy = mihomo_outbound(uri, display_name)
+        except (ValueError, TypeError):
+            skipped += 1
+            continue
+
+        proxies.append(proxy)
+        proxy_names.append(display_name)
+
+    if not proxies:
+        return None, skipped
+
+    config = {
+        "mixed-port": 7890,
+        "allow-lan": False,
+        "mode": "rule",
+        "log-level": "warning",
+        "ipv6": True,
+        "external-controller": "127.0.0.1:9090",
+        "profile": {
+            "store-selected": True,
+            "store-fake-ip": True,
+        },
+        "proxies": proxies,
+        "proxy-groups": [
+            {
+                "name": "Авто",
+                "type": "url-test",
+                "proxies": proxy_names,
+                "url": PROXY_GET_URL,
+                "interval": 300,
+                "tolerance": 100,
+                "lazy": False,
+            },
+            {
+                "name": "Выбор",
+                "type": "select",
+                "proxies": ["Авто", *proxy_names, "DIRECT"],
+            },
+        ],
+        "rules": ["MATCH,Выбор"],
+    }
+    return config, skipped
+
+
+def write_mihomo_file(path: Path, uris: list[str]) -> tuple[bool, int, int]:
+    """Write a Mihomo YAML profile, preserving the previous file if empty.
+
+    JSON is a valid YAML 1.2 subset; emitting it as flow-style YAML avoids adding
+    a third-party serializer dependency to the scheduled parser.
+    """
+    config, skipped = build_mihomo_config(uris)
+    if config is None:
+        return False, 0, skipped
+
+    path.write_text(
+        json.dumps(config, ensure_ascii=False, indent=2) + "\\n",
+        encoding="utf-8",
+    )
+    return True, len(config["proxies"]), skipped
+
 def fetch_source_or_skip(label: str, url: str) -> tuple[list[str], bool]:
     """Fetch one source independently; a broken source must not abort the sync."""
     try:
@@ -1157,6 +1434,17 @@ def main() -> int:
     else:
         print("MIX_SIN.json kept unchanged: no supported sing-box nodes passed Via Proxy GET.")
 
+    mix_mihomo_written, mix_mihomo_count, mix_mihomo_skipped = write_mihomo_file(
+        Path("MIX_MIHOMO.yaml"), checked_middle + checked_whitelist
+    )
+    if mix_mihomo_written:
+        print(
+            f"Updated MIX_MIHOMO.yaml: {mix_mihomo_count} VLESS/Hysteria2 node(s); "
+            f"excluded unsupported Mihomo protocols: {mix_mihomo_skipped}."
+        )
+    else:
+        print("MIX_MIHOMO.yaml kept unchanged: no supported Mihomo nodes passed Via Proxy GET.")
+
     chs_file_servers = checked_middle + [PINNED_WDTT_URI]
     chs_file_servers.sort(key=country_sort_key)
     if blacklist_sources_ok and not (middle_uris and not checked_middle):
@@ -1172,6 +1460,16 @@ def main() -> int:
             )
         else:
             print("CHS_SIN.json kept unchanged: no supported sing-box nodes passed Via Proxy GET.")
+        chs_mihomo_written, chs_mihomo_count, chs_mihomo_skipped = write_mihomo_file(
+            Path("CHS_MIHOMO.yaml"), checked_middle
+        )
+        if chs_mihomo_written:
+            print(
+                f"Updated CHS_MIHOMO.yaml: {chs_mihomo_count} VLESS/Hysteria2 node(s); "
+                f"excluded unsupported Mihomo protocols: {chs_mihomo_skipped}."
+            )
+        else:
+            print("CHS_MIHOMO.yaml kept unchanged: no supported Mihomo nodes passed Via Proxy GET.")
     elif not blacklist_sources_ok:
         print("CHS.txt kept unchanged: all ЧС sources are unavailable or invalid.")
     else:
@@ -1190,6 +1488,16 @@ def main() -> int:
             )
         else:
             print("BS_SIN.json kept unchanged: no supported sing-box nodes passed Via Proxy GET.")
+        bs_mihomo_written, bs_mihomo_count, bs_mihomo_skipped = write_mihomo_file(
+            Path("BS_MIHOMO.yaml"), checked_whitelist
+        )
+        if bs_mihomo_written:
+            print(
+                f"Updated BS_MIHOMO.yaml: {bs_mihomo_count} VLESS/Hysteria2 node(s); "
+                f"excluded unsupported Mihomo protocols: {bs_mihomo_skipped}."
+            )
+        else:
+            print("BS_MIHOMO.yaml kept unchanged: no supported Mihomo nodes passed Via Proxy GET.")
     elif not whitelist_ok:
         print("BS.txt kept unchanged: БС source is unavailable or invalid.")
     else:
