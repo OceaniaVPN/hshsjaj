@@ -51,6 +51,16 @@ jobs:
           go -C /tmp/qwdtt-cli build -trimpath -ldflags="-s -w" \
             -o "$GITHUB_WORKSPACE/.tools/qwdtt-cli" ./cmd/qwdtt-cli
 
+      - name: Install Mihomo for YAML validation
+        run: |
+          mkdir -p .tools
+          MIHOMO_VERSION="1.19.36"
+          curl --fail --location --retry 3 \
+            "https://github.com/MetaCubeX/mihomo/releases/download/v${MIHOMO_VERSION}/mihomo-linux-amd64-v1-v${MIHOMO_VERSION}.gz" \
+            -o /tmp/mihomo.gz
+          gzip -dc /tmp/mihomo.gz > .tools/mihomo
+          chmod +x .tools/mihomo
+
       - name: Validate parser syntax
         run: python -m py_compile scripts/update_mix.py
 
@@ -66,12 +76,22 @@ jobs:
             fi
           done
 
+      - name: Validate generated Mihomo YAML configurations
+        run: |
+          for config in BS_MIHOMO.yaml CHS_MIHOMO.yaml MIX_MIHOMO.yaml; do
+            if [ -f "$config" ]; then
+              echo "Checking $config"
+              .tools/mihomo -t -f "$config"
+            fi
+          done
+
       - name: Commit generated subscription files when changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add mix.txt BS.txt CHS.txt
-          for config in BS_SIN.json CHS_SIN.json MIX_SIN.json; do
+          for config in BS_SIN.json CHS_SIN.json MIX_SIN.json \
+                         BS_MIHOMO.yaml CHS_MIHOMO.yaml MIX_MIHOMO.yaml; do
             if [ -f "$config" ]; then
               git add "$config"
             fi
