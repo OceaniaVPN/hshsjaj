@@ -5,7 +5,7 @@
 #announce: ТГК: @free_vpn123456 Перед использованием нажмите 🔃 А затем на значек спидометра и выберети сервер с минимальным числом
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-vless://00000000-0000-0000-0000-000000000000@example.invalid:1?encryption=none#Обновлено: 28.12.2026 19:10 UTC | Конфигов: 4
+vless://00000000-0000-0000-0000-000000000000@example.invalid:1?encryption=none#Обновлено: 28.12.2026 19:11 UTC | Конфигов: 2
 
 vless://00000000-0000-0000-0000-000000000000@example.invalid:1?encryption=none#Черные списки ⬇️ (ВСЕГДА!!!)
 
@@ -13,6 +13,4 @@ vless://00000000-0000-0000-0000-000000000000@example.invalid:1?encryption=none#�
 vless://00000000-0000-0000-0000-000000000000@example.invalid:1?encryption=none#Белые списки ⬇️
 
 vless://19e85cce-23f3-4a4b-b28d-56104bf245a3@185.253.116.84:443?security=reality&encryption=none&pbk=QpLsU91Oy3VtG-S7wJwUueTD_M0198Ez8tnZl7lnAH4&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=22c4396bd4bc#🇦🇪 ОАЭ
-vless://00000000-0000-0001-0000-000000000000@cdn.playremote.stream:443?encryption=none&type=ws&security=tls&sni=cdn.playremote.stream&fp=chrome&alpn=http%2F1.1&path=%2Fsession-ws&host=cdn.playremote.stream#🇷🇺 Россия
-vless://4054fdc2-ee80-4419-8a8e-d937df4719e2@78.159.250.199:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=free.nalumi.site&fp=firefox&pbk=drY21DHNOr6ezJLA2B10mzTExeJ9-gVBfTBNLwVBtWI&spx=%2F#🇭🇷 Хорватия
 wdtt://212.102.102.175:56000:56001:9000:whf82tbs:0NNVc3UzDukgMe_gFaOUrWSKshWLRpFcddc2bglhjZ8#Германия 🇩🇪 (5GB)
