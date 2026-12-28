@@ -22,16 +22,33 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import parse_qsl, unquote, urlsplit
 
+# Основной ЧС-источник Pozor Bond.
 MAIN_SOURCE_URL = "https://pozor.bond/sub/0kwb61i8c9md"
+
+# БС: MOS HUB + PizdukVPN.
 WHITELIST_SOURCE_URLS = (
+    (
+        "MOS HUB wl",
+        "https://hub.mos.ru/rkp/subs/-/raw/main/wl",
+    ),
     (
         "PizdukVPN wl",
         "https://github.com/PizdukMod/PizdukVPN/raw/refs/heads/main/wl",
     ),
 )
-# No additional blacklist feeds: the supplied pozor.bond subscription is the
-# single ЧС source configured above. Keep this tuple for optional extra feeds.
-BLACKLIST_SOURCE_URLS: tuple[tuple[str, str], ...] = ()
+
+# Дополнительные ЧС: MOS HUB + PizdukVPN. Pozor Bond загружается отдельно
+# через MAIN_SOURCE_URL, поэтому все пять источников обрабатываются независимо.
+BLACKLIST_SOURCE_URLS: tuple[tuple[str, str], ...] = (
+    (
+        "MOS HUB bl",
+        "https://hub.mos.ru/rkp/subs/-/raw/main/bl",
+    ),
+    (
+        "PizdukVPN sub",
+        "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/sub",
+    ),
+)
 
 OUTPUT = Path("mix.txt")
 HEADER_TEMPLATE = Path("CHS.txt")
