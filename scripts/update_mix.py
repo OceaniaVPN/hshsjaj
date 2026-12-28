@@ -812,18 +812,25 @@ def update_info_marker(config_count: int) -> str:
         f"?encryption=none#{label}"
     )
 
-def profile_headers() -> list[str]:
-    if not HEADER_TEMPLATE.exists():
-        raise FileNotFoundError("CHS.txt is missing; cannot build profile headers.")
+def profile_headers(
+    template_path: Path = HEADER_TEMPLATE,
+    profile_title: str | None = PROFILE_TITLE,
+) -> list[str]:
+    """Read profile metadata from a file, optionally replacing its title."""
+    if not template_path.exists():
+        raise FileNotFoundError(f"{template_path} is missing; cannot build profile headers.")
     headers = [
         line.strip()
-        for line in HEADER_TEMPLATE.read_text(encoding="utf-8-sig").splitlines()
+        for line in template_path.read_text(encoding="utf-8-sig").splitlines()
         if line.strip().startswith("#")
     ]
     if not headers:
-        raise ValueError("CHS.txt contains no profile headers.")
+        raise ValueError(f"{template_path} contains no profile headers.")
 
-    title_line = f"#profile-title: {PROFILE_TITLE}"
+    if profile_title is None:
+        return headers
+
+    title_line = f"#profile-title: {profile_title}"
     replaced = False
     result = []
     for line in headers:
@@ -837,47 +844,70 @@ def profile_headers() -> list[str]:
     return result
 
 
+def routing_directives(path: Path) -> list[str]:
+    """Preserve Happ routing directives when rebuilding a profile file."""
+    return [
+        line.strip()
+        for line in path.read_text(encoding="utf-8-sig").splitlines()
+        if line.strip().lower().startswith("happ://")
+    ]
+
+
+def write_profile_file(
+    path: Path,
+    headers: list[str],
+    servers: list[str],
+    directives: list[str],
+) -> None:
+    """Write one standalone profile while preserving its metadata and Happ rules."""
+    lines = headers + [""] + servers
+    if directives:
+        lines += [""] + directives
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
 def fetch_source_or_skip(label: str, url: str) -> tuple[list[str], bool]:
     """Fetch one source independently; a broken source must not abort the sync."""
     try:
         uris = fetch_source_uris(url)
     except Exception as exc:
         print(
-            f"WARNING: {label} source skipped; continuing with remaining sources: {exc}",
+            f"WARNING: {label} unavailable or invalid ({url}); "
+            f"continuing with remaining sources: {exc}",
             file=sys.stderr,
         )
         return [], False
 
-    print(f"Loaded {len(uris)} URI(s) from {label}.")
+    print(f"OK: {label} ({url}) — parsed {len(uris)} config(s).")
     return uris, True
 
 
 def main() -> int:
     # Each subscription source is isolated: DNS, HTTP or parse errors in one
     # source do not prevent the other sources from being used.
-    main_uris, main_ok = fetch_source_or_skip("main", MAIN_SOURCE_URL)
+    main_uris, main_ok = fetch_source_or_skip("ЧС main", MAIN_SOURCE_URL)
 
-    blacklist_results = [
-        fetch_source_or_skip(f"blacklist #{index}", url)
-        for index, url in enumerate(BLACKLIST_SOURCE_URLS, start=1)
-    ]
-    blacklist_uris = merge_unique([
-        uris for uris, ok in blacklist_results if ok
-    ])
+    black_mos_uris, black_mos_ok = fetch_source_or_skip(
+        "ЧС MOS HUB bl", BLACKLIST_SOURCE_URLS[0]
+    )
+    black_pizduk_uris, black_pizduk_ok = fetch_source_or_skip(
+        "ЧС PizdukVPN", BLACKLIST_SOURCE_URLS[1]
+    )
+    blacklist_uris = merge_unique([black_mos_uris, black_pizduk_uris])
 
     whitelist_uris, whitelist_ok = fetch_source_or_skip(
-        "whitelist", WHITELIST_SOURCE_URL
+        "БС MOS HUB wl", WHITELIST_SOURCE_URL
     )
 
+    blacklist_sources_ok = main_ok or black_mos_ok or black_pizduk_ok
+
     successful_sources = (
-        int(main_ok)
-        + sum(1 for _, ok in blacklist_results if ok)
-        + int(whitelist_ok)
+        int(main_ok) + int(black_mos_ok) + int(black_pizduk_ok) + int(whitelist_ok)
     )
     if successful_sources == 0:
         print(
             "All subscription sources failed or contained no supported URI lines; "
-            "keeping the previous mix.txt unchanged.",
+            "keeping mix.txt, BS.txt and CHS.txt unchanged.",
             file=sys.stderr,
         )
         # Treat source outages as a skipped update, not a failed workflow.
@@ -941,8 +971,16 @@ def main() -> int:
         )
         return 1
 
+    # Capture each profile's own metadata and Happ routing rules before
+    # replacing its server list. CHS.txt is also the metadata template for mix.txt.
+    mix_headers = profile_headers(HEADER_TEMPLATE, PROFILE_TITLE)
+    chs_headers = profile_headers(Path("CHS.txt"), profile_title=None)
+    bs_headers = profile_headers(Path("BS.txt"), profile_title=None)
+    chs_directives = routing_directives(Path("CHS.txt"))
+    bs_directives = routing_directives(Path("BS.txt"))
+
     lines = (
-        profile_headers()
+        mix_headers
         + ["", info_marker, "", BLACKLIST_MARKER, ""]
         + checked_middle
         + ["", WHITELIST_MARKER, ""]
@@ -950,6 +988,25 @@ def main() -> int:
         + [PINNED_WDTT_URI]
     )
     OUTPUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    chs_file_servers = checked_middle + [PINNED_WDTT_URI]
+    chs_file_servers.sort(key=country_sort_key)
+    if blacklist_sources_ok and not (middle_uris and not checked_middle):
+        write_profile_file(Path("CHS.txt"), chs_headers, chs_file_servers, chs_directives)
+        print(f"Updated CHS.txt: {len(chs_file_servers)} ЧС server(s).")
+    elif not blacklist_sources_ok:
+        print("CHS.txt kept unchanged: all ЧС sources are unavailable or invalid.")
+    else:
+        print("CHS.txt kept unchanged: ЧС candidates were found, but none passed Via Proxy GET.")
+
+    if whitelist_ok and not (whitelist_candidates and not checked_whitelist):
+        write_profile_file(Path("BS.txt"), bs_headers, checked_whitelist, bs_directives)
+        print(f"Updated BS.txt: {len(checked_whitelist)} БС server(s).")
+    elif not whitelist_ok:
+        print("BS.txt kept unchanged: БС source is unavailable or invalid.")
+    else:
+        print("BS.txt kept unchanged: БС candidates were found, but none passed Via Proxy GET.")
+
     print(
         f"Updated {OUTPUT}: {len(checked_middle)} main/blacklist and "
         f"{len(checked_whitelist)} whitelist URI(s); "
