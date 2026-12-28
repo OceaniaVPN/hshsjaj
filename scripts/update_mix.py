@@ -259,11 +259,30 @@ def fetch_source_uris(url: str) -> list[str]:
             "Accept": "*/*",
         },
     )
-    try:
-        with urllib.request.urlopen(request, timeout=40) as response:
-            payload = response.read(MAX_BYTES + 1)
-    except (urllib.error.URLError, TimeoutError, OSError) as exc:
-        raise RuntimeError(f"Subscription download failed ({url}): {exc}") from exc
+    payload = None
+    last_error: Exception | None = None
+    for attempt in range(1, 4):
+        try:
+            with urllib.request.urlopen(request, timeout=40) as response:
+                payload = response.read(MAX_BYTES + 1)
+            break
+        except urllib.error.HTTPError as exc:
+            # Do not retry permanent HTTP errors such as 404 or 403.
+            raise RuntimeError(f"Subscription download failed ({url}): {exc}") from exc
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            last_error = exc
+            if attempt == 3:
+                break
+            delay = attempt * 3
+            print(
+                f"Temporary download error for {url}; retry {attempt + 1}/3 "
+                f"in {delay}s: {exc}",
+                file=sys.stderr,
+            )
+            time.sleep(delay)
+
+    if payload is None:
+        raise RuntimeError(f"Subscription download failed after 3 attempts ({url}): {last_error}") from last_error
 
     if len(payload) > MAX_BYTES:
         raise RuntimeError(f"Subscription response is larger than 10 MiB: {url}")
