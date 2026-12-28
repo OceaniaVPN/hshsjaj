@@ -887,6 +887,133 @@ def write_profile_file(
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
+def build_singbox_config(uris: list[str]) -> tuple[dict | None, int]:
+    """Build a complete sing-box profile from nodes already checked by Via Proxy GET.
+
+    sing-box has native VLESS and Hysteria2 outbounds. qWDTT and the separately
+    pinned WDTT entry are intentionally not translated into fake/unsupported
+    outbounds.
+    """
+    proxy_outbounds: list[dict] = []
+    proxy_tags: list[str] = []
+    skipped = 0
+
+    for uri in uris:
+        scheme = urlsplit(uri).scheme.lower()
+        if scheme not in {"vless", "hysteria2"}:
+            skipped += 1
+            continue
+
+        index = len(proxy_outbounds) + 1
+        display_name = clean_server_name(unquote(urlsplit(uri).fragment))
+        tag = f"node-{index:03d}" + (f" {display_name}" if display_name else "")
+        try:
+            outbound = sing_box_outbound(uri, tag)
+        except (ValueError, TypeError):
+            skipped += 1
+            continue
+        proxy_outbounds.append(outbound)
+        proxy_tags.append(tag)
+
+    if not proxy_outbounds:
+        return None, skipped
+
+    outbounds = proxy_outbounds + [
+        {
+            "type": "urltest",
+            "tag": "auto",
+            "outbounds": proxy_tags,
+            "url": PROXY_GET_URL,
+            "interval": "5m",
+            "tolerance": 100,
+            "interrupt_exist_connections": True,
+        },
+        {
+            "type": "selector",
+            "tag": "proxy",
+            "outbounds": ["auto", *proxy_tags, "direct"],
+            "default": "auto",
+            "interrupt_exist_connections": True,
+        },
+        {"type": "direct", "tag": "direct"},
+        {"type": "block", "tag": "block"},
+    ]
+
+    config = {
+        "$schema": "https://sing-box.sagernet.org/schema.json",
+        "log": {"level": "warn", "timestamp": True},
+        "dns": {
+            "servers": [
+                {
+                    "type": "https",
+                    "tag": "dns-remote",
+                    "server": "1.1.1.1",
+                    "server_port": 443,
+                    "path": "/dns-query",
+                    "tls": {
+                        "enabled": True,
+                        "server_name": "cloudflare-dns.com",
+                    },
+                    "detour": "proxy",
+                },
+                {"type": "local", "tag": "dns-local"},
+            ],
+            "final": "dns-remote",
+            "strategy": "prefer_ipv4",
+        },
+        "inbounds": [
+            {
+                "type": "tun",
+                "tag": "tun-in",
+                "address": [
+                    "172.19.0.1/30",
+                    "fdfe:dcba:9876::1/126",
+                ],
+                "auto_route": True,
+                "strict_route": True,
+                "stack": "system",
+            },
+            {
+                "type": "mixed",
+                "tag": "mixed-in",
+                "listen": "127.0.0.1",
+                "listen_port": 2080,
+            },
+        ],
+        "outbounds": outbounds,
+        "route": {
+            "rules": [
+                {
+                    "protocol": ["dns"],
+                    "action": "hijack-dns",
+                }
+            ],
+            "final": "proxy",
+            "auto_detect_interface": True,
+            "default_domain_resolver": "dns-local",
+        },
+        "experimental": {
+            "clash_api": {
+                "external_controller": "127.0.0.1:9090",
+            }
+        },
+    }
+    return config, skipped
+
+
+def write_singbox_file(path: Path, uris: list[str]) -> tuple[bool, int, int]:
+    """Write a sing-box JSON profile, preserving the previous file if empty."""
+    config, skipped = build_singbox_config(uris)
+    if config is None:
+        return False, 0, skipped
+
+    path.write_text(
+        json.dumps(config, ensure_ascii=False, indent=2) + "\\n",
+        encoding="utf-8",
+    )
+    return True, len(config["outbounds"]) - 3, skipped
+
+
 def fetch_source_or_skip(label: str, url: str) -> tuple[list[str], bool]:
     """Fetch one source independently; a broken source must not abort the sync."""
     try:
