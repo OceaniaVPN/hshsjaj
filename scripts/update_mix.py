@@ -18,7 +18,7 @@ import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import parse_qsl, unquote, urlsplit
 
@@ -826,7 +826,7 @@ def country_sort_key(uri: str) -> tuple[int, str]:
 
 def update_info_marker(config_count: int) -> str:
     """Create a non-connectable VLESS label with the sync timestamp and node count."""
-    updated_at = datetime.now(timezone.utc).strftime("%d.%m.%Y %H:%M UTC")
+    updated_at = datetime.now(timezone.utc).astimezone(timezone(timedelta(hours=3))).strftime("%d.%m.%Y %H:%M МСК")
     label = f"Обновлено: {updated_at} | Конфигов: {config_count}"
     return (
         "vless://00000000-0000-0000-0000-000000000000@example.invalid:1"
