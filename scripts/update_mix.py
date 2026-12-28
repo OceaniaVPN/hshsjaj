@@ -1008,10 +1008,10 @@ def write_singbox_file(path: Path, uris: list[str]) -> tuple[bool, int, int]:
         return False, 0, skipped
 
     path.write_text(
-        json.dumps(config, ensure_ascii=False, indent=2) + "\\n",
+        json.dumps(config, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
-    return True, len(config["outbounds"]) - 3, skipped
+    return True, len(config["outbounds"]) - 4, skipped
 
 
 def fetch_source_or_skip(label: str, url: str) -> tuple[list[str], bool]:
@@ -1146,11 +1146,32 @@ def main() -> int:
     )
     OUTPUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
+    mix_sin_written, mix_sin_count, mix_sin_skipped = write_singbox_file(
+        Path("MIX_SIN.json"), checked_middle + checked_whitelist
+    )
+    if mix_sin_written:
+        print(
+            f"Updated MIX_SIN.json: {mix_sin_count} VLESS/Hysteria2 node(s); "
+            f"excluded unsupported sing-box protocols: {mix_sin_skipped}."
+        )
+    else:
+        print("MIX_SIN.json kept unchanged: no supported sing-box nodes passed Via Proxy GET.")
+
     chs_file_servers = checked_middle + [PINNED_WDTT_URI]
     chs_file_servers.sort(key=country_sort_key)
     if blacklist_sources_ok and not (middle_uris and not checked_middle):
         write_profile_file(Path("CHS.txt"), chs_headers, chs_file_servers, chs_directives)
         print(f"Updated CHS.txt: {len(chs_file_servers)} ЧС server(s).")
+        chs_sin_written, chs_sin_count, chs_sin_skipped = write_singbox_file(
+            Path("CHS_SIN.json"), checked_middle
+        )
+        if chs_sin_written:
+            print(
+                f"Updated CHS_SIN.json: {chs_sin_count} VLESS/Hysteria2 node(s); "
+                f"excluded unsupported sing-box protocols: {chs_sin_skipped}."
+            )
+        else:
+            print("CHS_SIN.json kept unchanged: no supported sing-box nodes passed Via Proxy GET.")
     elif not blacklist_sources_ok:
         print("CHS.txt kept unchanged: all ЧС sources are unavailable or invalid.")
     else:
@@ -1159,6 +1180,16 @@ def main() -> int:
     if whitelist_ok and not (whitelist_candidates and not checked_whitelist):
         write_profile_file(Path("BS.txt"), bs_headers, checked_whitelist, bs_directives)
         print(f"Updated BS.txt: {len(checked_whitelist)} БС server(s).")
+        bs_sin_written, bs_sin_count, bs_sin_skipped = write_singbox_file(
+            Path("BS_SIN.json"), checked_whitelist
+        )
+        if bs_sin_written:
+            print(
+                f"Updated BS_SIN.json: {bs_sin_count} VLESS/Hysteria2 node(s); "
+                f"excluded unsupported sing-box protocols: {bs_sin_skipped}."
+            )
+        else:
+            print("BS_SIN.json kept unchanged: no supported sing-box nodes passed Via Proxy GET.")
     elif not whitelist_ok:
         print("BS.txt kept unchanged: БС source is unavailable or invalid.")
     else:
