@@ -816,16 +816,51 @@ def profile_headers() -> list[str]:
     return result
 
 
-def main() -> int:
+def fetch_source_or_skip(label: str, url: str) -> tuple[list[str], bool]:
+    """Fetch one source independently; a broken source must not abort the sync."""
     try:
-        main_uris = fetch_source_uris(MAIN_SOURCE_URL)
-        blacklist_uris = merge_unique([
-            fetch_source_uris(url) for url in BLACKLIST_SOURCE_URLS
-        ])
-        whitelist_uris = fetch_source_uris(WHITELIST_SOURCE_URL)
-    except RuntimeError as exc:
-        print(str(exc), file=sys.stderr)
-        return 1
+        uris = fetch_source_uris(url)
+    except Exception as exc:
+        print(
+            f"WARNING: {label} source skipped; continuing with remaining sources: {exc}",
+            file=sys.stderr,
+        )
+        return [], False
+
+    print(f"Loaded {len(uris)} URI(s) from {label}.")
+    return uris, True
+
+
+def main() -> int:
+    # Each subscription source is isolated: DNS, HTTP or parse errors in one
+    # source do not prevent the other sources from being used.
+    main_uris, main_ok = fetch_source_or_skip("main", MAIN_SOURCE_URL)
+
+    blacklist_results = [
+        fetch_source_or_skip(f"blacklist #{index}", url)
+        for index, url in enumerate(BLACKLIST_SOURCE_URLS, start=1)
+    ]
+    blacklist_uris = merge_unique([
+        uris for uris, ok in blacklist_results if ok
+    ])
+
+    whitelist_uris, whitelist_ok = fetch_source_or_skip(
+        "whitelist", WHITELIST_SOURCE_URL
+    )
+
+    successful_sources = (
+        int(main_ok)
+        + sum(1 for _, ok in blacklist_results if ok)
+        + int(whitelist_ok)
+    )
+    if successful_sources == 0:
+        print(
+            "All subscription sources failed or contained no supported URI lines; "
+            "keeping the previous mix.txt unchanged.",
+            file=sys.stderr,
+        )
+        # Treat source outages as a skipped update, not a failed workflow.
+        return 0
 
     singbox_binary = find_binary("sing-box")
     if not singbox_binary:
@@ -892,6 +927,7 @@ def main() -> int:
         f"Via Proxy GET successful: {middle_ok + white_ok}; "
         f"failed/unsupported: {middle_failed + white_failed}; "
         f"duplicate IP entries removed: {duplicate_count}; "
+        f"subscription sources parsed: {successful_sources}; "
         "pinned WDTT entries appended: 1 (not Via Proxy GET-tested)."
     )
     if not qwdtt_binary and any(urlsplit(uri).scheme.lower() == "qwdtt" for uri in middle_uris + whitelist_candidates):
