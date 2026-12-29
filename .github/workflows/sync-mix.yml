@@ -6,6 +6,12 @@ on:
   schedule:
     - cron: "17,47 * * * *"
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Force an update even if the latest subscription is still fresh"
+        required: false
+        default: false
+        type: boolean
   push:
     paths:
       - ".github/workflows/sync-mix.yml"
@@ -32,7 +38,7 @@ jobs:
       # at least 40 minutes old. Manual and code-change runs always proceed.
       - name: Skip redundant scheduled run when subscriptions are fresh
         id: freshness
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.force != true)
         shell: bash
         run: |
           python3 - <<'PY'
@@ -61,7 +67,7 @@ jobs:
           age = datetime.now(timezone.utc) - updated_at.astimezone(timezone.utc)
           print(f"Last published update age: {age}.")
 
-          if timedelta(0) <= age < timedelta(minutes=40):
+          if timedelta(0) <= age < timedelta(minutes=55):
               print("Subscriptions are fresh; skipping this redundant scheduled run.")
               with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
                   output.write("skip=true\n")
