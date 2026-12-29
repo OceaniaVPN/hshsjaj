@@ -11,7 +11,56 @@
   },
   "proxies": [
     {
+      "name": "🇬🇧 Великобритания",
+      "type": "vless",
+      "server": "82.202.183.10",
+      "port": 443,
+      "uuid": "e680b3db-0157-46b3-a85e-de7a8c58f781",
+      "udp": true,
+      "tls": true,
+      "servername": "cdn.werfad.online",
+      "network": "ws",
+      "ws-opts": {
+        "path": "/ws/ek7Qp2mZ"
+      }
+    },
+    {
+      "name": "🇬🇧 Великобритания 2",
+      "type": "vless",
+      "server": "82.202.176.140",
+      "port": 443,
+      "uuid": "d2acd8c0-0b3b-4bf3-b1d5-91b1fa40daa0",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "api-01.cloudcdn.pw",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI",
+        "short-id": ""
+      },
+      "network": "tcp"
+    },
+    {
       "name": "🇩🇪 Германия",
+      "type": "vless",
+      "server": "188.225.62.37",
+      "port": 443,
+      "uuid": "f1cdc512-1061-4f94-86f7-cac1870f5b9b",
+      "udp": true,
+      "tls": true,
+      "servername": "xcterm.com",
+      "alpn": [
+        "h2"
+      ],
+      "client-fingerprint": "firefox",
+      "network": "grpc",
+      "grpc-opts": {
+        "grpc-service-name": "xcterm.de"
+      }
+    },
+    {
+      "name": "🇩🇪 Германия 2",
       "type": "vless",
       "server": "31.128.44.12",
       "port": 443,
@@ -28,7 +77,7 @@
       "network": "tcp"
     },
     {
-      "name": "🇩🇪 Германия 2",
+      "name": "🇩🇪 Германия 3",
       "type": "vless",
       "server": "45.8.146.172",
       "port": 443,
@@ -45,7 +94,7 @@
       "network": "tcp"
     },
     {
-      "name": "🇩🇪 Германия 3",
+      "name": "🇩🇪 Германия 4",
       "type": "vless",
       "server": "157.22.192.233",
       "port": 443,
@@ -62,7 +111,7 @@
       "network": "tcp"
     },
     {
-      "name": "🇩🇪 Германия 4",
+      "name": "🇩🇪 Германия 5",
       "type": "vless",
       "server": "212.109.218.189",
       "port": 443,
@@ -77,27 +126,6 @@
         "short-id": "0c203e78519eb899"
       },
       "network": "tcp"
-    },
-    {
-      "name": "🇩🇪 Германия 5",
-      "type": "vless",
-      "server": "45.146.165.107",
-      "port": 443,
-      "uuid": "cc762291-9400-426b-893d-c946555e8686",
-      "udp": true,
-      "tls": true,
-      "servername": "sub.veylr.org",
-      "alpn": [
-        "http/1.1"
-      ],
-      "client-fingerprint": "firefox",
-      "network": "ws",
-      "ws-opts": {
-        "path": "/api/v2/updates",
-        "headers": {
-          "Host": "veylr.org"
-        }
-      }
     },
     {
       "name": "🇳🇱 Нидерланды",
@@ -138,22 +166,70 @@
     {
       "name": "🇳🇱 Нидерланды 3",
       "type": "vless",
-      "server": "91.185.83.25",
+      "server": "91.220.109.3",
+      "port": 459,
+      "uuid": "9840a6b3-f567-46c0-83fe-a2dc54371acb",
+      "udp": true,
+      "tls": true,
+      "servername": "s4.24buratino.ru",
+      "network": "grpc",
+      "grpc-opts": {
+        "grpc-service-name": "buratino"
+      }
+    },
+    {
+      "name": "🇳🇱 Нидерланды 4",
+      "type": "vless",
+      "server": "185.65.148.132",
       "port": 443,
-      "uuid": "7d979fcb-299c-4b9d-8697-4e9048291ffe",
+      "uuid": "0a04f1e8-f1e1-4393-aad8-8130f7826b1d",
       "udp": true,
       "flow": "xtls-rprx-vision",
       "tls": true,
-      "servername": "stop.ifixlab.org",
+      "servername": "bk8pjaaqzzq8.save-node.com",
       "client-fingerprint": "firefox",
       "reality-opts": {
-        "public-key": "0D01nocZcygRdRYxappT_jS_0y7pDIjlWkkOrfe2-jI",
-        "short-id": "cce8423452ad07d5"
+        "public-key": "6s9ScOhjVLCaH0P_rWWi3fkr1xsd-HCxQzRjPTG9PyI",
+        "short-id": "7e2a9d4c5f18b0"
       },
       "network": "tcp"
     },
     {
-      "name": "🇳🇱 Нидерланды 4",
+      "name": "🇳🇱 Нидерланды 5",
+      "type": "vless",
+      "server": "185.86.147.33",
+      "port": 8443,
+      "uuid": "d50399b4-6a8b-4487-8fff-3fe4b95147fd",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "rutube.ru",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "Zim_1H3GajrAwUc4RiqhtdVNOdwEmFCA3L8P7HkxyQg",
+        "short-id": "e40a5bb7e7c42857"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇳🇱 Нидерланды 6",
+      "type": "vless",
+      "server": "5.59.205.80",
+      "port": 443,
+      "uuid": "10608817-bd47-4d0c-a8ed-08d067d7763f",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "nl.chick-chirik.com",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "aLdyGbloIzzeClW7_SPWL0IZpcaUWsA7rlmbNieggWk",
+        "short-id": "0894e51863b5c395"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇳🇱 Нидерланды 7",
       "type": "vless",
       "server": "31.207.77.90",
       "port": 8443,
@@ -174,7 +250,53 @@
       }
     },
     {
+      "name": "🇵🇱 Польша",
+      "type": "vless",
+      "server": "201.51.6.57",
+      "port": 443,
+      "uuid": "4331e035-94cc-40b0-b649-e3a4718d4f46",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "pl.obscyx.xyz",
+      "network": "tcp"
+    },
+    {
+      "name": "🇵🇱 Польша 2",
+      "type": "vless",
+      "server": "185.86.145.82",
+      "port": 9443,
+      "uuid": "d50399b4-6a8b-4487-8fff-3fe4b95147fd",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "mail.ru",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "lKV74DJlv-0KY677YfuQG476ALwzfLYnke8PKrndzUg",
+        "short-id": "7709c74800af95ee"
+      },
+      "network": "tcp"
+    },
+    {
       "name": "🇷🇺 Россия",
+      "type": "vless",
+      "server": "83.166.236.29",
+      "port": 443,
+      "uuid": "95425f57-e1f3-4389-987f-6a32599e5cfd",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "terrain.justext.space",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "t8aH4xSec-bs7fAAeDT-zARIJO9XbFfqlUeA65IP-TE",
+        "short-id": "1b4606dfa74f3ab1"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇷🇺 Россия 2",
       "type": "vless",
       "server": "cdn.playremote.stream",
       "port": 443,
@@ -215,6 +337,23 @@
     {
       "name": "🇫🇮 Финляндия",
       "type": "vless",
+      "server": "176.108.246.235",
+      "port": 443,
+      "uuid": "56eefeb6-cbb2-4f38-8074-635a9d921d8b",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "ru-cdn.cdn-ozon.icu",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs",
+        "short-id": "ad0cb77acd87a7ca"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇫🇮 Финляндия 2",
+      "type": "vless",
       "server": "201.34.151.247",
       "port": 455,
       "uuid": "841c058b-4667-43ca-9b61-d6d8cb98b8f4",
@@ -229,6 +368,41 @@
       "grpc-opts": {
         "grpc-service-name": "buratino"
       }
+    },
+    {
+      "name": "🇫🇮 Финляндия 3",
+      "type": "vless",
+      "server": "46.229.214.66",
+      "port": 455,
+      "uuid": "abc7cb99-684e-4e62-87ba-6b8a388a990c",
+      "udp": true,
+      "tls": true,
+      "servername": "s2.24buratino.ru",
+      "alpn": [
+        "h2"
+      ],
+      "client-fingerprint": "firefox",
+      "network": "grpc",
+      "grpc-opts": {
+        "grpc-service-name": "buratino"
+      }
+    },
+    {
+      "name": "🇫🇮 Финляндия 4",
+      "type": "vless",
+      "server": "109.73.198.216",
+      "port": 443,
+      "uuid": "542883ce-3b8f-4750-906c-a9ee56295816",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "iprofbuh.ru",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "5lT6zFjOVuc0ksNlNmV7Kxm6oksjHXYvOjceja-rUGU",
+        "short-id": "a1fcf368e8d53055"
+      },
+      "network": "tcp"
     },
     {
       "name": "🇫🇷 Франция",
@@ -246,6 +420,22 @@
         "short-id": "66b0cc1f14a27ff9"
       },
       "network": "tcp"
+    },
+    {
+      "name": "🇸🇪 Швеция",
+      "type": "vless",
+      "server": "153.80.254.18",
+      "port": 55417,
+      "uuid": "ef7cd9af-67eb-43c1-9742-72868f3b1ba9",
+      "udp": true,
+      "tls": true,
+      "servername": "a146d5t.se4.velloran.shop",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "QdcwgALluiR3_K1in0qvUpzJAeXUzHPPca6jEJCyiDo",
+        "short-id": "eb6efdfc3050f094"
+      },
+      "network": "tcp"
     }
   ],
   "proxy-groups": [
@@ -253,6 +443,8 @@
       "name": "Авто",
       "type": "url-test",
       "proxies": [
+        "🇬🇧 Великобритания",
+        "🇬🇧 Великобритания 2",
         "🇩🇪 Германия",
         "🇩🇪 Германия 2",
         "🇩🇪 Германия 3",
@@ -262,10 +454,20 @@
         "🇳🇱 Нидерланды 2",
         "🇳🇱 Нидерланды 3",
         "🇳🇱 Нидерланды 4",
+        "🇳🇱 Нидерланды 5",
+        "🇳🇱 Нидерланды 6",
+        "🇳🇱 Нидерланды 7",
+        "🇵🇱 Польша",
+        "🇵🇱 Польша 2",
         "🇷🇺 Россия",
+        "🇷🇺 Россия 2",
         "🇺🇸 США",
         "🇫🇮 Финляндия",
-        "🇫🇷 Франция"
+        "🇫🇮 Финляндия 2",
+        "🇫🇮 Финляндия 3",
+        "🇫🇮 Финляндия 4",
+        "🇫🇷 Франция",
+        "🇸🇪 Швеция"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": 300,
@@ -277,6 +479,8 @@
       "type": "select",
       "proxies": [
         "Авто",
+        "🇬🇧 Великобритания",
+        "🇬🇧 Великобритания 2",
         "🇩🇪 Германия",
         "🇩🇪 Германия 2",
         "🇩🇪 Германия 3",
@@ -286,10 +490,20 @@
         "🇳🇱 Нидерланды 2",
         "🇳🇱 Нидерланды 3",
         "🇳🇱 Нидерланды 4",
+        "🇳🇱 Нидерланды 5",
+        "🇳🇱 Нидерланды 6",
+        "🇳🇱 Нидерланды 7",
+        "🇵🇱 Польша",
+        "🇵🇱 Польша 2",
         "🇷🇺 Россия",
+        "🇷🇺 Россия 2",
         "🇺🇸 США",
         "🇫🇮 Финляндия",
+        "🇫🇮 Финляндия 2",
+        "🇫🇮 Финляндия 3",
+        "🇫🇮 Финляндия 4",
         "🇫🇷 Франция",
+        "🇸🇪 Швеция",
         "DIRECT"
       ]
     }
