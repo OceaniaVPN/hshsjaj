@@ -37,8 +37,8 @@ WHITELIST_SOURCE_URLS = (
     ),
 )
 
-# Дополнительные ЧС: MOS HUB + PizdukVPN. Pozor Bond загружается отдельно
-# через MAIN_SOURCE_URL, поэтому все пять источников обрабатываются независимо.
+# Дополнительные ЧС: MOS HUB + PizdukVPN + Mifa Frog. Pozor Bond загружается отдельно
+# через MAIN_SOURCE_URL, поэтому все шесть источников обрабатываются независимо.
 BLACKLIST_SOURCE_URLS: tuple[tuple[str, str], ...] = (
     (
         "MOS HUB bl",
@@ -47,6 +47,10 @@ BLACKLIST_SOURCE_URLS: tuple[tuple[str, str], ...] = (
     (
         "PizdukVPN sub",
         "https://raw.githubusercontent.com/PizdukMod/PizdukVPN/refs/heads/main/sub",
+    ),
+    (
+        "Mifa Frog",
+        "https://mifa.world/frog",
     ),
 )
 
