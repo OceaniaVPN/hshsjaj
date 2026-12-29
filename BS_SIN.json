@@ -48,29 +48,50 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "node-001 🇪🇸 Испания",
-      "server": "188.225.62.37",
+      "tag": "node-001 🇩🇪 Германия",
+      "server": "185.244.163.19",
       "server_port": 443,
-      "uuid": "f1cdc512-1061-4f94-86f7-cac1870f5b9b",
+      "uuid": "2c6a3a26-6971-4011-8f09-3caa3338d775",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xcterm.com",
-        "alpn": [
-          "h2"
-        ],
+        "server_name": "assets-ss-4.worlds-aii-agents.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "3aoFhS4h13tXzuhV71yIkBmMPe_MJEv-6qGgcTV07Tc",
+          "short_id": "1cbed99e4d3aec06"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "xcterm.de"
       }
     },
     {
       "type": "vless",
-      "tag": "node-002 🇳🇱 Нидерланды",
+      "tag": "node-002 🇩🇪 Германия",
+      "server": "vr.nehtar.ru",
+      "server_port": 443,
+      "uuid": "4cb693b4-3d8e-43f3-858f-2e0bb0718a3a",
+      "tls": {
+        "enabled": true,
+        "server_name": "vr.nehtar.ru",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-003 🇳🇱 Нидерланды",
       "server": "83.147.246.101",
       "server_port": 459,
       "uuid": "e18b43e0-a21e-429d-9ad1-2f03a45c7bcc",
@@ -84,21 +105,6 @@
           "enabled": true,
           "fingerprint": "firefox"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "buratino"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-003 🇳🇱 Нидерланды",
-      "server": "72.56.247.88",
-      "server_port": 459,
-      "uuid": "e71b1e0e-914b-4924-9c31-c9eb83b43512",
-      "tls": {
-        "enabled": true,
-        "server_name": "s12.24buratino.ru"
       },
       "transport": {
         "type": "grpc",
@@ -121,79 +127,17 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "node-005 🇳🇱 Нидерланды",
-      "server": "84.38.185.57",
-      "server_port": 36109,
-      "password": "1798670539:4d35323b-a292-4fc3-b61d-2d9dc5b51cfe:lZjQyqw25Ig4OsD1SaoOdeXfquAw56wka3ru_vqFayY",
-      "tls": {
-        "enabled": true,
-        "server_name": "nl3.lumacache.com",
-        "alpn": [
-          "h3"
-        ]
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "9bb2b3afa0f45b0a269b715272dfddf83fada486866b1d2f"
-      }
-    },
-    {
       "type": "vless",
-      "tag": "node-006 🇳🇱 Нидерланды",
-      "server": "45.12.19.163",
-      "server_port": 8443,
-      "uuid": "cc762291-9400-426b-893d-c946555e8686",
-      "tls": {
-        "enabled": true,
-        "server_name": "veylr.org",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/api/v2/events",
-        "headers": {
-          "Host": "veylr.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-007 🇳🇴 Норвегия",
-      "server": "85.249.128.34",
-      "server_port": 443,
-      "uuid": "3049b857-6869-401a-9e02-9b2b8e4562ff",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "xd2.nimbus.by",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "WRCpRM5w6BgdgEcpezGM3j8X5N_vEEdAE1WAIJcpnVY",
-          "short_id": "607d81a7ac93f3d9"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-008 🇷🇺 Россия",
+      "tag": "node-005 🇷🇺 Россия",
       "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
-      "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
         "server_name": "cdn.playremote.stream",
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -208,61 +152,14 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "node-009 🇷🇸 Сербия",
-      "server": "78.159.250.199",
-      "server_port": 443,
-      "uuid": "4054fdc2-ee80-4419-8a8e-d937df4719e2",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "free.nalumi.site",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "drY21DHNOr6ezJLA2B10mzTExeJ9-gVBfTBNLwVBtWI",
-          "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-010 🇸🇪 Швеция",
-      "server": "85.249.128.33",
-      "server_port": 80,
-      "uuid": "3049b857-6869-401a-9e02-9b2b8e4562ff",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "xd1.nimbus.by",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "ZbbyRodDnimzZxYMPkxNzJaQPQ14pgkZ0Pm1xEk1FAE",
-          "short_id": "94fe8b2415df7342"
-        }
-      }
-    },
-    {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "node-001 🇪🇸 Испания",
-        "node-002 🇳🇱 Нидерланды",
+        "node-001 🇩🇪 Германия",
+        "node-002 🇩🇪 Германия",
         "node-003 🇳🇱 Нидерланды",
         "node-004 🇳🇱 Нидерланды",
-        "node-005 🇳🇱 Нидерланды",
-        "node-006 🇳🇱 Нидерланды",
-        "node-007 🇳🇴 Норвегия",
-        "node-008 🇷🇺 Россия",
-        "node-009 🇷🇸 Сербия",
-        "node-010 🇸🇪 Швеция"
+        "node-005 🇷🇺 Россия"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -274,16 +171,11 @@
       "tag": "proxy",
       "outbounds": [
         "auto",
-        "node-001 🇪🇸 Испания",
-        "node-002 🇳🇱 Нидерланды",
+        "node-001 🇩🇪 Германия",
+        "node-002 🇩🇪 Германия",
         "node-003 🇳🇱 Нидерланды",
         "node-004 🇳🇱 Нидерланды",
-        "node-005 🇳🇱 Нидерланды",
-        "node-006 🇳🇱 Нидерланды",
-        "node-007 🇳🇴 Норвегия",
-        "node-008 🇷🇺 Россия",
-        "node-009 🇷🇸 Сербия",
-        "node-010 🇸🇪 Швеция",
+        "node-005 🇷🇺 Россия",
         "direct"
       ],
       "default": "auto",

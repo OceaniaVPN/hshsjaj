@@ -11,21 +11,38 @@
   },
   "proxies": [
     {
-      "name": "🇪🇸 Испания",
+      "name": "🇩🇪 Германия",
       "type": "vless",
-      "server": "188.225.62.37",
+      "server": "185.244.163.19",
       "port": 443,
-      "uuid": "f1cdc512-1061-4f94-86f7-cac1870f5b9b",
+      "uuid": "2c6a3a26-6971-4011-8f09-3caa3338d775",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "assets-ss-4.worlds-aii-agents.com",
+      "client-fingerprint": "chrome",
+      "reality-opts": {
+        "public-key": "3aoFhS4h13tXzuhV71yIkBmMPe_MJEv-6qGgcTV07Tc",
+        "short-id": "1cbed99e4d3aec06"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇩🇪 Германия 2",
+      "type": "vless",
+      "server": "vr.nehtar.ru",
+      "port": 443,
+      "uuid": "4cb693b4-3d8e-43f3-858f-2e0bb0718a3a",
       "udp": true,
       "tls": true,
-      "servername": "xcterm.com",
+      "servername": "vr.nehtar.ru",
       "alpn": [
-        "h2"
+        "http/1.1"
       ],
-      "client-fingerprint": "firefox",
-      "network": "grpc",
-      "grpc-opts": {
-        "grpc-service-name": "xcterm.de"
+      "client-fingerprint": "chrome",
+      "network": "ws",
+      "ws-opts": {
+        "path": "/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9"
       }
     },
     {
@@ -49,20 +66,6 @@
     {
       "name": "🇳🇱 Нидерланды 2",
       "type": "vless",
-      "server": "72.56.247.88",
-      "port": 459,
-      "uuid": "e71b1e0e-914b-4924-9c31-c9eb83b43512",
-      "udp": true,
-      "tls": true,
-      "servername": "s12.24buratino.ru",
-      "network": "grpc",
-      "grpc-opts": {
-        "grpc-service-name": "buratino"
-      }
-    },
-    {
-      "name": "🇳🇱 Нидерланды 3",
-      "type": "vless",
       "server": "91.220.109.3",
       "port": 459,
       "uuid": "9840a6b3-f567-46c0-83fe-a2dc54371acb",
@@ -75,66 +78,17 @@
       }
     },
     {
-      "name": "🇳🇱 Нидерланды 4",
-      "type": "hysteria2",
-      "server": "84.38.185.57",
-      "port": 36109,
-      "password": "1798670539:4d35323b-a292-4fc3-b61d-2d9dc5b51cfe:lZjQyqw25Ig4OsD1SaoOdeXfquAw56wka3ru_vqFayY",
-      "sni": "nl3.lumacache.com",
-      "alpn": [
-        "h3"
-      ],
-      "obfs": "salamander",
-      "obfs-password": "9bb2b3afa0f45b0a269b715272dfddf83fada486866b1d2f"
-    },
-    {
-      "name": "🇳🇱 Нидерланды 5",
-      "type": "vless",
-      "server": "45.12.19.163",
-      "port": 8443,
-      "uuid": "cc762291-9400-426b-893d-c946555e8686",
-      "udp": true,
-      "tls": true,
-      "servername": "veylr.org",
-      "alpn": [
-        "http/1.1"
-      ],
-      "client-fingerprint": "firefox",
-      "network": "ws",
-      "ws-opts": {
-        "path": "/api/v2/events",
-        "headers": {
-          "Host": "veylr.org"
-        }
-      }
-    },
-    {
-      "name": "🇳🇴 Норвегия",
-      "type": "vless",
-      "server": "85.249.128.34",
-      "port": 443,
-      "uuid": "3049b857-6869-401a-9e02-9b2b8e4562ff",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "xd2.nimbus.by",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "WRCpRM5w6BgdgEcpezGM3j8X5N_vEEdAE1WAIJcpnVY",
-        "short-id": "607d81a7ac93f3d9"
-      },
-      "network": "tcp"
-    },
-    {
       "name": "🇷🇺 Россия",
       "type": "vless",
       "server": "cdn.playremote.stream",
       "port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
       "udp": true,
-      "packet-encoding": "xudp",
       "tls": true,
       "servername": "cdn.playremote.stream",
+      "alpn": [
+        "http/1.1"
+      ],
       "client-fingerprint": "chrome",
       "network": "ws",
       "ws-opts": {
@@ -143,40 +97,6 @@
           "Host": "cdn.playremote.stream"
         }
       }
-    },
-    {
-      "name": "🇷🇸 Сербия",
-      "type": "vless",
-      "server": "78.159.250.199",
-      "port": 443,
-      "uuid": "4054fdc2-ee80-4419-8a8e-d937df4719e2",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "free.nalumi.site",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "drY21DHNOr6ezJLA2B10mzTExeJ9-gVBfTBNLwVBtWI",
-        "short-id": ""
-      },
-      "network": "tcp"
-    },
-    {
-      "name": "🇸🇪 Швеция",
-      "type": "vless",
-      "server": "85.249.128.33",
-      "port": 80,
-      "uuid": "3049b857-6869-401a-9e02-9b2b8e4562ff",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "xd1.nimbus.by",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "ZbbyRodDnimzZxYMPkxNzJaQPQ14pgkZ0Pm1xEk1FAE",
-        "short-id": "94fe8b2415df7342"
-      },
-      "network": "tcp"
     }
   ],
   "proxy-groups": [
@@ -184,16 +104,11 @@
       "name": "Авто",
       "type": "url-test",
       "proxies": [
-        "🇪🇸 Испания",
+        "🇩🇪 Германия",
+        "🇩🇪 Германия 2",
         "🇳🇱 Нидерланды",
         "🇳🇱 Нидерланды 2",
-        "🇳🇱 Нидерланды 3",
-        "🇳🇱 Нидерланды 4",
-        "🇳🇱 Нидерланды 5",
-        "🇳🇴 Норвегия",
-        "🇷🇺 Россия",
-        "🇷🇸 Сербия",
-        "🇸🇪 Швеция"
+        "🇷🇺 Россия"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": 300,
@@ -205,16 +120,11 @@
       "type": "select",
       "proxies": [
         "Авто",
-        "🇪🇸 Испания",
+        "🇩🇪 Германия",
+        "🇩🇪 Германия 2",
         "🇳🇱 Нидерланды",
         "🇳🇱 Нидерланды 2",
-        "🇳🇱 Нидерланды 3",
-        "🇳🇱 Нидерланды 4",
-        "🇳🇱 Нидерланды 5",
-        "🇳🇴 Норвегия",
         "🇷🇺 Россия",
-        "🇷🇸 Сербия",
-        "🇸🇪 Швеция",
         "DIRECT"
       ]
     }
