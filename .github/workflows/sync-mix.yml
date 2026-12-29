@@ -48,7 +48,7 @@ jobs:
 
           text = mix_file.read_text(encoding="utf-8-sig", errors="replace")
           match = re.search(
-              r"Обновлено:\\s*(\\d{2}\\.\\d{2}\\.\\d{4})\\s+(\\d{2}:\\d{2})\\s*МСК",
+              r"Обновлено:\s*(\d{2}\.\d{2}\.\d{4})\s+(\d{2}:\d{2})\s*МСК",
               text,
           )
           if not match:
@@ -64,7 +64,7 @@ jobs:
           if timedelta(0) <= age < timedelta(minutes=40):
               print("Subscriptions are fresh; skipping this redundant scheduled run.")
               with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
-                  output.write("skip=true\\n")
+                  output.write("skip=true\n")
           else:
               print("Subscriptions are stale or timestamp is in the future; running update.")
           PY
