@@ -48,43 +48,44 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "node-001 🇨🇦 Канада",
-      "server": "78.159.250.199",
+      "tag": "node-001 🇩🇪 Германия",
+      "server": "188.225.62.37",
       "server_port": 443,
-      "uuid": "4054fdc2-ee80-4419-8a8e-d937df4719e2",
-      "flow": "xtls-rprx-vision",
+      "uuid": "f1cdc512-1061-4f94-86f7-cac1870f5b9b",
       "tls": {
         "enabled": true,
-        "server_name": "free.nalumi.site",
+        "server_name": "xcterm.com",
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "drY21DHNOr6ezJLA2B10mzTExeJ9-gVBfTBNLwVBtWI",
-          "short_id": ""
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "xcterm.de"
       }
     },
     {
       "type": "vless",
-      "tag": "node-002 🇦🇪 ОАЭ",
-      "server": "185.253.116.84",
+      "tag": "node-002 🇩🇪 Германия",
+      "server": "157.22.192.233",
       "server_port": 443,
-      "uuid": "19e85cce-23f3-4a4b-b28d-56104bf245a3",
+      "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "www.wildberries.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "QpLsU91Oy3VtG-S7wJwUueTD_M0198Ez8tnZl7lnAH4",
-          "short_id": "22c4396bd4bc"
+          "public_key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
+          "short_id": "843f1527bf032568"
         }
       }
     },
@@ -115,22 +116,43 @@
     },
     {
       "type": "vless",
-      "tag": "node-004 🇸🇦 Саудовская Аравия",
-      "server": "185.253.118.245",
-      "server_port": 443,
-      "uuid": "a08a6704-b6c0-4893-bdf2-da13f935e58f",
+      "tag": "node-004 🇺🇸 США",
+      "server": "153.80.254.28",
+      "server_port": 39156,
+      "uuid": "2f3bd0d8-8fbd-4ca6-881c-b47190bc7a4c",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.ubuntu.com",
+        "server_name": "271406t.us6.brisbyne.shop",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw",
-          "short_id": "cd62f7ddf72a2dcc"
+          "public_key": "-KBzt9ibCbViMEiRz52IkmCdOzH1FPK8rNcH7gtuYQ4",
+          "short_id": "692d9ed6155c3a47"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-005 🇫🇷 Франция",
+      "server": "45.8.147.155",
+      "server_port": 443,
+      "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.asus.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA",
+          "short_id": "66b0cc1f14a27ff9"
         }
       }
     },
@@ -138,10 +160,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "node-001 🇨🇦 Канада",
-        "node-002 🇦🇪 ОАЭ",
+        "node-001 🇩🇪 Германия",
+        "node-002 🇩🇪 Германия",
         "node-003 🇷🇺 Россия",
-        "node-004 🇸🇦 Саудовская Аравия"
+        "node-004 🇺🇸 США",
+        "node-005 🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -153,10 +176,11 @@
       "tag": "proxy",
       "outbounds": [
         "auto",
-        "node-001 🇨🇦 Канада",
-        "node-002 🇦🇪 ОАЭ",
+        "node-001 🇩🇪 Германия",
+        "node-002 🇩🇪 Германия",
         "node-003 🇷🇺 Россия",
-        "node-004 🇸🇦 Саудовская Аравия",
+        "node-004 🇺🇸 США",
+        "node-005 🇫🇷 Франция",
         "direct"
       ],
       "default": "auto",
