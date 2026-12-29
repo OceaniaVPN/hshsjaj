@@ -5,6 +5,7 @@
 #announce: ТГК: @free_vpn123456 !!!! Передд использованием нажмите 🔃 А затем на значек спидометра и выберети сервер с минимальным числом
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
+vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?flow=xtls-rprx-vision&security=reality&sni=www.logitech.com&fp=firefox&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&sid=f78bf48629ccc913#🇩🇪 Германия
 vless://235235d8-698d-4d1e-8174-f81d8ec0991d@157.22.192.233:443?flow=xtls-rprx-vision&security=reality&sni=www.wildberries.ru&fp=firefox&pbk=H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI&sid=843f1527bf032568#🇩🇪 Германия
 vless://83c44052-7b61-4b4e-8e23-7f7e27c6ce16@212.109.218.189:443?flow=xtls-rprx-vision&security=reality&sni=www.lenovo.com&fp=firefox&pbk=HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE&sid=0c203e78519eb899#🇩🇪 Германия
 vless://cc762291-9400-426b-893d-c946555e8686@45.146.165.107:443?security=tls&sni=sub.veylr.org&alpn=http%2F1.1&fp=firefox&type=ws&host=veylr.org&path=%2Fapi%2Fv2%2Fupdates#🇩🇪 Германия

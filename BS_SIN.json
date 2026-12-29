@@ -49,6 +49,27 @@
     {
       "type": "vless",
       "tag": "node-001 🇩🇪 Германия",
+      "server": "45.8.146.172",
+      "server_port": 443,
+      "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.logitech.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg",
+          "short_id": "f78bf48629ccc913"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-002 🇩🇪 Германия",
       "server": "157.22.192.233",
       "server_port": 443,
       "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
@@ -69,7 +90,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-002 🇩🇪 Германия",
+      "tag": "node-003 🇩🇪 Германия",
       "server": "212.109.218.189",
       "server_port": 443,
       "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
@@ -90,7 +111,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-003 🇩🇪 Германия",
+      "tag": "node-004 🇩🇪 Германия",
       "server": "45.146.165.107",
       "server_port": 443,
       "uuid": "cc762291-9400-426b-893d-c946555e8686",
@@ -115,7 +136,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-004 🇷🇺 Россия",
+      "tag": "node-005 🇷🇺 Россия",
       "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -140,7 +161,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-005 🇫🇷 Франция",
+      "tag": "node-006 🇫🇷 Франция",
       "server": "45.8.147.155",
       "server_port": 443,
       "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
@@ -166,8 +187,9 @@
         "node-001 🇩🇪 Германия",
         "node-002 🇩🇪 Германия",
         "node-003 🇩🇪 Германия",
-        "node-004 🇷🇺 Россия",
-        "node-005 🇫🇷 Франция"
+        "node-004 🇩🇪 Германия",
+        "node-005 🇷🇺 Россия",
+        "node-006 🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -182,8 +204,9 @@
         "node-001 🇩🇪 Германия",
         "node-002 🇩🇪 Германия",
         "node-003 🇩🇪 Германия",
-        "node-004 🇷🇺 Россия",
-        "node-005 🇫🇷 Франция",
+        "node-004 🇩🇪 Германия",
+        "node-005 🇷🇺 Россия",
+        "node-006 🇫🇷 Франция",
         "direct"
       ],
       "default": "auto",
