@@ -13,6 +13,23 @@
     {
       "name": "🇩🇪 Германия",
       "type": "vless",
+      "server": "31.128.44.12",
+      "port": 443,
+      "uuid": "1e367f54-d622-4122-ac71-3e277c16ad6f",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "spb.qone.lat",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "dl-9L6kQHXz1Ok-ULLU4g7D6zAtdL7BYSYYPYo4RNBI",
+        "short-id": ""
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇩🇪 Германия 2",
+      "type": "vless",
       "server": "45.8.146.172",
       "port": 443,
       "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
@@ -28,7 +45,7 @@
       "network": "tcp"
     },
     {
-      "name": "🇩🇪 Германия 2",
+      "name": "🇩🇪 Германия 3",
       "type": "vless",
       "server": "157.22.192.233",
       "port": 443,
@@ -45,7 +62,7 @@
       "network": "tcp"
     },
     {
-      "name": "🇩🇪 Германия 3",
+      "name": "🇩🇪 Германия 4",
       "type": "vless",
       "server": "212.109.218.189",
       "port": 443,
@@ -62,7 +79,7 @@
       "network": "tcp"
     },
     {
-      "name": "🇩🇪 Германия 4",
+      "name": "🇩🇪 Германия 5",
       "type": "vless",
       "server": "45.146.165.107",
       "port": 443,
@@ -77,6 +94,80 @@
       "network": "ws",
       "ws-opts": {
         "path": "/api/v2/updates",
+        "headers": {
+          "Host": "veylr.org"
+        }
+      }
+    },
+    {
+      "name": "🇳🇱 Нидерланды",
+      "type": "vless",
+      "server": "83.147.246.101",
+      "port": 459,
+      "uuid": "e18b43e0-a21e-429d-9ad1-2f03a45c7bcc",
+      "udp": true,
+      "tls": true,
+      "servername": "s3.24buratino.ru",
+      "alpn": [
+        "h2"
+      ],
+      "client-fingerprint": "firefox",
+      "network": "grpc",
+      "grpc-opts": {
+        "grpc-service-name": "buratino"
+      }
+    },
+    {
+      "name": "🇳🇱 Нидерланды 2",
+      "type": "vless",
+      "server": "5.23.54.145",
+      "port": 459,
+      "uuid": "1c8bb9c8-1d53-46df-985f-9616ed58afbb",
+      "udp": true,
+      "tls": true,
+      "servername": "s13.24buratino.ru",
+      "alpn": [
+        "h2"
+      ],
+      "client-fingerprint": "firefox",
+      "network": "grpc",
+      "grpc-opts": {
+        "grpc-service-name": "buratino"
+      }
+    },
+    {
+      "name": "🇳🇱 Нидерланды 3",
+      "type": "vless",
+      "server": "91.185.83.25",
+      "port": 443,
+      "uuid": "7d979fcb-299c-4b9d-8697-4e9048291ffe",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "stop.ifixlab.org",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "0D01nocZcygRdRYxappT_jS_0y7pDIjlWkkOrfe2-jI",
+        "short-id": "cce8423452ad07d5"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇳🇱 Нидерланды 4",
+      "type": "vless",
+      "server": "31.207.77.90",
+      "port": 8443,
+      "uuid": "cc762291-9400-426b-893d-c946555e8686",
+      "udp": true,
+      "tls": true,
+      "servername": "sub2.veylr.org",
+      "alpn": [
+        "http/1.1"
+      ],
+      "client-fingerprint": "firefox",
+      "network": "ws",
+      "ws-opts": {
+        "path": "/api/v2/events",
         "headers": {
           "Host": "veylr.org"
         }
@@ -101,6 +192,42 @@
         "headers": {
           "Host": "cdn.playremote.stream"
         }
+      }
+    },
+    {
+      "name": "🇺🇸 США",
+      "type": "vless",
+      "server": "72.56.247.88",
+      "port": 453,
+      "uuid": "3328961c-c44a-4d0d-b16b-62f6117d75f1",
+      "udp": true,
+      "tls": true,
+      "servername": "s12.24buratino.ru",
+      "alpn": [
+        "h2"
+      ],
+      "client-fingerprint": "firefox",
+      "network": "grpc",
+      "grpc-opts": {
+        "grpc-service-name": "buratino"
+      }
+    },
+    {
+      "name": "🇫🇮 Финляндия",
+      "type": "vless",
+      "server": "201.34.151.247",
+      "port": 455,
+      "uuid": "841c058b-4667-43ca-9b61-d6d8cb98b8f4",
+      "udp": true,
+      "tls": true,
+      "servername": "s1.24buratino.ru",
+      "alpn": [
+        "h2"
+      ],
+      "client-fingerprint": "firefox",
+      "network": "grpc",
+      "grpc-opts": {
+        "grpc-service-name": "buratino"
       }
     },
     {
@@ -130,7 +257,14 @@
         "🇩🇪 Германия 2",
         "🇩🇪 Германия 3",
         "🇩🇪 Германия 4",
+        "🇩🇪 Германия 5",
+        "🇳🇱 Нидерланды",
+        "🇳🇱 Нидерланды 2",
+        "🇳🇱 Нидерланды 3",
+        "🇳🇱 Нидерланды 4",
         "🇷🇺 Россия",
+        "🇺🇸 США",
+        "🇫🇮 Финляндия",
         "🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -147,7 +281,14 @@
         "🇩🇪 Германия 2",
         "🇩🇪 Германия 3",
         "🇩🇪 Германия 4",
+        "🇩🇪 Германия 5",
+        "🇳🇱 Нидерланды",
+        "🇳🇱 Нидерланды 2",
+        "🇳🇱 Нидерланды 3",
+        "🇳🇱 Нидерланды 4",
         "🇷🇺 Россия",
+        "🇺🇸 США",
+        "🇫🇮 Финляндия",
         "🇫🇷 Франция",
         "DIRECT"
       ]
