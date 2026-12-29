@@ -30,23 +30,6 @@
     {
       "name": "🇩🇪 Германия 2",
       "type": "vless",
-      "server": "157.22.192.233",
-      "port": 443,
-      "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "www.wildberries.ru",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
-        "short-id": "843f1527bf032568"
-      },
-      "network": "tcp"
-    },
-    {
-      "name": "🇩🇪 Германия 3",
-      "type": "vless",
       "server": "212.109.218.189",
       "port": 443,
       "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
@@ -62,55 +45,11 @@
       "network": "tcp"
     },
     {
-      "name": "🇳🇱 Нидерланды",
-      "type": "vless",
-      "server": "91.220.109.3",
-      "port": 459,
-      "uuid": "9840a6b3-f567-46c0-83fe-a2dc54371acb",
-      "udp": true,
-      "tls": true,
-      "servername": "s4.24buratino.ru",
-      "network": "grpc",
-      "grpc-opts": {
-        "grpc-service-name": "buratino"
-      }
-    },
-    {
-      "name": "🇳🇱 Нидерланды 2",
-      "type": "vless",
-      "server": "72.56.247.88",
-      "port": 459,
-      "uuid": "e71b1e0e-914b-4924-9c31-c9eb83b43512",
-      "udp": true,
-      "tls": true,
-      "servername": "s12.24buratino.ru",
-      "network": "grpc",
-      "grpc-opts": {
-        "grpc-service-name": "buratino"
-      }
-    },
-    {
-      "name": "🇳🇱 Нидерланды 3",
-      "type": "vless",
-      "server": "195.80.51.219",
-      "port": 443,
-      "uuid": "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6",
-      "udp": true,
-      "tls": true,
-      "servername": "195.80.51.219",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
-        "short-id": "db04ce8bdb8900f1"
-      },
-      "network": "tcp"
-    },
-    {
       "name": "🇷🇺 Россия",
       "type": "vless",
-      "server": "185.130.115.122",
+      "server": "ru.puflino.com",
       "port": 443,
-      "uuid": "cacf23fd-33ba-47f7-ad31-15dfd6d64ae7",
+      "uuid": "23692a81-6732-4a36-ba57-1dac59250096",
       "udp": true,
       "tls": true,
       "servername": "ru.reddotcorp.org",
@@ -139,24 +78,6 @@
       }
     },
     {
-      "name": "🇫🇮 Финляндия",
-      "type": "vless",
-      "server": "201.34.151.247",
-      "port": 455,
-      "uuid": "841c058b-4667-43ca-9b61-d6d8cb98b8f4",
-      "udp": true,
-      "tls": true,
-      "servername": "s1.24buratino.ru",
-      "alpn": [
-        "h2"
-      ],
-      "client-fingerprint": "firefox",
-      "network": "grpc",
-      "grpc-opts": {
-        "grpc-service-name": "buratino"
-      }
-    },
-    {
       "name": "🇫🇷 Франция",
       "type": "vless",
       "server": "45.8.147.155",
@@ -181,13 +102,8 @@
       "proxies": [
         "🇩🇪 Германия",
         "🇩🇪 Германия 2",
-        "🇩🇪 Германия 3",
-        "🇳🇱 Нидерланды",
-        "🇳🇱 Нидерланды 2",
-        "🇳🇱 Нидерланды 3",
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
-        "🇫🇮 Финляндия",
         "🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -202,13 +118,8 @@
         "Авто",
         "🇩🇪 Германия",
         "🇩🇪 Германия 2",
-        "🇩🇪 Германия 3",
-        "🇳🇱 Нидерланды",
-        "🇳🇱 Нидерланды 2",
-        "🇳🇱 Нидерланды 3",
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
-        "🇫🇮 Финляндия",
         "🇫🇷 Франция",
         "DIRECT"
       ]

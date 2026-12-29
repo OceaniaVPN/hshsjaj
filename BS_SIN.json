@@ -70,27 +70,6 @@
     {
       "type": "vless",
       "tag": "node-002 🇩🇪 Германия",
-      "server": "157.22.192.233",
-      "server_port": 443,
-      "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.wildberries.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
-          "short_id": "843f1527bf032568"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-003 🇩🇪 Германия",
       "server": "212.109.218.189",
       "server_port": 443,
       "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
@@ -111,60 +90,10 @@
     },
     {
       "type": "vless",
-      "tag": "node-004 🇳🇱 Нидерланды",
-      "server": "91.220.109.3",
-      "server_port": 459,
-      "uuid": "9840a6b3-f567-46c0-83fe-a2dc54371acb",
-      "tls": {
-        "enabled": true,
-        "server_name": "s4.24buratino.ru"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "buratino"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-005 🇳🇱 Нидерланды",
-      "server": "72.56.247.88",
-      "server_port": 459,
-      "uuid": "e71b1e0e-914b-4924-9c31-c9eb83b43512",
-      "tls": {
-        "enabled": true,
-        "server_name": "s12.24buratino.ru"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "buratino"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-006 🇳🇱 Нидерланды",
-      "server": "195.80.51.219",
+      "tag": "node-003 🇷🇺 Россия",
+      "server": "ru.puflino.com",
       "server_port": 443,
-      "uuid": "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6",
-      "tls": {
-        "enabled": true,
-        "server_name": "195.80.51.219",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
-          "short_id": "db04ce8bdb8900f1"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-007 🇷🇺 Россия",
-      "server": "185.130.115.122",
-      "server_port": 443,
-      "uuid": "cacf23fd-33ba-47f7-ad31-15dfd6d64ae7",
+      "uuid": "23692a81-6732-4a36-ba57-1dac59250096",
       "tls": {
         "enabled": true,
         "server_name": "ru.reddotcorp.org",
@@ -176,7 +105,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-008 🇷🇺 Россия",
+      "tag": "node-004 🇷🇺 Россия",
       "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -201,29 +130,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-009 🇫🇮 Финляндия",
-      "server": "201.34.151.247",
-      "server_port": 455,
-      "uuid": "841c058b-4667-43ca-9b61-d6d8cb98b8f4",
-      "tls": {
-        "enabled": true,
-        "server_name": "s1.24buratino.ru",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "buratino"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-010 🇫🇷 Франция",
+      "tag": "node-005 🇫🇷 Франция",
       "server": "45.8.147.155",
       "server_port": 443,
       "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
@@ -248,14 +155,9 @@
       "outbounds": [
         "node-001 🇩🇪 Германия",
         "node-002 🇩🇪 Германия",
-        "node-003 🇩🇪 Германия",
-        "node-004 🇳🇱 Нидерланды",
-        "node-005 🇳🇱 Нидерланды",
-        "node-006 🇳🇱 Нидерланды",
-        "node-007 🇷🇺 Россия",
-        "node-008 🇷🇺 Россия",
-        "node-009 🇫🇮 Финляндия",
-        "node-010 🇫🇷 Франция"
+        "node-003 🇷🇺 Россия",
+        "node-004 🇷🇺 Россия",
+        "node-005 🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -269,14 +171,9 @@
         "auto",
         "node-001 🇩🇪 Германия",
         "node-002 🇩🇪 Германия",
-        "node-003 🇩🇪 Германия",
-        "node-004 🇳🇱 Нидерланды",
-        "node-005 🇳🇱 Нидерланды",
-        "node-006 🇳🇱 Нидерланды",
-        "node-007 🇷🇺 Россия",
-        "node-008 🇷🇺 Россия",
-        "node-009 🇫🇮 Финляндия",
-        "node-010 🇫🇷 Франция",
+        "node-003 🇷🇺 Россия",
+        "node-004 🇷🇺 Россия",
+        "node-005 🇫🇷 Франция",
         "direct"
       ],
       "default": "auto",
