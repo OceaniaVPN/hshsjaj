@@ -11,93 +11,57 @@
   },
   "proxies": [
     {
-      "name": "🇩🇪 Германия",
+      "name": "🇳🇱 Нидерланды",
       "type": "vless",
-      "server": "157.22.192.233",
+      "server": "195.80.51.219",
       "port": 443,
-      "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
+      "uuid": "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6",
       "udp": true,
-      "flow": "xtls-rprx-vision",
       "tls": true,
-      "servername": "www.wildberries.ru",
+      "servername": "195.80.51.219",
       "client-fingerprint": "firefox",
       "reality-opts": {
-        "public-key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
-        "short-id": "843f1527bf032568"
+        "public-key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+        "short-id": "db04ce8bdb8900f1"
       },
       "network": "tcp"
     },
     {
-      "name": "🇩🇪 Германия 2",
+      "name": "🇳🇴 Норвегия",
       "type": "vless",
-      "server": "212.109.218.189",
+      "server": "185.244.163.19",
       "port": 443,
-      "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
+      "uuid": "2c6a3a26-6971-4011-8f09-3caa3338d775",
       "udp": true,
       "flow": "xtls-rprx-vision",
       "tls": true,
-      "servername": "www.lenovo.com",
-      "client-fingerprint": "firefox",
+      "servername": "assets-ss-4.worlds-aii-agents.com",
+      "client-fingerprint": "chrome",
       "reality-opts": {
-        "public-key": "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE",
-        "short-id": "0c203e78519eb899"
+        "public-key": "3aoFhS4h13tXzuhV71yIkBmMPe_MJEv-6qGgcTV07Tc",
+        "short-id": "1cbed99e4d3aec06"
       },
       "network": "tcp"
     },
     {
-      "name": "🇪🇸 Испания",
+      "name": "🇵🇱 Польша",
       "type": "vless",
-      "server": "5.42.106.78",
-      "port": 10443,
-      "uuid": "8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "mart.de-popular-cars.bar",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ],
-      "client-fingerprint": "firefox",
-      "network": "tcp"
-    },
-    {
-      "name": "🇨🇦 Канада",
-      "type": "vless",
-      "server": "78.159.250.199",
+      "server": "212.60.23.85",
       "port": 443,
-      "uuid": "4054fdc2-ee80-4419-8a8e-d937df4719e2",
+      "uuid": "a0787039-f2cb-4bbf-b8ee-5eac7a11a1b1",
       "udp": true,
       "flow": "xtls-rprx-vision",
       "tls": true,
-      "servername": "free.nalumi.site",
+      "servername": "212.60.23.85",
       "client-fingerprint": "firefox",
       "reality-opts": {
-        "public-key": "drY21DHNOr6ezJLA2B10mzTExeJ9-gVBfTBNLwVBtWI",
-        "short-id": ""
+        "public-key": "hqFk8l_iXDlFtLmkXf8YwBDMl_2Ih1sJTfa0t8fqzWw",
+        "short-id": "61c81e35195e67c1"
       },
       "network": "tcp"
     },
     {
       "name": "🇷🇺 Россия",
-      "type": "vless",
-      "server": "188.225.62.37",
-      "port": 443,
-      "uuid": "f1cdc512-1061-4f94-86f7-cac1870f5b9b",
-      "udp": true,
-      "tls": true,
-      "servername": "xcterm.com",
-      "alpn": [
-        "h2"
-      ],
-      "client-fingerprint": "firefox",
-      "network": "grpc",
-      "grpc-opts": {
-        "grpc-service-name": "xcterm.de"
-      }
-    },
-    {
-      "name": "🇷🇺 Россия 2",
       "type": "vless",
       "server": "cdn.playremote.stream",
       "port": 443,
@@ -116,6 +80,23 @@
           "Host": "cdn.playremote.stream"
         }
       }
+    },
+    {
+      "name": "🇺🇸 США",
+      "type": "vless",
+      "server": "153.80.254.28",
+      "port": 39156,
+      "uuid": "2f3bd0d8-8fbd-4ca6-881c-b47190bc7a4c",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "271406t.us6.brisbyne.shop",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "-KBzt9ibCbViMEiRz52IkmCdOzH1FPK8rNcH7gtuYQ4",
+        "short-id": "692d9ed6155c3a47"
+      },
+      "network": "tcp"
     }
   ],
   "proxy-groups": [
@@ -123,12 +104,11 @@
       "name": "Авто",
       "type": "url-test",
       "proxies": [
-        "🇩🇪 Германия",
-        "🇩🇪 Германия 2",
-        "🇪🇸 Испания",
-        "🇨🇦 Канада",
+        "🇳🇱 Нидерланды",
+        "🇳🇴 Норвегия",
+        "🇵🇱 Польша",
         "🇷🇺 Россия",
-        "🇷🇺 Россия 2"
+        "🇺🇸 США"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": 300,
@@ -140,12 +120,11 @@
       "type": "select",
       "proxies": [
         "Авто",
-        "🇩🇪 Германия",
-        "🇩🇪 Германия 2",
-        "🇪🇸 Испания",
-        "🇨🇦 Канада",
+        "🇳🇱 Нидерланды",
+        "🇳🇴 Норвегия",
+        "🇵🇱 Польша",
         "🇷🇺 Россия",
-        "🇷🇺 Россия 2",
+        "🇺🇸 США",
         "DIRECT"
       ]
     }
