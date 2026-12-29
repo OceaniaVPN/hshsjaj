@@ -49,63 +49,51 @@
     {
       "type": "vless",
       "tag": "node-001 🇩🇪 Германия",
-      "server": "45.8.146.172",
+      "server": "app-ss-4.worlds-aii-agents.com",
       "server_port": 443,
-      "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
+      "uuid": "2c6a3a26-6971-4011-8f09-3caa3338d775",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.logitech.com",
+        "server_name": "assets-ss-4.worlds-aii-agents.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "randomized"
         },
         "reality": {
           "enabled": true,
-          "public_key": "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg",
-          "short_id": "f78bf48629ccc913"
+          "public_key": "3aoFhS4h13tXzuhV71yIkBmMPe_MJEv-6qGgcTV07Tc",
+          "short_id": "1cbed99e4d3aec06"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "node-002 🇩🇪 Германия",
-      "server": "212.109.218.189",
-      "server_port": 443,
-      "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
-      "flow": "xtls-rprx-vision",
+      "tag": "node-002 🇵🇱 Польша",
+      "server": "136.234.36.148",
+      "server_port": 64029,
+      "uuid": "2572194e-39b2-4c45-a0a5-a29d3fb4c722",
       "tls": {
         "enabled": true,
-        "server_name": "www.lenovo.com",
+        "server_name": "bcfac2g.pl4.fernpath.top",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE",
-          "short_id": "0c203e78519eb899"
+          "public_key": "dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY",
+          "short_id": "ed2826587d6cd9a7"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "a3bc68a87656"
       }
     },
     {
       "type": "vless",
       "tag": "node-003 🇷🇺 Россия",
-      "server": "ru.puflino.com",
-      "server_port": 443,
-      "uuid": "23692a81-6732-4a36-ba57-1dac59250096",
-      "tls": {
-        "enabled": true,
-        "server_name": "ru.reddotcorp.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-004 🇷🇺 Россия",
       "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -130,22 +118,22 @@
     },
     {
       "type": "vless",
-      "tag": "node-005 🇫🇷 Франция",
-      "server": "45.8.147.155",
+      "tag": "node-004 🇸🇪 Швеция",
+      "server": "188.68.220.238",
       "server_port": 443,
-      "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
+      "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.asus.com",
+        "server_name": "tea-notes.online",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "edge"
         },
         "reality": {
           "enabled": true,
-          "public_key": "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA",
-          "short_id": "66b0cc1f14a27ff9"
+          "public_key": "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do",
+          "short_id": "9b4763fb945788d6"
         }
       }
     },
@@ -154,10 +142,9 @@
       "tag": "auto",
       "outbounds": [
         "node-001 🇩🇪 Германия",
-        "node-002 🇩🇪 Германия",
+        "node-002 🇵🇱 Польша",
         "node-003 🇷🇺 Россия",
-        "node-004 🇷🇺 Россия",
-        "node-005 🇫🇷 Франция"
+        "node-004 🇸🇪 Швеция"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -170,10 +157,9 @@
       "outbounds": [
         "auto",
         "node-001 🇩🇪 Германия",
-        "node-002 🇩🇪 Германия",
+        "node-002 🇵🇱 Польша",
         "node-003 🇷🇺 Россия",
-        "node-004 🇷🇺 Россия",
-        "node-005 🇫🇷 Франция",
+        "node-004 🇸🇪 Швеция",
         "direct"
       ],
       "default": "auto",
