@@ -112,30 +112,6 @@
     {
       "type": "vless",
       "tag": "node-004 🇷🇺 Россия",
-      "server": "194.87.76.123",
-      "server_port": 2053,
-      "uuid": "9c28afa7-d983-4912-b301-5d31f622d8be",
-      "tls": {
-        "enabled": true,
-        "server_name": "t4.stonebridge-static.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "xsqbEP4TvC9BQgLQQjGqGK3ekmVQbhrF1LNstaE7kXA",
-          "short_id": "026483cb849ea841"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "56729e8a4469a2c8ec0fe8d4"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-005 🇷🇺 Россия",
       "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -160,7 +136,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-006 🇫🇷 Франция",
+      "tag": "node-005 🇫🇷 Франция",
       "server": "45.8.147.155",
       "server_port": 443,
       "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
@@ -187,8 +163,7 @@
         "node-002 🇩🇪 Германия",
         "node-003 🇩🇪 Германия",
         "node-004 🇷🇺 Россия",
-        "node-005 🇷🇺 Россия",
-        "node-006 🇫🇷 Франция"
+        "node-005 🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -204,8 +179,7 @@
         "node-002 🇩🇪 Германия",
         "node-003 🇩🇪 Германия",
         "node-004 🇷🇺 Россия",
-        "node-005 🇷🇺 Россия",
-        "node-006 🇫🇷 Франция",
+        "node-005 🇫🇷 Франция",
         "direct"
       ],
       "default": "auto",
