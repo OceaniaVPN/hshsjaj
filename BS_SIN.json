@@ -111,23 +111,24 @@
     },
     {
       "type": "vless",
-      "tag": "node-004 🇳🇱 Нидерланды",
-      "server": "201.51.11.65",
+      "tag": "node-004 🇪🇸 Испания",
+      "server": "188.225.62.37",
       "server_port": 443,
-      "uuid": "1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200",
-      "flow": "xtls-rprx-vision",
+      "uuid": "f1cdc512-1061-4f94-86f7-cac1870f5b9b",
       "tls": {
         "enabled": true,
-        "server_name": "absolute-disaster.org",
+        "server_name": "xcterm.com",
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8",
-          "short_id": ""
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "xcterm.de"
       }
     },
     {
@@ -153,32 +154,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-006 🇵🇱 Польша",
-      "server": "160.5.217.41",
-      "server_port": 443,
-      "uuid": "bf076636-395d-4da2-bf57-92955586a910",
-      "tls": {
-        "enabled": true,
-        "server_name": "hoousestroy.com",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/wf-6e425e94afe5",
-        "headers": {
-          "Host": "hoousestroy.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-007 🇷🇺 Россия",
+      "tag": "node-006 🇷🇺 Россия",
       "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -203,28 +179,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-008 🇫🇮 Финляндия",
-      "server": "83.136.233.74",
-      "server_port": 443,
-      "uuid": "f3023ff3-7a64-4fc5-a0ce-84ed291aaff0",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "softpeak.xyz",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "QYSRmZfuVbc5iYlaPzSyKk8lLpk_Xe1M8KQiaNGyl0Y",
-          "short_id": "02aa8e07a849d86a"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-009 🇫🇮 Финляндия",
+      "tag": "node-007 🇫🇮 Финляндия",
       "server": "46.229.214.242",
       "server_port": 455,
       "uuid": "a8287b7e-525c-48d8-b1c5-aa60ed4e6fd8",
@@ -246,7 +201,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-010 🇫🇷 Франция",
+      "tag": "node-008 🇫🇷 Франция",
       "server": "45.8.147.155",
       "server_port": 443,
       "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
@@ -266,42 +221,17 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "node-011 🇦🇱",
-      "server": "5.23.54.145",
-      "server_port": 454,
-      "uuid": "dd9097f3-8ec1-4c27-a316-572e4d33ffb9",
-      "tls": {
-        "enabled": true,
-        "server_name": "s13.24buratino.ru",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "buratino"
-      }
-    },
-    {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
         "node-001 🇩🇪 Германия",
         "node-002 🇩🇪 Германия",
         "node-003 🇩🇪 Германия",
-        "node-004 🇳🇱 Нидерланды",
+        "node-004 🇪🇸 Испания",
         "node-005 🇳🇱 Нидерланды",
-        "node-006 🇵🇱 Польша",
-        "node-007 🇷🇺 Россия",
-        "node-008 🇫🇮 Финляндия",
-        "node-009 🇫🇮 Финляндия",
-        "node-010 🇫🇷 Франция",
-        "node-011 🇦🇱"
+        "node-006 🇷🇺 Россия",
+        "node-007 🇫🇮 Финляндия",
+        "node-008 🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -316,14 +246,11 @@
         "node-001 🇩🇪 Германия",
         "node-002 🇩🇪 Германия",
         "node-003 🇩🇪 Германия",
-        "node-004 🇳🇱 Нидерланды",
+        "node-004 🇪🇸 Испания",
         "node-005 🇳🇱 Нидерланды",
-        "node-006 🇵🇱 Польша",
-        "node-007 🇷🇺 Россия",
-        "node-008 🇫🇮 Финляндия",
-        "node-009 🇫🇮 Финляндия",
-        "node-010 🇫🇷 Франция",
-        "node-011 🇦🇱",
+        "node-006 🇷🇺 Россия",
+        "node-007 🇫🇮 Финляндия",
+        "node-008 🇫🇷 Франция",
         "direct"
       ],
       "default": "auto",
