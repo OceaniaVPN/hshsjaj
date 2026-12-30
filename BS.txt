@@ -5,28 +5,21 @@
 #announce: ТГК: @free_vpn123456 !!!! Передд использованием нажмите 🔃 А затем на значек спидометра и выберети сервер с минимальным числом
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-vless://e680b3db-0157-46b3-a85e-de7a8c58f781@82.202.183.10:443?security=tls&sni=cdn.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ#🇬🇧 Великобритания
 vless://d2acd8c0-0b3b-4bf3-b1d5-91b1fa40daa0@82.202.176.140:443?flow=xtls-rprx-vision&security=reality&sni=api-01.cloudcdn.pw&fp=firefox&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI#🇬🇧 Великобритания
-vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?security=tls&sni=xcterm.com&alpn=h2&fp=firefox&type=grpc&serviceName=xcterm.de#🇩🇪 Германия
+vless://e680b3db-0157-46b3-a85e-de7a8c58f781@82.202.183.10:443?security=tls&sni=cdn.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ#🇬🇧 Великобритания
 vless://1e367f54-d622-4122-ac71-3e277c16ad6f@31.128.44.12:443?flow=xtls-rprx-vision&security=reality&sni=spb.qone.lat&fp=firefox&pbk=dl-9L6kQHXz1Ok-ULLU4g7D6zAtdL7BYSYYPYo4RNBI#🇩🇪 Германия
+vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?security=tls&sni=xcterm.com&alpn=h2&fp=firefox&type=grpc&serviceName=xcterm.de#🇩🇪 Германия
 vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?flow=xtls-rprx-vision&security=reality&sni=www.logitech.com&fp=firefox&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&sid=f78bf48629ccc913#🇩🇪 Германия
 vless://235235d8-698d-4d1e-8174-f81d8ec0991d@157.22.192.233:443?flow=xtls-rprx-vision&security=reality&sni=www.wildberries.ru&fp=firefox&pbk=H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI&sid=843f1527bf032568#🇩🇪 Германия
 vless://83c44052-7b61-4b4e-8e23-7f7e27c6ce16@212.109.218.189:443?flow=xtls-rprx-vision&security=reality&sni=www.lenovo.com&fp=firefox&pbk=HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE&sid=0c203e78519eb899#🇩🇪 Германия
-vless://e18b43e0-a21e-429d-9ad1-2f03a45c7bcc@83.147.246.101:459?security=tls&sni=s3.24buratino.ru&alpn=h2&fp=firefox&type=grpc&serviceName=buratino#🇳🇱 Нидерланды
-vless://1c8bb9c8-1d53-46df-985f-9616ed58afbb@5.23.54.145:459?security=tls&sni=s13.24buratino.ru&alpn=h2&fp=firefox&type=grpc&serviceName=buratino#🇳🇱 Нидерланды
 vless://9840a6b3-f567-46c0-83fe-a2dc54371acb@91.220.109.3:459?security=tls&sni=s4.24buratino.ru&type=grpc&serviceName=buratino#🇳🇱 Нидерланды
-vless://0a04f1e8-f1e1-4393-aad8-8130f7826b1d@185.65.148.132:443?flow=xtls-rprx-vision&security=reality&sni=bk8pjaaqzzq8.save-node.com&fp=firefox&pbk=6s9ScOhjVLCaH0P_rWWi3fkr1xsd-HCxQzRjPTG9PyI&sid=7e2a9d4c5f18b0#🇳🇱 Нидерланды
-vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@185.86.147.33:8443?flow=xtls-rprx-vision&security=reality&sni=rutube.ru&fp=firefox&pbk=Zim_1H3GajrAwUc4RiqhtdVNOdwEmFCA3L8P7HkxyQg&sid=e40a5bb7e7c42857#🇳🇱 Нидерланды
 vless://10608817-bd47-4d0c-a8ed-08d067d7763f@5.59.205.80:443?flow=xtls-rprx-vision&security=reality&sni=nl.chick-chirik.com&fp=firefox&pbk=aLdyGbloIzzeClW7_SPWL0IZpcaUWsA7rlmbNieggWk&sid=0894e51863b5c395#🇳🇱 Нидерланды
-vless://cc762291-9400-426b-893d-c946555e8686@31.207.77.90:8443?security=tls&sni=sub2.veylr.org&alpn=http%2F1.1&fp=firefox&type=ws&host=veylr.org&path=%2Fapi%2Fv2%2Fevents#🇳🇱 Нидерланды
-vless://4331e035-94cc-40b0-b649-e3a4718d4f46@201.51.6.57:443?flow=xtls-rprx-vision&security=tls&sni=pl.obscyx.xyz#🇵🇱 Польша
-vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@185.86.145.82:9443?flow=xtls-rprx-vision&security=reality&sni=mail.ru&fp=firefox&pbk=lKV74DJlv-0KY677YfuQG476ALwzfLYnke8PKrndzUg&sid=7709c74800af95ee#🇵🇱 Польша
+vless://19e85cce-23f3-4a4b-b28d-56104bf245a3@185.253.116.84:443?security=reality&encryption=none&pbk=QpLsU91Oy3VtG-S7wJwUueTD_M0198Ez8tnZl7lnAH4&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=22c4396bd4bc#🇦🇪 ОАЭ
 vless://95425f57-e1f3-4389-987f-6a32599e5cfd@83.166.236.29:443?flow=xtls-rprx-vision&security=reality&sni=terrain.justext.space&fp=firefox&pbk=t8aH4xSec-bs7fAAeDT-zARIJO9XbFfqlUeA65IP-TE&sid=1b4606dfa74f3ab1#🇷🇺 Россия
+vless://23692a81-6732-4a36-ba57-1dac59250096@ru.puflino.com:443?encryption=none&type=tcp&security=tls&sni=ru.reddotcorp.org&fp=firefox#🇷🇺 Россия
 vless://00000000-0000-0001-0000-000000000000@cdn.playremote.stream:443?encryption=none&type=ws&security=tls&sni=cdn.playremote.stream&fp=chrome&alpn=http%2F1.1&path=%2Fsession-ws&host=cdn.playremote.stream#🇷🇺 Россия
 vless://3328961c-c44a-4d0d-b16b-62f6117d75f1@72.56.247.88:453?security=tls&sni=s12.24buratino.ru&alpn=h2&fp=firefox&type=grpc&serviceName=buratino#🇺🇸 США
-vless://56eefeb6-cbb2-4f38-8074-635a9d921d8b@176.108.246.235:443?flow=xtls-rprx-vision&security=reality&sni=ru-cdn.cdn-ozon.icu&fp=firefox&pbk=mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs&sid=ad0cb77acd87a7ca#🇫🇮 Финляндия
 vless://841c058b-4667-43ca-9b61-d6d8cb98b8f4@201.34.151.247:455?security=tls&sni=s1.24buratino.ru&alpn=h2&fp=firefox&type=grpc&serviceName=buratino#🇫🇮 Финляндия
-vless://abc7cb99-684e-4e62-87ba-6b8a388a990c@46.229.214.66:455?security=tls&sni=s2.24buratino.ru&alpn=h2&fp=firefox&type=grpc&serviceName=buratino#🇫🇮 Финляндия
 vless://542883ce-3b8f-4750-906c-a9ee56295816@109.73.198.216:443?flow=xtls-rprx-vision&security=reality&sni=iprofbuh.ru&fp=firefox&pbk=5lT6zFjOVuc0ksNlNmV7Kxm6oksjHXYvOjceja-rUGU&sid=a1fcf368e8d53055#🇫🇮 Финляндия
 vless://ea773469-7fe9-42fb-9373-a4587bcd29ed@45.8.147.155:443?flow=xtls-rprx-vision&security=reality&sni=www.asus.com&fp=firefox&pbk=jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA&sid=66b0cc1f14a27ff9#🇫🇷 Франция
 vless://ef7cd9af-67eb-43c1-9742-72868f3b1ba9@153.80.254.18:55417?security=reality&sni=a146d5t.se4.velloran.shop&fp=firefox&pbk=QdcwgALluiR3_K1in0qvUpzJAeXUzHPPca6jEJCyiDo&sid=eb6efdfc3050f094#🇸🇪 Швеция
