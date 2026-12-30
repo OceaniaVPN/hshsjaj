@@ -54,7 +54,86 @@
       "uuid": "e680b3db-0157-46b3-a85e-de7a8c58f781",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.werfad.online",
+        "server_name": "cdn.werfad.online"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws/ek7Qp2mZ"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-002 🇩🇪 Германия",
+      "server": "45.8.146.172",
+      "server_port": 443,
+      "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.logitech.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg",
+          "short_id": "f78bf48629ccc913"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-003 🇩🇪 Германия",
+      "server": "157.22.192.233",
+      "server_port": 443,
+      "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.wildberries.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
+          "short_id": "843f1527bf032568"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-004 🇩🇪 Германия",
+      "server": "212.109.218.189",
+      "server_port": 443,
+      "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.lenovo.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE",
+          "short_id": "0c203e78519eb899"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-005 🇳🇱 Нидерланды",
+      "server": "168.113.187.116",
+      "server_port": 443,
+      "uuid": "ecf65acd-ea72-0002-be5f-cd23afb2722f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "files.vpvi.store",
         "alpn": [
           "http/1.1"
         ],
@@ -62,18 +141,11 @@
           "enabled": true,
           "fingerprint": "firefox"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws/ek7Qp2mZ",
-        "headers": {
-          "Host": "cdn.werfad.online"
-        }
       }
     },
     {
       "type": "vless",
-      "tag": "node-002 🇳🇱 Нидерланды",
+      "tag": "node-006 🇳🇱 Нидерланды",
       "server": "tracknl.hobbybroken.com",
       "server_port": 443,
       "uuid": "a5173bc9-af65-4f61-a534-54f752d954b7",
@@ -94,28 +166,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-003 🇦🇪 ОАЭ",
-      "server": "185.253.116.84",
-      "server_port": 443,
-      "uuid": "19e85cce-23f3-4a4b-b28d-56104bf245a3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "QpLsU91Oy3VtG-S7wJwUueTD_M0198Ez8tnZl7lnAH4",
-          "short_id": "22c4396bd4bc"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-004 🇵🇱 Польша",
+      "tag": "node-007 🇵🇱 Польша",
       "server": "sprout.sport.sowt2.app",
       "server_port": 443,
       "uuid": "61c48d35-1afe-44fd-a837-4a70e496f18c",
@@ -140,7 +191,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-005 🇷🇺 Россия",
+      "tag": "node-008 🇷🇺 Россия",
       "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -165,7 +216,49 @@
     },
     {
       "type": "vless",
-      "tag": "node-006 🇸🇪 Швеция",
+      "tag": "node-009 🇫🇮 Финляндия",
+      "server": "109.73.198.216",
+      "server_port": 443,
+      "uuid": "542883ce-3b8f-4750-906c-a9ee56295816",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "iprofbuh.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "5lT6zFjOVuc0ksNlNmV7Kxm6oksjHXYvOjceja-rUGU",
+          "short_id": "a1fcf368e8d53055"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-010 🇫🇷 Франция",
+      "server": "45.8.147.155",
+      "server_port": 443,
+      "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.asus.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA",
+          "short_id": "66b0cc1f14a27ff9"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-011 🇸🇪 Швеция",
       "server": "185.229.221.61",
       "server_port": 443,
       "uuid": "109bf263-84ae-4383-a535-9aa3afc41fea",
@@ -184,11 +277,16 @@
       "tag": "auto",
       "outbounds": [
         "node-001 🇬🇧 Великобритания",
-        "node-002 🇳🇱 Нидерланды",
-        "node-003 🇦🇪 ОАЭ",
-        "node-004 🇵🇱 Польша",
-        "node-005 🇷🇺 Россия",
-        "node-006 🇸🇪 Швеция"
+        "node-002 🇩🇪 Германия",
+        "node-003 🇩🇪 Германия",
+        "node-004 🇩🇪 Германия",
+        "node-005 🇳🇱 Нидерланды",
+        "node-006 🇳🇱 Нидерланды",
+        "node-007 🇵🇱 Польша",
+        "node-008 🇷🇺 Россия",
+        "node-009 🇫🇮 Финляндия",
+        "node-010 🇫🇷 Франция",
+        "node-011 🇸🇪 Швеция"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -201,11 +299,16 @@
       "outbounds": [
         "auto",
         "node-001 🇬🇧 Великобритания",
-        "node-002 🇳🇱 Нидерланды",
-        "node-003 🇦🇪 ОАЭ",
-        "node-004 🇵🇱 Польша",
-        "node-005 🇷🇺 Россия",
-        "node-006 🇸🇪 Швеция",
+        "node-002 🇩🇪 Германия",
+        "node-003 🇩🇪 Германия",
+        "node-004 🇩🇪 Германия",
+        "node-005 🇳🇱 Нидерланды",
+        "node-006 🇳🇱 Нидерланды",
+        "node-007 🇵🇱 Польша",
+        "node-008 🇷🇺 Россия",
+        "node-009 🇫🇮 Финляндия",
+        "node-010 🇫🇷 Франция",
+        "node-011 🇸🇪 Швеция",
         "direct"
       ],
       "default": "auto",
