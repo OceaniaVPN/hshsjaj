@@ -13,6 +13,23 @@
     {
       "name": "🇬🇧 Великобритания",
       "type": "vless",
+      "server": "82.202.176.140",
+      "port": 443,
+      "uuid": "d2acd8c0-0b3b-4bf3-b1d5-91b1fa40daa0",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "api-01.cloudcdn.pw",
+      "client-fingerprint": "ios",
+      "reality-opts": {
+        "public-key": "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI",
+        "short-id": ""
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇬🇧 Великобритания 2",
+      "type": "vless",
       "server": "82.202.183.10",
       "port": 443,
       "uuid": "e680b3db-0157-46b3-a85e-de7a8c58f781",
@@ -25,24 +42,142 @@
       }
     },
     {
-      "name": "🇳🇱 Нидерланды",
+      "name": "🇩🇪 Германия",
       "type": "vless",
-      "server": "tracknl.hobbybroken.com",
+      "server": "212.233.95.58",
       "port": 443,
-      "uuid": "a5173bc9-af65-4f61-a534-54f752d954b7",
+      "uuid": "22f49446-e983-4e3d-b1b9-684dd4b2907c",
+      "udp": true,
+      "tls": true,
+      "servername": "fcp.cloud-accel.uk",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "r1RRo9e5Uu7d6bjciu4Rnk7iJTyWVJttyawYV5v8PAY",
+        "short-id": ""
+      },
+      "network": "grpc",
+      "grpc-opts": {
+        "grpc-service-name": "grpc-tunnel"
+      }
+    },
+    {
+      "name": "🇩🇪 Германия 2",
+      "type": "vless",
+      "server": "45.8.146.172",
+      "port": 443,
+      "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
       "udp": true,
       "flow": "xtls-rprx-vision",
       "tls": true,
-      "servername": "tracknl.hobbybroken.com",
+      "servername": "www.logitech.com",
       "client-fingerprint": "firefox",
       "reality-opts": {
-        "public-key": "_F_LDhfQB1We6qMHPvccu5QZlbtvEXJLr-WW5wUNGUY",
-        "short-id": "b7f6c85c77e525cb"
+        "public-key": "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg",
+        "short-id": "f78bf48629ccc913"
       },
       "network": "tcp"
     },
     {
+      "name": "🇩🇪 Германия 3",
+      "type": "vless",
+      "server": "157.22.192.233",
+      "port": 443,
+      "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "www.wildberries.ru",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
+        "short-id": "843f1527bf032568"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇩🇪 Германия 4",
+      "type": "vless",
+      "server": "95.163.181.40",
+      "port": 443,
+      "uuid": "e5d102d6-f92d-49b3-b76d-aea48eaf8bc8",
+      "udp": true,
+      "tls": true,
+      "servername": "de1.fashion.beer",
+      "alpn": [
+        "http/1.1"
+      ],
+      "client-fingerprint": "qq",
+      "network": "ws",
+      "ws-opts": {
+        "path": "/3e4a1050df8abf5b",
+        "headers": {
+          "Host": "de1.fashion.beer"
+        }
+      }
+    },
+    {
+      "name": "🇩🇪 Германия 5",
+      "type": "vless",
+      "server": "212.109.218.189",
+      "port": 443,
+      "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "www.lenovo.com",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE",
+        "short-id": "0c203e78519eb899"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇩🇪 Германия 6",
+      "type": "vless",
+      "server": "fr.atlanta-games.com",
+      "port": 443,
+      "uuid": "6a3137ad-8cae-4598-b2e0-4f14c868d5dd",
+      "udp": true,
+      "tls": true,
+      "servername": "fr.wartywarthog.cc",
+      "alpn": [
+        "h2",
+        "http/1.1"
+      ],
+      "client-fingerprint": "edge",
+      "network": "tcp"
+    },
+    {
+      "name": "🇳🇱 Нидерланды",
+      "type": "vless",
+      "server": "168.113.187.116",
+      "port": 443,
+      "uuid": "ecf65acd-ea72-0002-be5f-cd23afb2722f",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "files.vpvi.store",
+      "alpn": [
+        "http/1.1"
+      ],
+      "client-fingerprint": "firefox",
+      "network": "tcp"
+    },
+    {
       "name": "🇷🇺 Россия",
+      "type": "vless",
+      "server": "ru.puflino.com",
+      "port": 443,
+      "uuid": "6a3137ad-8cae-4598-b2e0-4f14c868d5dd",
+      "udp": true,
+      "tls": true,
+      "servername": "ru.reddotcorp.org",
+      "client-fingerprint": "firefox",
+      "network": "tcp"
+    },
+    {
+      "name": "🇷🇺 Россия 2",
       "type": "vless",
       "server": "cdn.playremote.stream",
       "port": 443,
@@ -63,50 +198,20 @@
       }
     },
     {
-      "name": "🇷🇴 Румыния",
+      "name": "🇫🇷 Франция",
       "type": "vless",
-      "server": "45.90.247.247",
-      "port": 8443,
-      "uuid": "1b0b3960-e276-404d-8c2c-bb18929773af",
+      "server": "45.8.147.155",
+      "port": 443,
+      "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
       "udp": true,
       "flow": "xtls-rprx-vision",
       "tls": true,
-      "servername": "fast-speed.online",
+      "servername": "www.asus.com",
       "client-fingerprint": "firefox",
       "reality-opts": {
-        "public-key": "qAdvhy4qsi8Puo9Usbo5ijLuBq3G0F0r6PsnNEh0S1g",
-        "short-id": "7c3f9a21"
+        "public-key": "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA",
+        "short-id": "66b0cc1f14a27ff9"
       },
-      "network": "tcp"
-    },
-    {
-      "name": "🇸🇪 Швеция",
-      "type": "vless",
-      "server": "188.68.220.238",
-      "port": 443,
-      "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "tea-notes.online",
-      "client-fingerprint": "edge",
-      "reality-opts": {
-        "public-key": "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do",
-        "short-id": "9b4763fb945788d6"
-      },
-      "network": "tcp"
-    },
-    {
-      "name": "🇸🇪 Швеция 2",
-      "type": "vless",
-      "server": "185.229.221.61",
-      "port": 443,
-      "uuid": "109bf263-84ae-4383-a535-9aa3afc41fea",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "app.mediarice.com",
-      "client-fingerprint": "firefox",
       "network": "tcp"
     }
   ],
@@ -116,11 +221,17 @@
       "type": "url-test",
       "proxies": [
         "🇬🇧 Великобритания",
+        "🇬🇧 Великобритания 2",
+        "🇩🇪 Германия",
+        "🇩🇪 Германия 2",
+        "🇩🇪 Германия 3",
+        "🇩🇪 Германия 4",
+        "🇩🇪 Германия 5",
+        "🇩🇪 Германия 6",
         "🇳🇱 Нидерланды",
         "🇷🇺 Россия",
-        "🇷🇴 Румыния",
-        "🇸🇪 Швеция",
-        "🇸🇪 Швеция 2"
+        "🇷🇺 Россия 2",
+        "🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": 300,
@@ -133,11 +244,17 @@
       "proxies": [
         "Авто",
         "🇬🇧 Великобритания",
+        "🇬🇧 Великобритания 2",
+        "🇩🇪 Германия",
+        "🇩🇪 Германия 2",
+        "🇩🇪 Германия 3",
+        "🇩🇪 Германия 4",
+        "🇩🇪 Германия 5",
+        "🇩🇪 Германия 6",
         "🇳🇱 Нидерланды",
         "🇷🇺 Россия",
-        "🇷🇴 Румыния",
-        "🇸🇪 Швеция",
-        "🇸🇪 Швеция 2",
+        "🇷🇺 Россия 2",
+        "🇫🇷 Франция",
         "DIRECT"
       ]
     }
