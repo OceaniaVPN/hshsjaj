@@ -13,67 +13,26 @@
     {
       "name": "🇬🇧 Великобритания",
       "type": "vless",
-      "server": "82.202.176.140",
-      "port": 443,
-      "uuid": "d2acd8c0-0b3b-4bf3-b1d5-91b1fa40daa0",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "api-01.cloudcdn.pw",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI",
-        "short-id": ""
-      },
-      "network": "tcp"
-    },
-    {
-      "name": "🇬🇧 Великобритания 2",
-      "type": "vless",
       "server": "82.202.183.10",
       "port": 443,
       "uuid": "e680b3db-0157-46b3-a85e-de7a8c58f781",
       "udp": true,
       "tls": true,
       "servername": "cdn.werfad.online",
+      "alpn": [
+        "http/1.1"
+      ],
+      "client-fingerprint": "firefox",
       "network": "ws",
       "ws-opts": {
-        "path": "/ws/ek7Qp2mZ"
+        "path": "/ws/ek7Qp2mZ",
+        "headers": {
+          "Host": "cdn.werfad.online"
+        }
       }
-    },
-    {
-      "name": "🇩🇪 Германия",
-      "type": "vless",
-      "server": "31.128.44.12",
-      "port": 443,
-      "uuid": "1e367f54-d622-4122-ac71-3e277c16ad6f",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "spb.qone.lat",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "dl-9L6kQHXz1Ok-ULLU4g7D6zAtdL7BYSYYPYo4RNBI",
-        "short-id": ""
-      },
-      "network": "tcp"
     },
     {
       "name": "🇳🇱 Нидерланды",
-      "type": "vless",
-      "server": "91.220.109.3",
-      "port": 459,
-      "uuid": "9840a6b3-f567-46c0-83fe-a2dc54371acb",
-      "udp": true,
-      "tls": true,
-      "servername": "s4.24buratino.ru",
-      "network": "grpc",
-      "grpc-opts": {
-        "grpc-service-name": "buratino"
-      }
-    },
-    {
-      "name": "🇳🇱 Нидерланды 2",
       "type": "vless",
       "server": "tracknl.hobbybroken.com",
       "port": 443,
@@ -86,6 +45,23 @@
       "reality-opts": {
         "public-key": "_F_LDhfQB1We6qMHPvccu5QZlbtvEXJLr-WW5wUNGUY",
         "short-id": "b7f6c85c77e525cb"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇦🇪 ОАЭ",
+      "type": "vless",
+      "server": "185.253.116.84",
+      "port": 443,
+      "uuid": "19e85cce-23f3-4a4b-b28d-56104bf245a3",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "www.cloudflare.com",
+      "client-fingerprint": "chrome",
+      "reality-opts": {
+        "public-key": "QpLsU91Oy3VtG-S7wJwUueTD_M0198Ez8tnZl7lnAH4",
+        "short-id": "22c4396bd4bc"
       },
       "network": "tcp"
     },
@@ -132,39 +108,17 @@
       }
     },
     {
-      "name": "🇫🇮 Финляндия",
+      "name": "🇸🇪 Швеция",
       "type": "vless",
-      "server": "188.68.220.238",
+      "server": "185.229.221.61",
       "port": 443,
-      "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
+      "uuid": "109bf263-84ae-4383-a535-9aa3afc41fea",
       "udp": true,
       "flow": "xtls-rprx-vision",
       "tls": true,
-      "servername": "tea-notes.online",
-      "client-fingerprint": "edge",
-      "reality-opts": {
-        "public-key": "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do",
-        "short-id": "9b4763fb945788d6"
-      },
-      "network": "tcp"
-    },
-    {
-      "name": "🇫🇮 Финляндия 2",
-      "type": "vless",
-      "server": "201.34.151.247",
-      "port": 455,
-      "uuid": "841c058b-4667-43ca-9b61-d6d8cb98b8f4",
-      "udp": true,
-      "tls": true,
-      "servername": "s1.24buratino.ru",
-      "alpn": [
-        "h2"
-      ],
+      "servername": "app.mediarice.com",
       "client-fingerprint": "firefox",
-      "network": "grpc",
-      "grpc-opts": {
-        "grpc-service-name": "buratino"
-      }
+      "network": "tcp"
     }
   ],
   "proxy-groups": [
@@ -173,14 +127,11 @@
       "type": "url-test",
       "proxies": [
         "🇬🇧 Великобритания",
-        "🇬🇧 Великобритания 2",
-        "🇩🇪 Германия",
         "🇳🇱 Нидерланды",
-        "🇳🇱 Нидерланды 2",
+        "🇦🇪 ОАЭ",
         "🇵🇱 Польша",
         "🇷🇺 Россия",
-        "🇫🇮 Финляндия",
-        "🇫🇮 Финляндия 2"
+        "🇸🇪 Швеция"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": 300,
@@ -193,14 +144,11 @@
       "proxies": [
         "Авто",
         "🇬🇧 Великобритания",
-        "🇬🇧 Великобритания 2",
-        "🇩🇪 Германия",
         "🇳🇱 Нидерланды",
-        "🇳🇱 Нидерланды 2",
+        "🇦🇪 ОАЭ",
         "🇵🇱 Польша",
         "🇷🇺 Россия",
-        "🇫🇮 Финляндия",
-        "🇫🇮 Финляндия 2",
+        "🇸🇪 Швеция",
         "DIRECT"
       ]
     }

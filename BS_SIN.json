@@ -49,78 +49,31 @@
     {
       "type": "vless",
       "tag": "node-001 🇬🇧 Великобритания",
-      "server": "82.202.176.140",
-      "server_port": 443,
-      "uuid": "d2acd8c0-0b3b-4bf3-b1d5-91b1fa40daa0",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "api-01.cloudcdn.pw",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI",
-          "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-002 🇬🇧 Великобритания",
       "server": "82.202.183.10",
       "server_port": 443,
       "uuid": "e680b3db-0157-46b3-a85e-de7a8c58f781",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.werfad.online"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws/ek7Qp2mZ"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-003 🇩🇪 Германия",
-      "server": "31.128.44.12",
-      "server_port": 443,
-      "uuid": "1e367f54-d622-4122-ac71-3e277c16ad6f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "spb.qone.lat",
+        "server_name": "cdn.werfad.online",
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "dl-9L6kQHXz1Ok-ULLU4g7D6zAtdL7BYSYYPYo4RNBI",
-          "short_id": ""
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws/ek7Qp2mZ",
+        "headers": {
+          "Host": "cdn.werfad.online"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "node-004 🇳🇱 Нидерланды",
-      "server": "91.220.109.3",
-      "server_port": 459,
-      "uuid": "9840a6b3-f567-46c0-83fe-a2dc54371acb",
-      "tls": {
-        "enabled": true,
-        "server_name": "s4.24buratino.ru"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "buratino"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-005 🇳🇱 Нидерланды",
+      "tag": "node-002 🇳🇱 Нидерланды",
       "server": "tracknl.hobbybroken.com",
       "server_port": 443,
       "uuid": "a5173bc9-af65-4f61-a534-54f752d954b7",
@@ -141,7 +94,28 @@
     },
     {
       "type": "vless",
-      "tag": "node-006 🇵🇱 Польша",
+      "tag": "node-003 🇦🇪 ОАЭ",
+      "server": "185.253.116.84",
+      "server_port": 443,
+      "uuid": "19e85cce-23f3-4a4b-b28d-56104bf245a3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "QpLsU91Oy3VtG-S7wJwUueTD_M0198Ez8tnZl7lnAH4",
+          "short_id": "22c4396bd4bc"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-004 🇵🇱 Польша",
       "server": "sprout.sport.sowt2.app",
       "server_port": 443,
       "uuid": "61c48d35-1afe-44fd-a837-4a70e496f18c",
@@ -166,7 +140,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-007 🇷🇺 Россия",
+      "tag": "node-005 🇷🇺 Россия",
       "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -191,45 +165,18 @@
     },
     {
       "type": "vless",
-      "tag": "node-008 🇫🇮 Финляндия",
-      "server": "188.68.220.238",
+      "tag": "node-006 🇸🇪 Швеция",
+      "server": "185.229.221.61",
       "server_port": 443,
-      "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
+      "uuid": "109bf263-84ae-4383-a535-9aa3afc41fea",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "tea-notes.online",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do",
-          "short_id": "9b4763fb945788d6"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-009 🇫🇮 Финляндия",
-      "server": "201.34.151.247",
-      "server_port": 455,
-      "uuid": "841c058b-4667-43ca-9b61-d6d8cb98b8f4",
-      "tls": {
-        "enabled": true,
-        "server_name": "s1.24buratino.ru",
-        "alpn": [
-          "h2"
-        ],
+        "server_name": "app.mediarice.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "buratino"
       }
     },
     {
@@ -237,14 +184,11 @@
       "tag": "auto",
       "outbounds": [
         "node-001 🇬🇧 Великобритания",
-        "node-002 🇬🇧 Великобритания",
-        "node-003 🇩🇪 Германия",
-        "node-004 🇳🇱 Нидерланды",
-        "node-005 🇳🇱 Нидерланды",
-        "node-006 🇵🇱 Польша",
-        "node-007 🇷🇺 Россия",
-        "node-008 🇫🇮 Финляндия",
-        "node-009 🇫🇮 Финляндия"
+        "node-002 🇳🇱 Нидерланды",
+        "node-003 🇦🇪 ОАЭ",
+        "node-004 🇵🇱 Польша",
+        "node-005 🇷🇺 Россия",
+        "node-006 🇸🇪 Швеция"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -257,14 +201,11 @@
       "outbounds": [
         "auto",
         "node-001 🇬🇧 Великобритания",
-        "node-002 🇬🇧 Великобритания",
-        "node-003 🇩🇪 Германия",
-        "node-004 🇳🇱 Нидерланды",
-        "node-005 🇳🇱 Нидерланды",
-        "node-006 🇵🇱 Польша",
-        "node-007 🇷🇺 Россия",
-        "node-008 🇫🇮 Финляндия",
-        "node-009 🇫🇮 Финляндия",
+        "node-002 🇳🇱 Нидерланды",
+        "node-003 🇦🇪 ОАЭ",
+        "node-004 🇵🇱 Польша",
+        "node-005 🇷🇺 Россия",
+        "node-006 🇸🇪 Швеция",
         "direct"
       ],
       "default": "auto",
