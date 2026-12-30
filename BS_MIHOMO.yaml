@@ -13,40 +13,6 @@
     {
       "name": "🇬🇧 Великобритания",
       "type": "vless",
-      "server": "212.92.101.37",
-      "port": 443,
-      "uuid": "a844204b-1151-49e4-961b-eb95efc2eb03",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "total.stream-book.com",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
-        "short-id": "0d44312db16a14db"
-      },
-      "network": "tcp"
-    },
-    {
-      "name": "🇬🇧 Великобритания 2",
-      "type": "vless",
-      "server": "82.202.176.140",
-      "port": 443,
-      "uuid": "d2acd8c0-0b3b-4bf3-b1d5-91b1fa40daa0",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "api-01.cloudcdn.pw",
-      "client-fingerprint": "ios",
-      "reality-opts": {
-        "public-key": "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI",
-        "short-id": ""
-      },
-      "network": "tcp"
-    },
-    {
-      "name": "🇬🇧 Великобритания 3",
-      "type": "vless",
       "server": "82.202.183.10",
       "port": 443,
       "uuid": "e680b3db-0157-46b3-a85e-de7a8c58f781",
@@ -60,6 +26,23 @@
     },
     {
       "name": "🇩🇪 Германия",
+      "type": "vless",
+      "server": "31.128.44.12",
+      "port": 443,
+      "uuid": "1e367f54-d622-4122-ac71-3e277c16ad6f",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "spb.qone.lat",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "dl-9L6kQHXz1Ok-ULLU4g7D6zAtdL7BYSYYPYo4RNBI",
+        "short-id": ""
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇩🇪 Германия 2",
       "type": "vless",
       "server": "188.225.62.37",
       "port": 443,
@@ -77,7 +60,7 @@
       }
     },
     {
-      "name": "🇩🇪 Германия 2",
+      "name": "🇩🇪 Германия 3",
       "type": "vless",
       "server": "45.8.146.172",
       "port": 443,
@@ -92,25 +75,6 @@
         "short-id": "f78bf48629ccc913"
       },
       "network": "tcp"
-    },
-    {
-      "name": "🇩🇪 Германия 3",
-      "type": "vless",
-      "server": "212.233.95.58",
-      "port": 443,
-      "uuid": "22f49446-e983-4e3d-b1b9-684dd4b2907c",
-      "udp": true,
-      "tls": true,
-      "servername": "fcp.cloud-accel.uk",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "r1RRo9e5Uu7d6bjciu4Rnk7iJTyWVJttyawYV5v8PAY",
-        "short-id": ""
-      },
-      "network": "grpc",
-      "grpc-opts": {
-        "grpc-service-name": "grpc-tunnel"
-      }
     },
     {
       "name": "🇩🇪 Германия 4",
@@ -163,6 +127,23 @@
       "network": "tcp"
     },
     {
+      "name": "🇪🇸 Испания",
+      "type": "vless",
+      "server": "5.42.106.78",
+      "port": 10443,
+      "uuid": "8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "mart.de-popular-cars.bar",
+      "alpn": [
+        "h2",
+        "http/1.1"
+      ],
+      "client-fingerprint": "firefox",
+      "network": "tcp"
+    },
+    {
       "name": "🇳🇱 Нидерланды",
       "type": "vless",
       "server": "168.113.187.116",
@@ -180,18 +161,6 @@
     },
     {
       "name": "🇷🇺 Россия",
-      "type": "vless",
-      "server": "ru.puflino.com",
-      "port": 443,
-      "uuid": "6a3137ad-8cae-4598-b2e0-4f14c868d5dd",
-      "udp": true,
-      "tls": true,
-      "servername": "ru.reddotcorp.org",
-      "client-fingerprint": "firefox",
-      "network": "tcp"
-    },
-    {
-      "name": "🇷🇺 Россия 2",
       "type": "vless",
       "server": "cdn.playremote.stream",
       "port": 443,
@@ -235,17 +204,15 @@
       "type": "url-test",
       "proxies": [
         "🇬🇧 Великобритания",
-        "🇬🇧 Великобритания 2",
-        "🇬🇧 Великобритания 3",
         "🇩🇪 Германия",
         "🇩🇪 Германия 2",
         "🇩🇪 Германия 3",
         "🇩🇪 Германия 4",
         "🇩🇪 Германия 5",
         "🇩🇪 Германия 6",
+        "🇪🇸 Испания",
         "🇳🇱 Нидерланды",
         "🇷🇺 Россия",
-        "🇷🇺 Россия 2",
         "🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -259,17 +226,15 @@
       "proxies": [
         "Авто",
         "🇬🇧 Великобритания",
-        "🇬🇧 Великобритания 2",
-        "🇬🇧 Великобритания 3",
         "🇩🇪 Германия",
         "🇩🇪 Германия 2",
         "🇩🇪 Германия 3",
         "🇩🇪 Германия 4",
         "🇩🇪 Германия 5",
         "🇩🇪 Германия 6",
+        "🇪🇸 Испания",
         "🇳🇱 Нидерланды",
         "🇷🇺 Россия",
-        "🇷🇺 Россия 2",
         "🇫🇷 Франция",
         "DIRECT"
       ]
