@@ -11,38 +11,7 @@
   },
   "proxies": [
     {
-      "name": "🇦🇲 Армения",
-      "type": "vless",
-      "server": "88.218.92.113",
-      "port": 443,
-      "uuid": "c115bffe-ddaa-44c1-a6e6-8753c625e674",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "armenian-dream.justext.space",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "AH8E2UtnifgXcpkqC9P9UZ6lOLMwl4KBetLjS4dp1wc",
-        "short-id": "03a55323"
-      },
-      "network": "tcp"
-    },
-    {
       "name": "🇬🇧 Великобритания",
-      "type": "vless",
-      "server": "82.202.183.10",
-      "port": 443,
-      "uuid": "e680b3db-0157-46b3-a85e-de7a8c58f781",
-      "udp": true,
-      "tls": true,
-      "servername": "cdn.werfad.online",
-      "network": "ws",
-      "ws-opts": {
-        "path": "/ws/ek7Qp2mZ"
-      }
-    },
-    {
-      "name": "🇬🇧 Великобритания 2",
       "type": "vless",
       "server": "82.202.176.140",
       "port": 443,
@@ -57,6 +26,20 @@
         "short-id": ""
       },
       "network": "tcp"
+    },
+    {
+      "name": "🇬🇧 Великобритания 2",
+      "type": "vless",
+      "server": "82.202.183.10",
+      "port": 443,
+      "uuid": "e680b3db-0157-46b3-a85e-de7a8c58f781",
+      "udp": true,
+      "tls": true,
+      "servername": "cdn.werfad.online",
+      "network": "ws",
+      "ws-opts": {
+        "path": "/ws/ek7Qp2mZ"
+      }
     },
     {
       "name": "🇩🇪 Германия",
@@ -92,20 +75,6 @@
     {
       "name": "🇳🇱 Нидерланды 2",
       "type": "vless",
-      "server": "72.56.247.88",
-      "port": 459,
-      "uuid": "e71b1e0e-914b-4924-9c31-c9eb83b43512",
-      "udp": true,
-      "tls": true,
-      "servername": "s12.24buratino.ru",
-      "network": "grpc",
-      "grpc-opts": {
-        "grpc-service-name": "buratino"
-      }
-    },
-    {
-      "name": "🇳🇱 Нидерланды 3",
-      "type": "vless",
       "server": "tracknl.hobbybroken.com",
       "port": 443,
       "uuid": "a5173bc9-af65-4f61-a534-54f752d954b7",
@@ -117,40 +86,6 @@
       "reality-opts": {
         "public-key": "_F_LDhfQB1We6qMHPvccu5QZlbtvEXJLr-WW5wUNGUY",
         "short-id": "b7f6c85c77e525cb"
-      },
-      "network": "tcp"
-    },
-    {
-      "name": "🇳🇱 Нидерланды 4",
-      "type": "vless",
-      "server": "cdn5865.whitenw.net",
-      "port": 9443,
-      "uuid": "c9fc8236-ab91-43c6-b110-5b356c4b8873",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "passport.yandex.ru",
-      "client-fingerprint": "chrome",
-      "reality-opts": {
-        "public-key": "FF-mo43uZArQd7CodD1as9_KmFz64duQasfvwA2MxDo",
-        "short-id": "a5a6ea28124062b5"
-      },
-      "network": "tcp"
-    },
-    {
-      "name": "🇳🇱 Нидерланды 5",
-      "type": "vless",
-      "server": "sub-edge-17-1g.whitenw.net",
-      "port": 10457,
-      "uuid": "c9fc8236-ab91-43c6-b110-5b356c4b8873",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "id.yandex.ru",
-      "client-fingerprint": "chrome",
-      "reality-opts": {
-        "public-key": "FF-mo43uZArQd7CodD1as9_KmFz64duQasfvwA2MxDo",
-        "short-id": "8d42f0ec6d097c55"
       },
       "network": "tcp"
     },
@@ -178,23 +113,6 @@
     {
       "name": "🇷🇺 Россия",
       "type": "vless",
-      "server": "83.166.236.29",
-      "port": 443,
-      "uuid": "95425f57-e1f3-4389-987f-6a32599e5cfd",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "terrain.justext.space",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "t8aH4xSec-bs7fAAeDT-zARIJO9XbFfqlUeA65IP-TE",
-        "short-id": "1b4606dfa74f3ab1"
-      },
-      "network": "tcp"
-    },
-    {
-      "name": "🇷🇺 Россия 2",
-      "type": "vless",
       "server": "cdn.playremote.stream",
       "port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -214,58 +132,7 @@
       }
     },
     {
-      "name": "🇺🇸 США",
-      "type": "vless",
-      "server": "87.228.92.119",
-      "port": 39156,
-      "uuid": "bf6acab3-43b1-4bd2-b96f-3033076d3c67",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "271406t.us6.brisbyne.shop",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "-KBzt9ibCbViMEiRz52IkmCdOzH1FPK8rNcH7gtuYQ4",
-        "short-id": "692d9ed6155c3a47"
-      },
-      "network": "tcp"
-    },
-    {
       "name": "🇫🇮 Финляндия",
-      "type": "vless",
-      "server": "109.73.198.216",
-      "port": 443,
-      "uuid": "542883ce-3b8f-4750-906c-a9ee56295816",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "iprofbuh.ru",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "5lT6zFjOVuc0ksNlNmV7Kxm6oksjHXYvOjceja-rUGU",
-        "short-id": "a1fcf368e8d53055"
-      },
-      "network": "tcp"
-    },
-    {
-      "name": "🇫🇮 Финляндия 2",
-      "type": "vless",
-      "server": "79.174.92.10",
-      "port": 443,
-      "uuid": "e328d380-cfa4-4396-bde8-bba370a64bfb",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "data-1.1984vpn.ru",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "iS0HfYXNEjGXSYLLNBY_uc2ILSfOqqMpgKb_29jMxWI",
-        "short-id": "4640a2f00a8b7e02"
-      },
-      "network": "tcp"
-    },
-    {
-      "name": "🇫🇮 Финляндия 3",
       "type": "vless",
       "server": "188.68.220.238",
       "port": 443,
@@ -282,7 +149,7 @@
       "network": "tcp"
     },
     {
-      "name": "🇫🇮 Финляндия 4",
+      "name": "🇫🇮 Финляндия 2",
       "type": "vless",
       "server": "201.34.151.247",
       "port": 455,
@@ -298,23 +165,6 @@
       "grpc-opts": {
         "grpc-service-name": "buratino"
       }
-    },
-    {
-      "name": "🇪🇪 Эстония",
-      "type": "vless",
-      "server": "sub-edge-09x-1g.whitenw.net",
-      "port": 10490,
-      "uuid": "c9fc8236-ab91-43c6-b110-5b356c4b8873",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "taxi.yandex.ru",
-      "client-fingerprint": "chrome",
-      "reality-opts": {
-        "public-key": "MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI",
-        "short-id": "4326"
-      },
-      "network": "tcp"
     }
   ],
   "proxy-groups": [
@@ -322,24 +172,15 @@
       "name": "Авто",
       "type": "url-test",
       "proxies": [
-        "🇦🇲 Армения",
         "🇬🇧 Великобритания",
         "🇬🇧 Великобритания 2",
         "🇩🇪 Германия",
         "🇳🇱 Нидерланды",
         "🇳🇱 Нидерланды 2",
-        "🇳🇱 Нидерланды 3",
-        "🇳🇱 Нидерланды 4",
-        "🇳🇱 Нидерланды 5",
         "🇵🇱 Польша",
         "🇷🇺 Россия",
-        "🇷🇺 Россия 2",
-        "🇺🇸 США",
         "🇫🇮 Финляндия",
-        "🇫🇮 Финляндия 2",
-        "🇫🇮 Финляндия 3",
-        "🇫🇮 Финляндия 4",
-        "🇪🇪 Эстония"
+        "🇫🇮 Финляндия 2"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": 300,
@@ -351,24 +192,15 @@
       "type": "select",
       "proxies": [
         "Авто",
-        "🇦🇲 Армения",
         "🇬🇧 Великобритания",
         "🇬🇧 Великобритания 2",
         "🇩🇪 Германия",
         "🇳🇱 Нидерланды",
         "🇳🇱 Нидерланды 2",
-        "🇳🇱 Нидерланды 3",
-        "🇳🇱 Нидерланды 4",
-        "🇳🇱 Нидерланды 5",
         "🇵🇱 Польша",
         "🇷🇺 Россия",
-        "🇷🇺 Россия 2",
-        "🇺🇸 США",
         "🇫🇮 Финляндия",
         "🇫🇮 Финляндия 2",
-        "🇫🇮 Финляндия 3",
-        "🇫🇮 Финляндия 4",
-        "🇪🇪 Эстония",
         "DIRECT"
       ]
     }
