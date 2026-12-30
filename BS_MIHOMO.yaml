@@ -13,23 +13,6 @@
     {
       "name": "🇩🇪 Германия",
       "type": "vless",
-      "server": "45.8.146.172",
-      "port": 443,
-      "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "www.logitech.com",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg",
-        "short-id": "f78bf48629ccc913"
-      },
-      "network": "tcp"
-    },
-    {
-      "name": "🇩🇪 Германия 2",
-      "type": "vless",
       "server": "157.22.192.233",
       "port": 443,
       "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
@@ -45,7 +28,7 @@
       "network": "tcp"
     },
     {
-      "name": "🇩🇪 Германия 3",
+      "name": "🇩🇪 Германия 2",
       "type": "vless",
       "server": "212.109.218.189",
       "port": 443,
@@ -58,23 +41,6 @@
       "reality-opts": {
         "public-key": "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE",
         "short-id": "0c203e78519eb899"
-      },
-      "network": "tcp"
-    },
-    {
-      "name": "🇩🇪 Германия 4",
-      "type": "vless",
-      "server": "31.128.44.12",
-      "port": 443,
-      "uuid": "1e367f54-d622-4122-ac71-3e277c16ad6f",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "spb.qone.lat",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "dl-9L6kQHXz1Ok-ULLU4g7D6zAtdL7BYSYYPYo4RNBI",
-        "short-id": ""
       },
       "network": "tcp"
     },
@@ -100,18 +66,19 @@
       }
     },
     {
-      "name": "🇹🇷 Турция",
+      "name": "🇫🇮 Финляндия",
       "type": "vless",
-      "server": "194.113.35.241",
-      "port": 8443,
-      "uuid": "564b1e8d-fd13-010e-93ad-c5823b2136bb",
+      "server": "83.136.233.74",
+      "port": 443,
+      "uuid": "f3023ff3-7a64-4fc5-a0ce-84ed291aaff0",
       "udp": true,
+      "flow": "xtls-rprx-vision",
       "tls": true,
-      "servername": "x5club.ru",
-      "client-fingerprint": "edge",
+      "servername": "softpeak.xyz",
+      "client-fingerprint": "firefox",
       "reality-opts": {
-        "public-key": "7T9ZSCdUh4IUlx17R1Vbzk8kjiopA3j5mI7-inh6aQU",
-        "short-id": "187eea0acfb7f778"
+        "public-key": "QYSRmZfuVbc5iYlaPzSyKk8lLpk_Xe1M8KQiaNGyl0Y",
+        "short-id": "02aa8e07a849d86a"
       },
       "network": "tcp"
     },
@@ -140,10 +107,8 @@
       "proxies": [
         "🇩🇪 Германия",
         "🇩🇪 Германия 2",
-        "🇩🇪 Германия 3",
-        "🇩🇪 Германия 4",
         "🇷🇺 Россия",
-        "🇹🇷 Турция",
+        "🇫🇮 Финляндия",
         "🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -158,10 +123,8 @@
         "Авто",
         "🇩🇪 Германия",
         "🇩🇪 Германия 2",
-        "🇩🇪 Германия 3",
-        "🇩🇪 Германия 4",
         "🇷🇺 Россия",
-        "🇹🇷 Турция",
+        "🇫🇮 Финляндия",
         "🇫🇷 Франция",
         "DIRECT"
       ]
