@@ -49,6 +49,27 @@
     {
       "type": "vless",
       "tag": "node-001 🇬🇧 Великобритания",
+      "server": "212.92.101.37",
+      "server_port": 443,
+      "uuid": "a844204b-1151-49e4-961b-eb95efc2eb03",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "total.stream-book.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
+          "short_id": "0d44312db16a14db"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-002 🇬🇧 Великобритания",
       "server": "82.202.176.140",
       "server_port": 443,
       "uuid": "d2acd8c0-0b3b-4bf3-b1d5-91b1fa40daa0",
@@ -69,7 +90,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-002 🇬🇧 Великобритания",
+      "tag": "node-003 🇬🇧 Великобритания",
       "server": "82.202.183.10",
       "server_port": 443,
       "uuid": "e680b3db-0157-46b3-a85e-de7a8c58f781",
@@ -84,7 +105,50 @@
     },
     {
       "type": "vless",
-      "tag": "node-003 🇩🇪 Германия",
+      "tag": "node-004 🇩🇪 Германия",
+      "server": "188.225.62.37",
+      "server_port": 443,
+      "uuid": "f1cdc512-1061-4f94-86f7-cac1870f5b9b",
+      "tls": {
+        "enabled": true,
+        "server_name": "xcterm.com",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "xcterm.de"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-005 🇩🇪 Германия",
+      "server": "45.8.146.172",
+      "server_port": 443,
+      "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.logitech.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg",
+          "short_id": "f78bf48629ccc913"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-006 🇩🇪 Германия",
       "server": "212.233.95.58",
       "server_port": 443,
       "uuid": "22f49446-e983-4e3d-b1b9-684dd4b2907c",
@@ -108,28 +172,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-004 🇩🇪 Германия",
-      "server": "45.8.146.172",
-      "server_port": 443,
-      "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.logitech.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg",
-          "short_id": "f78bf48629ccc913"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-005 🇩🇪 Германия",
+      "tag": "node-007 🇩🇪 Германия",
       "server": "157.22.192.233",
       "server_port": 443,
       "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
@@ -150,32 +193,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-006 🇩🇪 Германия",
-      "server": "95.163.181.40",
-      "server_port": 443,
-      "uuid": "e5d102d6-f92d-49b3-b76d-aea48eaf8bc8",
-      "tls": {
-        "enabled": true,
-        "server_name": "de1.fashion.beer",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/3e4a1050df8abf5b",
-        "headers": {
-          "Host": "de1.fashion.beer"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-007 🇩🇪 Германия",
+      "tag": "node-008 🇩🇪 Германия",
       "server": "212.109.218.189",
       "server_port": 443,
       "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
@@ -196,7 +214,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-008 🇩🇪 Германия",
+      "tag": "node-009 🇩🇪 Германия",
       "server": "fr.atlanta-games.com",
       "server_port": 443,
       "uuid": "6a3137ad-8cae-4598-b2e0-4f14c868d5dd",
@@ -215,7 +233,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-009 🇳🇱 Нидерланды",
+      "tag": "node-010 🇳🇱 Нидерланды",
       "server": "168.113.187.116",
       "server_port": 443,
       "uuid": "ecf65acd-ea72-0002-be5f-cd23afb2722f",
@@ -234,7 +252,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-010 🇷🇺 Россия",
+      "tag": "node-011 🇷🇺 Россия",
       "server": "ru.puflino.com",
       "server_port": 443,
       "uuid": "6a3137ad-8cae-4598-b2e0-4f14c868d5dd",
@@ -249,7 +267,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-011 🇷🇺 Россия",
+      "tag": "node-012 🇷🇺 Россия",
       "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -274,7 +292,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-012 🇫🇷 Франция",
+      "tag": "node-013 🇫🇷 Франция",
       "server": "45.8.147.155",
       "server_port": 443,
       "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
@@ -299,16 +317,17 @@
       "outbounds": [
         "node-001 🇬🇧 Великобритания",
         "node-002 🇬🇧 Великобритания",
-        "node-003 🇩🇪 Германия",
+        "node-003 🇬🇧 Великобритания",
         "node-004 🇩🇪 Германия",
         "node-005 🇩🇪 Германия",
         "node-006 🇩🇪 Германия",
         "node-007 🇩🇪 Германия",
         "node-008 🇩🇪 Германия",
-        "node-009 🇳🇱 Нидерланды",
-        "node-010 🇷🇺 Россия",
+        "node-009 🇩🇪 Германия",
+        "node-010 🇳🇱 Нидерланды",
         "node-011 🇷🇺 Россия",
-        "node-012 🇫🇷 Франция"
+        "node-012 🇷🇺 Россия",
+        "node-013 🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -322,16 +341,17 @@
         "auto",
         "node-001 🇬🇧 Великобритания",
         "node-002 🇬🇧 Великобритания",
-        "node-003 🇩🇪 Германия",
+        "node-003 🇬🇧 Великобритания",
         "node-004 🇩🇪 Германия",
         "node-005 🇩🇪 Германия",
         "node-006 🇩🇪 Германия",
         "node-007 🇩🇪 Германия",
         "node-008 🇩🇪 Германия",
-        "node-009 🇳🇱 Нидерланды",
-        "node-010 🇷🇺 Россия",
+        "node-009 🇩🇪 Германия",
+        "node-010 🇳🇱 Нидерланды",
         "node-011 🇷🇺 Россия",
-        "node-012 🇫🇷 Франция",
+        "node-012 🇷🇺 Россия",
+        "node-013 🇫🇷 Франция",
         "direct"
       ],
       "default": "auto",
