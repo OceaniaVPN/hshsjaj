@@ -96,6 +96,23 @@
       "network": "tcp"
     },
     {
+      "name": "🇳🇱 Нидерланды",
+      "type": "vless",
+      "server": "104.171.135.229",
+      "port": 443,
+      "uuid": "06ec3898-f952-52a5-8547-51ae1e6f0a62",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "absolute-disaster.org",
+      "client-fingerprint": "random",
+      "reality-opts": {
+        "public-key": "mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0",
+        "short-id": ""
+      },
+      "network": "tcp"
+    },
+    {
       "name": "🇷🇺 Россия",
       "type": "vless",
       "server": "cdn.playremote.stream",
@@ -144,6 +161,7 @@
         "🇩🇪 Германия 3",
         "🇩🇪 Германия 4",
         "🇪🇸 Испания",
+        "🇳🇱 Нидерланды",
         "🇷🇺 Россия",
         "🇫🇷 Франция"
       ],
@@ -162,6 +180,7 @@
         "🇩🇪 Германия 3",
         "🇩🇪 Германия 4",
         "🇪🇸 Испания",
+        "🇳🇱 Нидерланды",
         "🇷🇺 Россия",
         "🇫🇷 Франция",
         "DIRECT"

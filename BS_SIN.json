@@ -153,7 +153,28 @@
     },
     {
       "type": "vless",
-      "tag": "node-006 🇷🇺 Россия",
+      "tag": "node-006 🇳🇱 Нидерланды",
+      "server": "104.171.135.229",
+      "server_port": 443,
+      "uuid": "06ec3898-f952-52a5-8547-51ae1e6f0a62",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "absolute-disaster.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0",
+          "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-007 🇷🇺 Россия",
       "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -178,7 +199,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-007 🇫🇷 Франция",
+      "tag": "node-008 🇫🇷 Франция",
       "server": "45.8.147.155",
       "server_port": 443,
       "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
@@ -206,8 +227,9 @@
         "node-003 🇩🇪 Германия",
         "node-004 🇩🇪 Германия",
         "node-005 🇪🇸 Испания",
-        "node-006 🇷🇺 Россия",
-        "node-007 🇫🇷 Франция"
+        "node-006 🇳🇱 Нидерланды",
+        "node-007 🇷🇺 Россия",
+        "node-008 🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -224,8 +246,9 @@
         "node-003 🇩🇪 Германия",
         "node-004 🇩🇪 Германия",
         "node-005 🇪🇸 Испания",
-        "node-006 🇷🇺 Россия",
-        "node-007 🇫🇷 Франция",
+        "node-006 🇳🇱 Нидерланды",
+        "node-007 🇷🇺 Россия",
+        "node-008 🇫🇷 Франция",
         "direct"
       ],
       "default": "auto",
