@@ -109,27 +109,6 @@
       "network": "tcp"
     },
     {
-      "name": "🇵🇱 Польша",
-      "type": "vless",
-      "server": "sprout.sport.sowt2.app",
-      "port": 443,
-      "uuid": "61c48d35-1afe-44fd-a837-4a70e496f18c",
-      "udp": true,
-      "tls": true,
-      "servername": "sprout.sport.sowt2.app",
-      "alpn": [
-        "[\"http/1.1\"]"
-      ],
-      "client-fingerprint": "edge",
-      "network": "ws",
-      "ws-opts": {
-        "path": "/gateway/v1/ws/d278a5202ad59252716893c94c3f5a37",
-        "headers": {
-          "Host": "sprout.sport.sowt2.app"
-        }
-      }
-    },
-    {
       "name": "🇷🇺 Россия",
       "type": "vless",
       "server": "cdn.playremote.stream",
@@ -151,19 +130,19 @@
       }
     },
     {
-      "name": "🇫🇮 Финляндия",
+      "name": "🇷🇴 Румыния",
       "type": "vless",
-      "server": "109.73.198.216",
-      "port": 443,
-      "uuid": "542883ce-3b8f-4750-906c-a9ee56295816",
+      "server": "45.90.247.247",
+      "port": 8443,
+      "uuid": "1b0b3960-e276-404d-8c2c-bb18929773af",
       "udp": true,
       "flow": "xtls-rprx-vision",
       "tls": true,
-      "servername": "iprofbuh.ru",
+      "servername": "fast-speed.online",
       "client-fingerprint": "firefox",
       "reality-opts": {
-        "public-key": "5lT6zFjOVuc0ksNlNmV7Kxm6oksjHXYvOjceja-rUGU",
-        "short-id": "a1fcf368e8d53055"
+        "public-key": "qAdvhy4qsi8Puo9Usbo5ijLuBq3G0F0r6PsnNEh0S1g",
+        "short-id": "7c3f9a21"
       },
       "network": "tcp"
     },
@@ -209,9 +188,8 @@
         "🇩🇪 Германия 3",
         "🇳🇱 Нидерланды",
         "🇳🇱 Нидерланды 2",
-        "🇵🇱 Польша",
         "🇷🇺 Россия",
-        "🇫🇮 Финляндия",
+        "🇷🇴 Румыния",
         "🇫🇷 Франция",
         "🇸🇪 Швеция"
       ],
@@ -231,9 +209,8 @@
         "🇩🇪 Германия 3",
         "🇳🇱 Нидерланды",
         "🇳🇱 Нидерланды 2",
-        "🇵🇱 Польша",
         "🇷🇺 Россия",
-        "🇫🇮 Финляндия",
+        "🇷🇴 Румыния",
         "🇫🇷 Франция",
         "🇸🇪 Швеция",
         "DIRECT"
