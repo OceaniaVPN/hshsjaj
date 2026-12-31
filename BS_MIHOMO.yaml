@@ -11,23 +11,6 @@
   },
   "proxies": [
     {
-      "name": "🇬🇧 Великобритания",
-      "type": "vless",
-      "server": "141.98.190.152",
-      "port": 9845,
-      "uuid": "c16d5547-e7f2-4479-b55a-7d81d55ae431",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "www.google.com",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "_Flhk54jVTvEnc3oNBH-b2R4HHhUnVu6Yrs1pEbwJmk",
-        "short-id": "cfa31456dca67d6e"
-      },
-      "network": "tcp"
-    },
-    {
       "name": "🇩🇪 Германия",
       "type": "vless",
       "server": "45.8.146.172",
@@ -96,23 +79,6 @@
       "network": "tcp"
     },
     {
-      "name": "🇳🇱 Нидерланды",
-      "type": "vless",
-      "server": "45.9.41.8",
-      "port": 443,
-      "uuid": "2688f666-17e7-4ccb-ada8-656e5aa8774d",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "api.qone.lat",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "JnMNxFTDDU7JsSQe2QGG7tnHX9S-_DG3YcyE-aPMlGM",
-        "short-id": ""
-      },
-      "network": "tcp"
-    },
-    {
       "name": "🇷🇺 Россия",
       "type": "vless",
       "server": "cdn.playremote.stream",
@@ -171,12 +137,10 @@
       "name": "Авто",
       "type": "url-test",
       "proxies": [
-        "🇬🇧 Великобритания",
         "🇩🇪 Германия",
         "🇩🇪 Германия 2",
         "🇩🇪 Германия 3",
         "🇩🇪 Германия 4",
-        "🇳🇱 Нидерланды",
         "🇷🇺 Россия",
         "🇫🇮 Финляндия",
         "🇫🇷 Франция"
@@ -191,12 +155,10 @@
       "type": "select",
       "proxies": [
         "Авто",
-        "🇬🇧 Великобритания",
         "🇩🇪 Германия",
         "🇩🇪 Германия 2",
         "🇩🇪 Германия 3",
         "🇩🇪 Германия 4",
-        "🇳🇱 Нидерланды",
         "🇷🇺 Россия",
         "🇫🇮 Финляндия",
         "🇫🇷 Франция",
