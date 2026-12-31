@@ -15,7 +15,7 @@
       "type": "vless",
       "server": "178.248.232.105",
       "port": 55443,
-      "uuid": "6be6333c-476d-4eca-bc1b-50f17d80b7c6",
+      "uuid": "89f55644-6d2c-4e65-8cab-ff72f2d78746",
       "udp": true,
       "flow": "xtls-rprx-vision",
       "tls": true,
@@ -28,7 +28,103 @@
       "network": "tcp"
     },
     {
+      "name": "🇩🇪 Германия 2",
+      "type": "vless",
+      "server": "45.8.146.172",
+      "port": 443,
+      "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "www.logitech.com",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg",
+        "short-id": "f78bf48629ccc913"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇩🇪 Германия 3",
+      "type": "vless",
+      "server": "157.22.192.233",
+      "port": 443,
+      "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "www.wildberries.ru",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
+        "short-id": "843f1527bf032568"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇩🇪 Германия 4",
+      "type": "vless",
+      "server": "212.109.218.189",
+      "port": 443,
+      "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "www.lenovo.com",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE",
+        "short-id": "0c203e78519eb899"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇳🇱 Нидерланды",
+      "type": "vless",
+      "server": "212.233.97.7",
+      "port": 4443,
+      "uuid": "cfdece4b-8f92-42ef-a9ff-ccc48dc92125",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "rozetked.me",
+      "client-fingerprint": "edge",
+      "reality-opts": {
+        "public-key": "KDxxzdiYkpaZ6_Z5P6nV-kYQzOaz3VTn92yOi5uZyGc",
+        "short-id": ""
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇳🇱 Нидерланды 2",
+      "type": "hysteria2",
+      "server": "194.61.234.86",
+      "port": 39488,
+      "password": "ce5d0e6c-ba0d-4a72-8ebb-7f192e874c70",
+      "sni": "live.anime-together.club",
+      "alpn": [
+        "h3"
+      ]
+    },
+    {
       "name": "🇵🇱 Польша",
+      "type": "vless",
+      "server": "129.101.109.230",
+      "port": 443,
+      "uuid": "ce14d2ec-fc18-4a8e-a541-c28e6a16a73d",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "raskur.stroy-comp.site",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "rmUt8I3rRQBu3qiz_Z-kXK87f_M-4rStVM1vSJkxxTM",
+        "short-id": "8afda70d6054b019"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇵🇱 Польша 2",
       "type": "vless",
       "server": "31.129.104.59",
       "port": 443,
@@ -46,27 +142,6 @@
     },
     {
       "name": "🇷🇺 Россия",
-      "type": "vless",
-      "server": "95.129.236.176",
-      "port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "udp": true,
-      "tls": true,
-      "servername": "cdn.playremote.stream",
-      "alpn": [
-        "http/1.1"
-      ],
-      "client-fingerprint": "chrome",
-      "network": "ws",
-      "ws-opts": {
-        "path": "/session-ws",
-        "headers": {
-          "Host": "cdn.playremote.stream"
-        }
-      }
-    },
-    {
-      "name": "🇷🇺 Россия 2",
       "type": "vless",
       "server": "cdn.playremote.stream",
       "port": 443,
@@ -87,7 +162,75 @@
       }
     },
     {
+      "name": "🇷🇺 Россия 2",
+      "type": "vless",
+      "server": "95.129.236.176",
+      "port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "udp": true,
+      "tls": true,
+      "servername": "cdn.playremote.stream",
+      "alpn": [
+        "http/1.1"
+      ],
+      "client-fingerprint": "chrome",
+      "network": "ws",
+      "ws-opts": {
+        "path": "/session-ws",
+        "headers": {
+          "Host": "cdn.playremote.stream"
+        }
+      }
+    },
+    {
+      "name": "🇫🇮 Финляндия",
+      "type": "vless",
+      "server": "46.229.214.242",
+      "port": 455,
+      "uuid": "a8287b7e-525c-48d8-b1c5-aa60ed4e6fd8",
+      "udp": true,
+      "tls": true,
+      "servername": "s21.24buratino.ru",
+      "alpn": [
+        "h2"
+      ],
+      "client-fingerprint": "firefox",
+      "network": "grpc",
+      "grpc-opts": {
+        "grpc-service-name": "buratino"
+      }
+    },
+    {
       "name": "🇫🇷 Франция",
+      "type": "vless",
+      "server": "46.148.230.63",
+      "port": 443,
+      "uuid": "0e33d2b7-eb2b-44ae-9c2d-d0ed469713a8",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "fr1.silalink.sbs",
+      "network": "tcp"
+    },
+    {
+      "name": "🇫🇷 Франция 2",
+      "type": "vless",
+      "server": "45.8.147.155",
+      "port": 443,
+      "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "www.asus.com",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA",
+        "short-id": "66b0cc1f14a27ff9"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇫🇷 Франция 3",
       "type": "vless",
       "server": "5.59.205.106",
       "port": 443,
@@ -98,6 +241,37 @@
       "servername": "app.arkestmedia.net",
       "client-fingerprint": "firefox",
       "network": "tcp"
+    },
+    {
+      "name": "🇸🇪 Швеция",
+      "type": "vless",
+      "server": "83.166.235.220",
+      "port": 443,
+      "uuid": "87574c59-5e91-4ca6-bd25-22ddb6f1b5d4",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "app2.mdstm.com",
+      "client-fingerprint": "firefox",
+      "network": "tcp"
+    },
+    {
+      "name": "🇦🇱",
+      "type": "vless",
+      "server": "5.23.54.145",
+      "port": 454,
+      "uuid": "dd9097f3-8ec1-4c27-a316-572e4d33ffb9",
+      "udp": true,
+      "tls": true,
+      "servername": "s13.24buratino.ru",
+      "alpn": [
+        "h2"
+      ],
+      "client-fingerprint": "firefox",
+      "network": "grpc",
+      "grpc-opts": {
+        "grpc-service-name": "buratino"
+      }
     }
   ],
   "proxy-groups": [
@@ -106,10 +280,21 @@
       "type": "url-test",
       "proxies": [
         "🇩🇪 Германия",
+        "🇩🇪 Германия 2",
+        "🇩🇪 Германия 3",
+        "🇩🇪 Германия 4",
+        "🇳🇱 Нидерланды",
+        "🇳🇱 Нидерланды 2",
         "🇵🇱 Польша",
+        "🇵🇱 Польша 2",
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
-        "🇫🇷 Франция"
+        "🇫🇮 Финляндия",
+        "🇫🇷 Франция",
+        "🇫🇷 Франция 2",
+        "🇫🇷 Франция 3",
+        "🇸🇪 Швеция",
+        "🇦🇱"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": 300,
@@ -122,10 +307,21 @@
       "proxies": [
         "Авто",
         "🇩🇪 Германия",
+        "🇩🇪 Германия 2",
+        "🇩🇪 Германия 3",
+        "🇩🇪 Германия 4",
+        "🇳🇱 Нидерланды",
+        "🇳🇱 Нидерланды 2",
         "🇵🇱 Польша",
+        "🇵🇱 Польша 2",
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
+        "🇫🇮 Финляндия",
         "🇫🇷 Франция",
+        "🇫🇷 Франция 2",
+        "🇫🇷 Франция 3",
+        "🇸🇪 Швеция",
+        "🇦🇱",
         "DIRECT"
       ]
     }
