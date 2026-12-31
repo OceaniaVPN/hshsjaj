@@ -97,6 +97,17 @@
     {
       "name": "🇳🇱 Нидерланды 2",
       "type": "hysteria2",
+      "server": "194.61.234.86",
+      "port": 39488,
+      "password": "ce5d0e6c-ba0d-4a72-8ebb-7f192e874c70",
+      "sni": "live.anime-together.club",
+      "alpn": [
+        "h3"
+      ]
+    },
+    {
+      "name": "🇳🇱 Нидерланды 3",
+      "type": "hysteria2",
       "server": "185.137.233.132",
       "port": 36115,
       "password": "1798749581:ae0a242b-6427-4dca-917c-0a383ba9448b:MiJkfm6CFyxPm5ptyAV5zh_ai4pv5dGFWSJPzto8vGo",
@@ -110,13 +121,15 @@
     {
       "name": "🇷🇺 Россия",
       "type": "vless",
-      "server": "cdn.playremote.stream",
+      "server": "95.129.236.176",
       "port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
       "udp": true,
-      "packet-encoding": "xudp",
       "tls": true,
       "servername": "cdn.playremote.stream",
+      "alpn": [
+        "http/1.1"
+      ],
       "client-fingerprint": "chrome",
       "network": "ws",
       "ws-opts": {
@@ -129,15 +142,13 @@
     {
       "name": "🇷🇺 Россия 2",
       "type": "vless",
-      "server": "95.129.236.176",
+      "server": "cdn.playremote.stream",
       "port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
       "udp": true,
+      "packet-encoding": "xudp",
       "tls": true,
       "servername": "cdn.playremote.stream",
-      "alpn": [
-        "http/1.1"
-      ],
       "client-fingerprint": "chrome",
       "network": "ws",
       "ws-opts": {
@@ -228,6 +239,7 @@
         "🇩🇪 Германия 4",
         "🇳🇱 Нидерланды",
         "🇳🇱 Нидерланды 2",
+        "🇳🇱 Нидерланды 3",
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
         "🇷🇴 Румыния",
@@ -251,6 +263,7 @@
         "🇩🇪 Германия 4",
         "🇳🇱 Нидерланды",
         "🇳🇱 Нидерланды 2",
+        "🇳🇱 Нидерланды 3",
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
         "🇷🇴 Румыния",
