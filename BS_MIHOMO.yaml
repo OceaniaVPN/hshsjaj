@@ -28,6 +28,99 @@
       "network": "tcp"
     },
     {
+      "name": "🇩🇪 Германия 2",
+      "type": "vless",
+      "server": "31.177.111.143",
+      "port": 8460,
+      "uuid": "8ab59fdd-12fb-4765-86c9-14b7276c2cfd",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "elm-lane.packgauss.com",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "kSIilwzhpjVBaAGcUlK9OAK34YWM_optPyYIq3F1Tx8",
+        "short-id": "e7641e405610e79d"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇳🇱 Нидерланды",
+      "type": "hysteria2",
+      "server": "185.137.233.132",
+      "port": 36115,
+      "password": "1798749581:ae0a242b-6427-4dca-917c-0a383ba9448b:MiJkfm6CFyxPm5ptyAV5zh_ai4pv5dGFWSJPzto8vGo",
+      "sni": "nl4.lumacache.com",
+      "alpn": [
+        "h3"
+      ],
+      "obfs": "salamander",
+      "obfs-password": "6a8f7e2b80ba0ed722d1fce6fc5192554bbdc8b162e59b0d"
+    },
+    {
+      "name": "🇳🇱 Нидерланды 2",
+      "type": "vless",
+      "server": "45.9.41.8",
+      "port": 443,
+      "uuid": "2688f666-17e7-4ccb-ada8-656e5aa8774d",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "api.qone.lat",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "JnMNxFTDDU7JsSQe2QGG7tnHX9S-_DG3YcyE-aPMlGM",
+        "short-id": ""
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇳🇱 Нидерланды 3",
+      "type": "vless",
+      "server": "104.171.135.229",
+      "port": 443,
+      "uuid": "06ec3898-f952-52a5-8547-51ae1e6f0a62",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "absolute-disaster.org",
+      "client-fingerprint": "random",
+      "reality-opts": {
+        "public-key": "mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0",
+        "short-id": ""
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇳🇱 Нидерланды 4",
+      "type": "hysteria2",
+      "server": "194.61.234.86",
+      "port": 39488,
+      "password": "ce5d0e6c-ba0d-4a72-8ebb-7f192e874c70",
+      "sni": "live.anime-together.club",
+      "alpn": [
+        "h3"
+      ]
+    },
+    {
+      "name": "🇵🇱 Польша",
+      "type": "vless",
+      "server": "109.73.206.127",
+      "port": 31445,
+      "uuid": "c5be3f73-3c92-48ac-8659-aca50fb8824b",
+      "udp": true,
+      "tls": true,
+      "servername": "balancer.fast1984.io",
+      "alpn": [
+        "h2"
+      ],
+      "client-fingerprint": "ios",
+      "network": "grpc",
+      "grpc-opts": {
+        "grpc-service-name": "reserve-grpc"
+      }
+    },
+    {
       "name": "🇷🇺 Россия",
       "type": "vless",
       "server": "95.129.236.176",
@@ -90,6 +183,19 @@
       }
     },
     {
+      "name": "🇺🇸 США",
+      "type": "hysteria2",
+      "server": "84.38.185.57",
+      "port": 36101,
+      "password": "1798749581:ae0a242b-6427-4dca-917c-0a383ba9448b:zNO4bfBhfxlldXoTBnVBLDOu8b652rbu35LwpF3tgLs",
+      "sni": "de5.lumacache.com",
+      "alpn": [
+        "h3"
+      ],
+      "obfs": "salamander",
+      "obfs-password": "edcb17ead27c2d7cb23b77ea296fc8cd775f29a23c407022"
+    },
+    {
       "name": "🇫🇷 Франция",
       "type": "vless",
       "server": "45.8.147.155",
@@ -113,9 +219,16 @@
       "type": "url-test",
       "proxies": [
         "🇩🇪 Германия",
+        "🇩🇪 Германия 2",
+        "🇳🇱 Нидерланды",
+        "🇳🇱 Нидерланды 2",
+        "🇳🇱 Нидерланды 3",
+        "🇳🇱 Нидерланды 4",
+        "🇵🇱 Польша",
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
         "🇷🇴 Румыния",
+        "🇺🇸 США",
         "🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -129,9 +242,16 @@
       "proxies": [
         "Авто",
         "🇩🇪 Германия",
+        "🇩🇪 Германия 2",
+        "🇳🇱 Нидерланды",
+        "🇳🇱 Нидерланды 2",
+        "🇳🇱 Нидерланды 3",
+        "🇳🇱 Нидерланды 4",
+        "🇵🇱 Польша",
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
         "🇷🇴 Румыния",
+        "🇺🇸 США",
         "🇫🇷 Франция",
         "DIRECT"
       ]
