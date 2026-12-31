@@ -30,6 +30,40 @@
     {
       "name": "🇩🇪 Германия 2",
       "type": "vless",
+      "server": "141.98.190.152",
+      "port": 21201,
+      "uuid": "c16d5547-e7f2-4479-b55a-7d81d55ae431",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "ya.ru",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "knJslf4jyJbomd1KAzWV-qRu9mZJJpSAAi7I6kTe4Rs",
+        "short-id": "b291adbf51ad88bf"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇩🇪 Германия 3",
+      "type": "vless",
+      "server": "5.178.87.175",
+      "port": 443,
+      "uuid": "1b7ee703-fa08-4305-8469-ae3e30e61e44",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "pivo.belka.tv",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "xYrThGldKzUkFujlSUe5PZ2wP1_SmiwOaEV6O0190g0",
+        "short-id": "c5f5c3a4dc1ef08c"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇩🇪 Германия 4",
+      "type": "vless",
       "server": "157.22.192.233",
       "port": 443,
       "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
@@ -45,84 +79,54 @@
       "network": "tcp"
     },
     {
-      "name": "🇩🇪 Германия 3",
+      "name": "🇩🇪 Германия 5",
       "type": "vless",
-      "server": "212.109.218.189",
+      "server": "135.106.205.86",
       "port": 443,
-      "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
+      "uuid": "14b6ddeb-70c6-4bec-9419-6ce70201fb63",
       "udp": true,
       "flow": "xtls-rprx-vision",
       "tls": true,
-      "servername": "www.lenovo.com",
+      "servername": "usded.naturalsok.com",
       "client-fingerprint": "firefox",
       "reality-opts": {
-        "public-key": "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE",
-        "short-id": "0c203e78519eb899"
+        "public-key": "o2QVUe8pzKz4IX3Dx5LRqfgd3a54PFiD5Ry7P--xCxQ",
+        "short-id": "ba86eee322fe3e00"
       },
+      "network": "tcp"
+    },
+    {
+      "name": "🇳🇱 Нидерланды",
+      "type": "vless",
+      "server": "77.223.102.80",
+      "port": 443,
+      "uuid": "30a41eeb-ffd4-4c47-ada5-351eef6c773c",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "selek-msk1.gamma-nodes.com",
+      "alpn": [
+        "h2"
+      ],
+      "client-fingerprint": "firefox",
       "network": "tcp"
     },
     {
       "name": "🇷🇺 Россия",
       "type": "vless",
-      "server": "188.68.220.111",
-      "port": 443,
-      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
-      "udp": true,
-      "tls": true,
-      "servername": "ru1.node.aleque.net",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ],
-      "client-fingerprint": "qq",
-      "network": "ws",
-      "ws-opts": {
-        "path": "/rw",
-        "headers": {
-          "Host": "ru1.node.aleque.net"
-        }
-      }
-    },
-    {
-      "name": "🇷🇺 Россия 2",
-      "type": "vless",
       "server": "cdn.playremote.stream",
       "port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
       "udp": true,
+      "packet-encoding": "xudp",
       "tls": true,
       "servername": "cdn.playremote.stream",
-      "alpn": [
-        "http/1.1"
-      ],
       "client-fingerprint": "chrome",
       "network": "ws",
       "ws-opts": {
         "path": "/session-ws",
         "headers": {
           "Host": "cdn.playremote.stream"
-        }
-      }
-    },
-    {
-      "name": "🇺🇸 США",
-      "type": "vless",
-      "server": "37.233.80.106",
-      "port": 443,
-      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
-      "udp": true,
-      "tls": true,
-      "servername": "us.node.aleque-cdn.net",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ],
-      "client-fingerprint": "firefox",
-      "network": "ws",
-      "ws-opts": {
-        "path": "/entry/aleque/us",
-        "headers": {
-          "Host": "us.node.aleque-cdn.net"
         }
       }
     },
@@ -152,9 +156,10 @@
         "🇩🇪 Германия",
         "🇩🇪 Германия 2",
         "🇩🇪 Германия 3",
+        "🇩🇪 Германия 4",
+        "🇩🇪 Германия 5",
+        "🇳🇱 Нидерланды",
         "🇷🇺 Россия",
-        "🇷🇺 Россия 2",
-        "🇺🇸 США",
         "🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -170,9 +175,10 @@
         "🇩🇪 Германия",
         "🇩🇪 Германия 2",
         "🇩🇪 Германия 3",
+        "🇩🇪 Германия 4",
+        "🇩🇪 Германия 5",
+        "🇳🇱 Нидерланды",
         "🇷🇺 Россия",
-        "🇷🇺 Россия 2",
-        "🇺🇸 США",
         "🇫🇷 Франция",
         "DIRECT"
       ]
