@@ -91,29 +91,6 @@
     {
       "type": "vless",
       "tag": "node-003 🇷🇺 Россия",
-      "server": "cdn.playremote.stream",
-      "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.playremote.stream",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/session-ws",
-        "headers": {
-          "Host": "cdn.playremote.stream"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-004 🇷🇺 Россия",
       "server": "95.129.236.176",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -138,22 +115,24 @@
     },
     {
       "type": "vless",
-      "tag": "node-005 🇫🇮 Финляндия",
-      "server": "83.136.233.74",
+      "tag": "node-004 🇷🇺 Россия",
+      "server": "cdn.playremote.stream",
       "server_port": 443,
-      "uuid": "f3023ff3-7a64-4fc5-a0ce-84ed291aaff0",
-      "flow": "xtls-rprx-vision",
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "softpeak.xyz",
+        "server_name": "cdn.playremote.stream",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "QYSRmZfuVbc5iYlaPzSyKk8lLpk_Xe1M8KQiaNGyl0Y",
-          "short_id": "02aa8e07a849d86a"
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "cdn.playremote.stream"
         }
       }
     },
@@ -164,8 +143,7 @@
         "node-001 🇩🇪 Германия",
         "node-002 🇩🇪 Германия",
         "node-003 🇷🇺 Россия",
-        "node-004 🇷🇺 Россия",
-        "node-005 🇫🇮 Финляндия"
+        "node-004 🇷🇺 Россия"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -181,7 +159,6 @@
         "node-002 🇩🇪 Германия",
         "node-003 🇷🇺 Россия",
         "node-004 🇷🇺 Россия",
-        "node-005 🇫🇮 Финляндия",
         "direct"
       ],
       "default": "auto",

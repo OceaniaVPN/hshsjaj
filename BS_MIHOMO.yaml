@@ -47,25 +47,6 @@
     {
       "name": "🇷🇺 Россия",
       "type": "vless",
-      "server": "cdn.playremote.stream",
-      "port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "udp": true,
-      "packet-encoding": "xudp",
-      "tls": true,
-      "servername": "cdn.playremote.stream",
-      "client-fingerprint": "chrome",
-      "network": "ws",
-      "ws-opts": {
-        "path": "/session-ws",
-        "headers": {
-          "Host": "cdn.playremote.stream"
-        }
-      }
-    },
-    {
-      "name": "🇷🇺 Россия 2",
-      "type": "vless",
       "server": "95.129.236.176",
       "port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -85,21 +66,23 @@
       }
     },
     {
-      "name": "🇫🇮 Финляндия",
+      "name": "🇷🇺 Россия 2",
       "type": "vless",
-      "server": "83.136.233.74",
+      "server": "cdn.playremote.stream",
       "port": 443,
-      "uuid": "f3023ff3-7a64-4fc5-a0ce-84ed291aaff0",
+      "uuid": "00000000-0000-0001-0000-000000000000",
       "udp": true,
-      "flow": "xtls-rprx-vision",
+      "packet-encoding": "xudp",
       "tls": true,
-      "servername": "softpeak.xyz",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "QYSRmZfuVbc5iYlaPzSyKk8lLpk_Xe1M8KQiaNGyl0Y",
-        "short-id": "02aa8e07a849d86a"
-      },
-      "network": "tcp"
+      "servername": "cdn.playremote.stream",
+      "client-fingerprint": "chrome",
+      "network": "ws",
+      "ws-opts": {
+        "path": "/session-ws",
+        "headers": {
+          "Host": "cdn.playremote.stream"
+        }
+      }
     }
   ],
   "proxy-groups": [
@@ -110,8 +93,7 @@
         "🇩🇪 Германия",
         "🇩🇪 Германия 2",
         "🇷🇺 Россия",
-        "🇷🇺 Россия 2",
-        "🇫🇮 Финляндия"
+        "🇷🇺 Россия 2"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": 300,
@@ -127,7 +109,6 @@
         "🇩🇪 Германия 2",
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
-        "🇫🇮 Финляндия",
         "DIRECT"
       ]
     }
