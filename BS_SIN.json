@@ -111,7 +111,28 @@
     },
     {
       "type": "vless",
-      "tag": "node-004 🇷🇺 Россия",
+      "tag": "node-004 🇨🇦 Канада",
+      "server": "90.156.213.143",
+      "server_port": 2109,
+      "uuid": "d743c35d-0633-4352-812b-6b2467be2bed",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "59e3e5.relay-edge.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI",
+          "short_id": "11f303a9ff001d7c"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-005 🇷🇺 Россия",
       "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -129,27 +150,6 @@
         "path": "/session-ws",
         "headers": {
           "Host": "cdn.playremote.stream"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-005 🇫🇮 Финляндия",
-      "server": "83.136.233.74",
-      "server_port": 443,
-      "uuid": "f3023ff3-7a64-4fc5-a0ce-84ed291aaff0",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "softpeak.xyz",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "QYSRmZfuVbc5iYlaPzSyKk8lLpk_Xe1M8KQiaNGyl0Y",
-          "short_id": "02aa8e07a849d86a"
         }
       }
     },
@@ -181,8 +181,8 @@
         "node-001 🇩🇪 Германия",
         "node-002 🇩🇪 Германия",
         "node-003 🇩🇪 Германия",
-        "node-004 🇷🇺 Россия",
-        "node-005 🇫🇮 Финляндия",
+        "node-004 🇨🇦 Канада",
+        "node-005 🇷🇺 Россия",
         "node-006 🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -198,8 +198,8 @@
         "node-001 🇩🇪 Германия",
         "node-002 🇩🇪 Германия",
         "node-003 🇩🇪 Германия",
-        "node-004 🇷🇺 Россия",
-        "node-005 🇫🇮 Финляндия",
+        "node-004 🇨🇦 Канада",
+        "node-005 🇷🇺 Россия",
         "node-006 🇫🇷 Франция",
         "direct"
       ],
