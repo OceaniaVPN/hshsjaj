@@ -30,23 +30,6 @@
     {
       "name": "🇩🇪 Германия 2",
       "type": "vless",
-      "server": "157.22.192.233",
-      "port": 443,
-      "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "www.wildberries.ru",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
-        "short-id": "843f1527bf032568"
-      },
-      "network": "tcp"
-    },
-    {
-      "name": "🇩🇪 Германия 3",
-      "type": "vless",
       "server": "212.109.218.189",
       "port": 443,
       "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
@@ -62,23 +45,20 @@
       "network": "tcp"
     },
     {
-      "name": "🇩🇪 Германия 4",
-      "type": "vless",
-      "server": "62.113.98.113",
-      "port": 8443,
-      "uuid": "7140910a-214d-4381-a258-6cee91703f7d",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "e3bf4e19.barboskin.shop",
+      "name": "🇳🇱 Нидерланды",
+      "type": "hysteria2",
+      "server": "185.137.233.132",
+      "port": 36115,
+      "password": "1798749581:ae0a242b-6427-4dca-917c-0a383ba9448b:MiJkfm6CFyxPm5ptyAV5zh_ai4pv5dGFWSJPzto8vGo",
+      "sni": "nl4.lumacache.com",
       "alpn": [
-        "http/1.1"
+        "h3"
       ],
-      "client-fingerprint": "firefox",
-      "network": "tcp"
+      "obfs": "salamander",
+      "obfs-password": "6a8f7e2b80ba0ed722d1fce6fc5192554bbdc8b162e59b0d"
     },
     {
-      "name": "🇳🇱 Нидерланды",
+      "name": "🇳🇱 Нидерланды 2",
       "type": "vless",
       "server": "212.233.97.7",
       "port": 4443,
@@ -95,7 +75,7 @@
       "network": "tcp"
     },
     {
-      "name": "🇳🇱 Нидерланды 2",
+      "name": "🇳🇱 Нидерланды 3",
       "type": "hysteria2",
       "server": "194.61.234.86",
       "port": 39488,
@@ -104,19 +84,6 @@
       "alpn": [
         "h3"
       ]
-    },
-    {
-      "name": "🇳🇱 Нидерланды 3",
-      "type": "hysteria2",
-      "server": "185.137.233.132",
-      "port": 36115,
-      "password": "1798749581:ae0a242b-6427-4dca-917c-0a383ba9448b:MiJkfm6CFyxPm5ptyAV5zh_ai4pv5dGFWSJPzto8vGo",
-      "sni": "nl4.lumacache.com",
-      "alpn": [
-        "h3"
-      ],
-      "obfs": "salamander",
-      "obfs-password": "6a8f7e2b80ba0ed722d1fce6fc5192554bbdc8b162e59b0d"
     },
     {
       "name": "🇷🇺 Россия",
@@ -166,24 +133,24 @@
       "network": "tcp"
     },
     {
-      "name": "🇫🇷 Франция 2",
+      "name": "🇸🇪 Швеция",
       "type": "vless",
-      "server": "45.8.147.155",
+      "server": "edge.dzen-se-1.com",
       "port": 443,
-      "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
+      "uuid": "f10742d5-8660-44aa-a5db-2074c03be851",
       "udp": true,
       "flow": "xtls-rprx-vision",
       "tls": true,
-      "servername": "www.asus.com",
+      "servername": "edge.dzen-se-1.com",
       "client-fingerprint": "firefox",
       "reality-opts": {
-        "public-key": "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA",
-        "short-id": "66b0cc1f14a27ff9"
+        "public-key": "9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg",
+        "short-id": "19aa22f681923dc8"
       },
       "network": "tcp"
     },
     {
-      "name": "🇸🇪 Швеция",
+      "name": "🇸🇪 Швеция 2",
       "type": "vless",
       "server": "83.166.235.220",
       "port": 443,
@@ -203,16 +170,14 @@
       "proxies": [
         "🇩🇪 Германия",
         "🇩🇪 Германия 2",
-        "🇩🇪 Германия 3",
-        "🇩🇪 Германия 4",
         "🇳🇱 Нидерланды",
         "🇳🇱 Нидерланды 2",
         "🇳🇱 Нидерланды 3",
         "🇷🇺 Россия",
         "🇺🇸 США",
         "🇫🇷 Франция",
-        "🇫🇷 Франция 2",
-        "🇸🇪 Швеция"
+        "🇸🇪 Швеция",
+        "🇸🇪 Швеция 2"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": 300,
@@ -226,16 +191,14 @@
         "Авто",
         "🇩🇪 Германия",
         "🇩🇪 Германия 2",
-        "🇩🇪 Германия 3",
-        "🇩🇪 Германия 4",
         "🇳🇱 Нидерланды",
         "🇳🇱 Нидерланды 2",
         "🇳🇱 Нидерланды 3",
         "🇷🇺 Россия",
         "🇺🇸 США",
         "🇫🇷 Франция",
-        "🇫🇷 Франция 2",
         "🇸🇪 Швеция",
+        "🇸🇪 Швеция 2",
         "DIRECT"
       ]
     }
