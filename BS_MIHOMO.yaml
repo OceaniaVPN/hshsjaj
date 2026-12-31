@@ -62,7 +62,40 @@
       "network": "tcp"
     },
     {
+      "name": "🇩🇪 Германия 4",
+      "type": "vless",
+      "server": "62.113.98.113",
+      "port": 8443,
+      "uuid": "7140910a-214d-4381-a258-6cee91703f7d",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "e3bf4e19.barboskin.shop",
+      "alpn": [
+        "http/1.1"
+      ],
+      "client-fingerprint": "firefox",
+      "network": "tcp"
+    },
+    {
       "name": "🇳🇱 Нидерланды",
+      "type": "vless",
+      "server": "212.233.97.7",
+      "port": 4443,
+      "uuid": "cfdece4b-8f92-42ef-a9ff-ccc48dc92125",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "rozetked.me",
+      "client-fingerprint": "edge",
+      "reality-opts": {
+        "public-key": "KDxxzdiYkpaZ6_Z5P6nV-kYQzOaz3VTn92yOi5uZyGc",
+        "short-id": ""
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇳🇱 Нидерланды 2",
       "type": "hysteria2",
       "server": "185.137.233.132",
       "port": 36115,
@@ -76,6 +109,25 @@
     },
     {
       "name": "🇷🇺 Россия",
+      "type": "vless",
+      "server": "cdn.playremote.stream",
+      "port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "udp": true,
+      "packet-encoding": "xudp",
+      "tls": true,
+      "servername": "cdn.playremote.stream",
+      "client-fingerprint": "chrome",
+      "network": "ws",
+      "ws-opts": {
+        "path": "/session-ws",
+        "headers": {
+          "Host": "cdn.playremote.stream"
+        }
+      }
+    },
+    {
+      "name": "🇷🇺 Россия 2",
       "type": "vless",
       "server": "95.129.236.176",
       "port": 443,
@@ -96,21 +148,24 @@
       }
     },
     {
-      "name": "🇷🇺 Россия 2",
+      "name": "🇷🇴 Румыния",
       "type": "vless",
-      "server": "cdn.playremote.stream",
+      "server": "81.163.26.47",
       "port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
+      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
       "udp": true,
-      "packet-encoding": "xudp",
       "tls": true,
-      "servername": "cdn.playremote.stream",
-      "client-fingerprint": "chrome",
+      "servername": "ro.node.aleque-cdn.net",
+      "alpn": [
+        "h2",
+        "http/1.1"
+      ],
+      "client-fingerprint": "firefox",
       "network": "ws",
       "ws-opts": {
-        "path": "/session-ws",
+        "path": "/entry/aleque/ro",
         "headers": {
-          "Host": "cdn.playremote.stream"
+          "Host": "ro.node.aleque-cdn.net"
         }
       }
     },
@@ -128,24 +183,24 @@
       "obfs-password": "edcb17ead27c2d7cb23b77ea296fc8cd775f29a23c407022"
     },
     {
-      "name": "🇫🇷 Франция",
+      "name": "🇫🇮 Финляндия",
       "type": "vless",
-      "server": "141.98.190.152",
-      "port": 21202,
-      "uuid": "67731767-3998-4e3e-9ded-8c7a8cdf0460",
+      "server": "5.101.51.142",
+      "port": 446,
+      "uuid": "cfdece4b-8f92-42ef-a9ff-ccc48dc92125",
       "udp": true,
       "flow": "xtls-rprx-vision",
       "tls": true,
-      "servername": "ya.ru",
-      "client-fingerprint": "firefox",
+      "servername": "fi.noctuservice.work",
+      "client-fingerprint": "edge",
       "reality-opts": {
-        "public-key": "knJslf4jyJbomd1KAzWV-qRu9mZJJpSAAi7I6kTe4Rs",
-        "short-id": "b291adbf51ad88bf"
+        "public-key": "NQ__VnmQm-_2ax7umAngaDDV1ibVg6fY2c5GIVQKxnE",
+        "short-id": ""
       },
       "network": "tcp"
     },
     {
-      "name": "🇫🇷 Франция 2",
+      "name": "🇫🇷 Франция",
       "type": "vless",
       "server": "45.8.147.155",
       "port": 443,
@@ -170,12 +225,15 @@
         "🇩🇪 Германия",
         "🇩🇪 Германия 2",
         "🇩🇪 Германия 3",
+        "🇩🇪 Германия 4",
         "🇳🇱 Нидерланды",
+        "🇳🇱 Нидерланды 2",
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
+        "🇷🇴 Румыния",
         "🇺🇸 США",
-        "🇫🇷 Франция",
-        "🇫🇷 Франция 2"
+        "🇫🇮 Финляндия",
+        "🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": 300,
@@ -190,12 +248,15 @@
         "🇩🇪 Германия",
         "🇩🇪 Германия 2",
         "🇩🇪 Германия 3",
+        "🇩🇪 Германия 4",
         "🇳🇱 Нидерланды",
+        "🇳🇱 Нидерланды 2",
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
+        "🇷🇴 Румыния",
         "🇺🇸 США",
+        "🇫🇮 Финляндия",
         "🇫🇷 Франция",
-        "🇫🇷 Франция 2",
         "DIRECT"
       ]
     }
