@@ -46,19 +46,6 @@
     },
     {
       "name": "🇳🇱 Нидерланды",
-      "type": "hysteria2",
-      "server": "185.137.233.132",
-      "port": 36115,
-      "password": "1798749581:ae0a242b-6427-4dca-917c-0a383ba9448b:MiJkfm6CFyxPm5ptyAV5zh_ai4pv5dGFWSJPzto8vGo",
-      "sni": "nl4.lumacache.com",
-      "alpn": [
-        "h3"
-      ],
-      "obfs": "salamander",
-      "obfs-password": "6a8f7e2b80ba0ed722d1fce6fc5192554bbdc8b162e59b0d"
-    },
-    {
-      "name": "🇳🇱 Нидерланды 2",
       "type": "vless",
       "server": "45.9.41.8",
       "port": 443,
@@ -75,24 +62,7 @@
       "network": "tcp"
     },
     {
-      "name": "🇳🇱 Нидерланды 3",
-      "type": "vless",
-      "server": "104.171.135.229",
-      "port": 443,
-      "uuid": "06ec3898-f952-52a5-8547-51ae1e6f0a62",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "absolute-disaster.org",
-      "client-fingerprint": "random",
-      "reality-opts": {
-        "public-key": "mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0",
-        "short-id": ""
-      },
-      "network": "tcp"
-    },
-    {
-      "name": "🇳🇱 Нидерланды 4",
+      "name": "🇳🇱 Нидерланды 2",
       "type": "hysteria2",
       "server": "194.61.234.86",
       "port": 39488,
@@ -103,22 +73,17 @@
       ]
     },
     {
-      "name": "🇵🇱 Польша",
-      "type": "vless",
-      "server": "109.73.206.127",
-      "port": 31445,
-      "uuid": "c5be3f73-3c92-48ac-8659-aca50fb8824b",
-      "udp": true,
-      "tls": true,
-      "servername": "balancer.fast1984.io",
+      "name": "🇳🇱 Нидерланды 3",
+      "type": "hysteria2",
+      "server": "185.137.233.132",
+      "port": 36115,
+      "password": "1798749581:ae0a242b-6427-4dca-917c-0a383ba9448b:MiJkfm6CFyxPm5ptyAV5zh_ai4pv5dGFWSJPzto8vGo",
+      "sni": "nl4.lumacache.com",
       "alpn": [
-        "h2"
+        "h3"
       ],
-      "client-fingerprint": "ios",
-      "network": "grpc",
-      "grpc-opts": {
-        "grpc-service-name": "reserve-grpc"
-      }
+      "obfs": "salamander",
+      "obfs-password": "6a8f7e2b80ba0ed722d1fce6fc5192554bbdc8b162e59b0d"
     },
     {
       "name": "🇷🇺 Россия",
@@ -183,19 +148,6 @@
       }
     },
     {
-      "name": "🇺🇸 США",
-      "type": "hysteria2",
-      "server": "84.38.185.57",
-      "port": 36101,
-      "password": "1798749581:ae0a242b-6427-4dca-917c-0a383ba9448b:zNO4bfBhfxlldXoTBnVBLDOu8b652rbu35LwpF3tgLs",
-      "sni": "de5.lumacache.com",
-      "alpn": [
-        "h3"
-      ],
-      "obfs": "salamander",
-      "obfs-password": "edcb17ead27c2d7cb23b77ea296fc8cd775f29a23c407022"
-    },
-    {
       "name": "🇫🇷 Франция",
       "type": "vless",
       "server": "45.8.147.155",
@@ -223,12 +175,9 @@
         "🇳🇱 Нидерланды",
         "🇳🇱 Нидерланды 2",
         "🇳🇱 Нидерланды 3",
-        "🇳🇱 Нидерланды 4",
-        "🇵🇱 Польша",
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
         "🇷🇴 Румыния",
-        "🇺🇸 США",
         "🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -246,12 +195,9 @@
         "🇳🇱 Нидерланды",
         "🇳🇱 Нидерланды 2",
         "🇳🇱 Нидерланды 3",
-        "🇳🇱 Нидерланды 4",
-        "🇵🇱 Польша",
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
         "🇷🇴 Румыния",
-        "🇺🇸 США",
         "🇫🇷 Франция",
         "DIRECT"
       ]
