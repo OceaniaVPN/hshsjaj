@@ -48,49 +48,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "node-001 🇩🇪 Германия",
-      "server": "45.8.146.172",
-      "server_port": 443,
-      "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.logitech.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg",
-          "short_id": "f78bf48629ccc913"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-002 🇩🇪 Германия",
-      "server": "157.22.192.233",
-      "server_port": 443,
-      "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.wildberries.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
-          "short_id": "843f1527bf032568"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-003 🇷🇺 Россия",
+      "tag": "node-001 🇷🇺 Россия",
       "server": "95.129.236.176",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -115,7 +73,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-004 🇷🇺 Россия",
+      "tag": "node-002 🇷🇺 Россия",
       "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -137,13 +95,28 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "node-003 🇫🇮 Финляндия",
+      "server": "5.178.85.33",
+      "server_port": 443,
+      "uuid": "17213fe7-767f-40ad-8012-71721994ecd3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "vk.mensnewspaper.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "node-001 🇩🇪 Германия",
-        "node-002 🇩🇪 Германия",
-        "node-003 🇷🇺 Россия",
-        "node-004 🇷🇺 Россия"
+        "node-001 🇷🇺 Россия",
+        "node-002 🇷🇺 Россия",
+        "node-003 🇫🇮 Финляндия"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -155,10 +128,9 @@
       "tag": "proxy",
       "outbounds": [
         "auto",
-        "node-001 🇩🇪 Германия",
-        "node-002 🇩🇪 Германия",
-        "node-003 🇷🇺 Россия",
-        "node-004 🇷🇺 Россия",
+        "node-001 🇷🇺 Россия",
+        "node-002 🇷🇺 Россия",
+        "node-003 🇫🇮 Финляндия",
         "direct"
       ],
       "default": "auto",
