@@ -90,49 +90,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-003 🇩🇪 Германия",
-      "server": "212.109.218.189",
-      "server_port": 443,
-      "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.lenovo.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE",
-          "short_id": "0c203e78519eb899"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-004 🇨🇦 Канада",
-      "server": "90.156.213.143",
-      "server_port": 2109,
-      "uuid": "d743c35d-0633-4352-812b-6b2467be2bed",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "59e3e5.relay-edge.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI",
-          "short_id": "11f303a9ff001d7c"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-005 🇷🇺 Россия",
+      "tag": "node-003 🇷🇺 Россия",
       "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -155,22 +113,47 @@
     },
     {
       "type": "vless",
-      "tag": "node-006 🇫🇷 Франция",
-      "server": "45.8.147.155",
+      "tag": "node-004 🇷🇺 Россия",
+      "server": "95.129.236.176",
       "server_port": 443,
-      "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.playremote.stream",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "cdn.playremote.stream"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-005 🇫🇮 Финляндия",
+      "server": "83.136.233.74",
+      "server_port": 443,
+      "uuid": "f3023ff3-7a64-4fc5-a0ce-84ed291aaff0",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.asus.com",
+        "server_name": "softpeak.xyz",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA",
-          "short_id": "66b0cc1f14a27ff9"
+          "public_key": "QYSRmZfuVbc5iYlaPzSyKk8lLpk_Xe1M8KQiaNGyl0Y",
+          "short_id": "02aa8e07a849d86a"
         }
       }
     },
@@ -180,10 +163,9 @@
       "outbounds": [
         "node-001 🇩🇪 Германия",
         "node-002 🇩🇪 Германия",
-        "node-003 🇩🇪 Германия",
-        "node-004 🇨🇦 Канада",
-        "node-005 🇷🇺 Россия",
-        "node-006 🇫🇷 Франция"
+        "node-003 🇷🇺 Россия",
+        "node-004 🇷🇺 Россия",
+        "node-005 🇫🇮 Финляндия"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -197,10 +179,9 @@
         "auto",
         "node-001 🇩🇪 Германия",
         "node-002 🇩🇪 Германия",
-        "node-003 🇩🇪 Германия",
-        "node-004 🇨🇦 Канада",
-        "node-005 🇷🇺 Россия",
-        "node-006 🇫🇷 Франция",
+        "node-003 🇷🇺 Россия",
+        "node-004 🇷🇺 Россия",
+        "node-005 🇫🇮 Финляндия",
         "direct"
       ],
       "default": "auto",
