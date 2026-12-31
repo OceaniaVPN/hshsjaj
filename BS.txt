@@ -6,7 +6,6 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?flow=xtls-rprx-vision&security=reality&sni=www.logitech.com&fp=firefox&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&sid=f78bf48629ccc913#🇩🇪 Германия
-vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@5.178.87.175:443?flow=xtls-rprx-vision&security=reality&sni=pivo.belka.tv&fp=firefox&pbk=xYrThGldKzUkFujlSUe5PZ2wP1_SmiwOaEV6O0190g0&sid=c5f5c3a4dc1ef08c#🇩🇪 Германия
 vless://235235d8-698d-4d1e-8174-f81d8ec0991d@157.22.192.233:443?flow=xtls-rprx-vision&security=reality&sni=www.wildberries.ru&fp=firefox&pbk=H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI&sid=843f1527bf032568#🇩🇪 Германия
 vless://83c44052-7b61-4b4e-8e23-7f7e27c6ce16@212.109.218.189:443?flow=xtls-rprx-vision&security=reality&sni=www.lenovo.com&fp=firefox&pbk=HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE&sid=0c203e78519eb899#🇩🇪 Германия
 vless://00000000-0000-0001-0000-000000000000@cdn.playremote.stream:443?security=tls&sni=cdn.playremote.stream&fp=chrome&type=ws&path=%2Fsession-ws&host=cdn.playremote.stream&packetEncoding=xudp&encryption=none#🇷🇺 Россия

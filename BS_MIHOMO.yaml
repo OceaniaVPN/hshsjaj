@@ -30,23 +30,6 @@
     {
       "name": "🇩🇪 Германия 2",
       "type": "vless",
-      "server": "5.178.87.175",
-      "port": 443,
-      "uuid": "1b7ee703-fa08-4305-8469-ae3e30e61e44",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "pivo.belka.tv",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "xYrThGldKzUkFujlSUe5PZ2wP1_SmiwOaEV6O0190g0",
-        "short-id": "c5f5c3a4dc1ef08c"
-      },
-      "network": "tcp"
-    },
-    {
-      "name": "🇩🇪 Германия 3",
-      "type": "vless",
       "server": "157.22.192.233",
       "port": 443,
       "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
@@ -62,7 +45,7 @@
       "network": "tcp"
     },
     {
-      "name": "🇩🇪 Германия 4",
+      "name": "🇩🇪 Германия 3",
       "type": "vless",
       "server": "212.109.218.189",
       "port": 443,
@@ -140,7 +123,6 @@
         "🇩🇪 Германия",
         "🇩🇪 Германия 2",
         "🇩🇪 Германия 3",
-        "🇩🇪 Германия 4",
         "🇷🇺 Россия",
         "🇫🇮 Финляндия",
         "🇫🇷 Франция"
@@ -158,7 +140,6 @@
         "🇩🇪 Германия",
         "🇩🇪 Германия 2",
         "🇩🇪 Германия 3",
-        "🇩🇪 Германия 4",
         "🇷🇺 Россия",
         "🇫🇮 Финляндия",
         "🇫🇷 Франция",
