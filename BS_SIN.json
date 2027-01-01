@@ -49,48 +49,27 @@
     {
       "type": "vless",
       "tag": "node-001 🇩🇪 Германия",
-      "server": "45.8.146.172",
+      "server": "157.22.192.233",
       "server_port": 443,
-      "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
+      "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.logitech.com",
+        "server_name": "www.wildberries.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg",
-          "short_id": "f78bf48629ccc913"
+          "public_key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
+          "short_id": "843f1527bf032568"
         }
       }
     },
     {
       "type": "vless",
       "tag": "node-002 🇩🇪 Германия",
-      "server": "cdn577.birtix-vids.net",
-      "server_port": 21311,
-      "uuid": "53da6fa3-4f63-46f1-82de-037084f0f3e1",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "passport.yandex.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "HGCO5edh4RTOcNZD1vrW_rswVJY79J4umyV6Fa8h0yw",
-          "short_id": "bd989ea279a85b8f"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-003 🇩🇪 Германия",
       "server": "212.109.218.189",
       "server_port": 443,
       "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
@@ -111,22 +90,43 @@
     },
     {
       "type": "vless",
-      "tag": "node-004 🇩🇪 Германия",
-      "server": "157.22.192.233",
-      "server_port": 443,
-      "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
+      "tag": "node-003 🇩🇪 Германия",
+      "server": "cdn578.birtix-vids.net",
+      "server_port": 21312,
+      "uuid": "53da6fa3-4f63-46f1-82de-037084f0f3e1",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.wildberries.ru",
+        "server_name": "passport.yandex.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
-          "short_id": "843f1527bf032568"
+          "public_key": "HGCO5edh4RTOcNZD1vrW_rswVJY79J4umyV6Fa8h0yw",
+          "short_id": "bd989ea279a85b8f"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-004 🇩🇪 Германия",
+      "server": "cdn577.birtix-vids.net",
+      "server_port": 21311,
+      "uuid": "53da6fa3-4f63-46f1-82de-037084f0f3e1",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "passport.yandex.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "HGCO5edh4RTOcNZD1vrW_rswVJY79J4umyV6Fa8h0yw",
+          "short_id": "bd989ea279a85b8f"
         }
       }
     },
@@ -153,73 +153,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-006 🇩🇪 Германия",
-      "server": "cdn578.birtix-vids.net",
-      "server_port": 21312,
-      "uuid": "53da6fa3-4f63-46f1-82de-037084f0f3e1",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "passport.yandex.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "HGCO5edh4RTOcNZD1vrW_rswVJY79J4umyV6Fa8h0yw",
-          "short_id": "bd989ea279a85b8f"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-007 🇩🇪 Германия",
-      "server": "194.156.26.13",
-      "server_port": 2083,
-      "uuid": "telegram-chaNNEL-probabblynot",
-      "tls": {
-        "enabled": true,
-        "server_name": "Ovhgermany.faZeleXtremEisreaL.coM",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/@probabblynot",
-        "headers": {
-          "Host": "ovhgermany.fazelextremeisreal.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-008 🇪🇸 Испания",
-      "server": "5.42.106.78",
-      "server_port": 10443,
-      "uuid": "8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "mart.de-popular-cars.bar",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-009 🇷🇺 Россия",
+      "tag": "node-006 🇷🇺 Россия",
       "server": "78.159.250.199",
       "server_port": 443,
       "uuid": "4054fdc2-ee80-4419-8a8e-d937df4719e2",
@@ -240,7 +174,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-010 🇷🇺 Россия",
+      "tag": "node-007 🇷🇺 Россия",
       "server": "95.129.236.176",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -265,7 +199,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-011 🇷🇺 Россия",
+      "tag": "node-008 🇷🇺 Россия",
       "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -288,7 +222,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-012 🇫🇮 Финляндия",
+      "tag": "node-009 🇫🇮 Финляндия",
       "server": "171.22.136.128",
       "server_port": 443,
       "uuid": "ef0f300c-ea10-42e7-9930-ffecfac0e29c",
@@ -315,13 +249,10 @@
         "node-003 🇩🇪 Германия",
         "node-004 🇩🇪 Германия",
         "node-005 🇩🇪 Германия",
-        "node-006 🇩🇪 Германия",
-        "node-007 🇩🇪 Германия",
-        "node-008 🇪🇸 Испания",
-        "node-009 🇷🇺 Россия",
-        "node-010 🇷🇺 Россия",
-        "node-011 🇷🇺 Россия",
-        "node-012 🇫🇮 Финляндия"
+        "node-006 🇷🇺 Россия",
+        "node-007 🇷🇺 Россия",
+        "node-008 🇷🇺 Россия",
+        "node-009 🇫🇮 Финляндия"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -338,13 +269,10 @@
         "node-003 🇩🇪 Германия",
         "node-004 🇩🇪 Германия",
         "node-005 🇩🇪 Германия",
-        "node-006 🇩🇪 Германия",
-        "node-007 🇩🇪 Германия",
-        "node-008 🇪🇸 Испания",
-        "node-009 🇷🇺 Россия",
-        "node-010 🇷🇺 Россия",
-        "node-011 🇷🇺 Россия",
-        "node-012 🇫🇮 Финляндия",
+        "node-006 🇷🇺 Россия",
+        "node-007 🇷🇺 Россия",
+        "node-008 🇷🇺 Россия",
+        "node-009 🇫🇮 Финляндия",
         "direct"
       ],
       "default": "auto",

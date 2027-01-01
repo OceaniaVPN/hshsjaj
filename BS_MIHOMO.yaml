@@ -13,39 +13,22 @@
     {
       "name": "🇩🇪 Германия",
       "type": "vless",
-      "server": "45.8.146.172",
+      "server": "157.22.192.233",
       "port": 443,
-      "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
+      "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
       "udp": true,
       "flow": "xtls-rprx-vision",
       "tls": true,
-      "servername": "www.logitech.com",
+      "servername": "www.wildberries.ru",
       "client-fingerprint": "firefox",
       "reality-opts": {
-        "public-key": "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg",
-        "short-id": "f78bf48629ccc913"
+        "public-key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
+        "short-id": "843f1527bf032568"
       },
       "network": "tcp"
     },
     {
       "name": "🇩🇪 Германия 2",
-      "type": "vless",
-      "server": "cdn577.birtix-vids.net",
-      "port": 21311,
-      "uuid": "53da6fa3-4f63-46f1-82de-037084f0f3e1",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "passport.yandex.ru",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "HGCO5edh4RTOcNZD1vrW_rswVJY79J4umyV6Fa8h0yw",
-        "short-id": "bd989ea279a85b8f"
-      },
-      "network": "tcp"
-    },
-    {
-      "name": "🇩🇪 Германия 3",
       "type": "vless",
       "server": "212.109.218.189",
       "port": 443,
@@ -62,19 +45,36 @@
       "network": "tcp"
     },
     {
-      "name": "🇩🇪 Германия 4",
+      "name": "🇩🇪 Германия 3",
       "type": "vless",
-      "server": "157.22.192.233",
-      "port": 443,
-      "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
+      "server": "cdn578.birtix-vids.net",
+      "port": 21312,
+      "uuid": "53da6fa3-4f63-46f1-82de-037084f0f3e1",
       "udp": true,
       "flow": "xtls-rprx-vision",
       "tls": true,
-      "servername": "www.wildberries.ru",
+      "servername": "passport.yandex.ru",
       "client-fingerprint": "firefox",
       "reality-opts": {
-        "public-key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
-        "short-id": "843f1527bf032568"
+        "public-key": "HGCO5edh4RTOcNZD1vrW_rswVJY79J4umyV6Fa8h0yw",
+        "short-id": "bd989ea279a85b8f"
+      },
+      "network": "tcp"
+    },
+    {
+      "name": "🇩🇪 Германия 4",
+      "type": "vless",
+      "server": "cdn577.birtix-vids.net",
+      "port": 21311,
+      "uuid": "53da6fa3-4f63-46f1-82de-037084f0f3e1",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "passport.yandex.ru",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "HGCO5edh4RTOcNZD1vrW_rswVJY79J4umyV6Fa8h0yw",
+        "short-id": "bd989ea279a85b8f"
       },
       "network": "tcp"
     },
@@ -93,61 +93,6 @@
         "public-key": "HGCO5edh4RTOcNZD1vrW_rswVJY79J4umyV6Fa8h0yw",
         "short-id": "bd989ea279a85b8f"
       },
-      "network": "tcp"
-    },
-    {
-      "name": "🇩🇪 Германия 6",
-      "type": "vless",
-      "server": "cdn578.birtix-vids.net",
-      "port": 21312,
-      "uuid": "53da6fa3-4f63-46f1-82de-037084f0f3e1",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "passport.yandex.ru",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "HGCO5edh4RTOcNZD1vrW_rswVJY79J4umyV6Fa8h0yw",
-        "short-id": "bd989ea279a85b8f"
-      },
-      "network": "tcp"
-    },
-    {
-      "name": "🇩🇪 Германия 7",
-      "type": "vless",
-      "server": "194.156.26.13",
-      "port": 2083,
-      "uuid": "telegram-chaNNEL-probabblynot",
-      "udp": true,
-      "tls": true,
-      "servername": "Ovhgermany.faZeleXtremEisreaL.coM",
-      "alpn": [
-        "http/1.1"
-      ],
-      "client-fingerprint": "chrome",
-      "network": "ws",
-      "ws-opts": {
-        "path": "/@probabblynot",
-        "headers": {
-          "Host": "ovhgermany.fazelextremeisreal.com"
-        }
-      }
-    },
-    {
-      "name": "🇪🇸 Испания",
-      "type": "vless",
-      "server": "5.42.106.78",
-      "port": 10443,
-      "uuid": "8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "mart.de-popular-cars.bar",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ],
-      "client-fingerprint": "firefox",
       "network": "tcp"
     },
     {
@@ -234,9 +179,6 @@
         "🇩🇪 Германия 3",
         "🇩🇪 Германия 4",
         "🇩🇪 Германия 5",
-        "🇩🇪 Германия 6",
-        "🇩🇪 Германия 7",
-        "🇪🇸 Испания",
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
         "🇷🇺 Россия 3",
@@ -257,9 +199,6 @@
         "🇩🇪 Германия 3",
         "🇩🇪 Германия 4",
         "🇩🇪 Германия 5",
-        "🇩🇪 Германия 6",
-        "🇩🇪 Германия 7",
-        "🇪🇸 Испания",
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
         "🇷🇺 Россия 3",
