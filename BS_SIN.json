@@ -49,80 +49,76 @@
     {
       "type": "vless",
       "tag": "node-001 🇩🇪 Германия",
-      "server": "212.109.218.189",
+      "server": "78.159.240.192",
       "server_port": 443,
-      "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
+      "uuid": "4054fdc2-ee80-4419-8a8e-d937df4719e2",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.lenovo.com",
+        "server_name": "free.nalumi.site",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE",
-          "short_id": "0c203e78519eb899"
+          "public_key": "drY21DHNOr6ezJLA2B10mzTExeJ9-gVBfTBNLwVBtWI",
+          "short_id": ""
         }
       }
     },
     {
       "type": "vless",
-      "tag": "node-002 🇩🇪 Германия",
-      "server": "157.22.192.233",
+      "tag": "node-002 🇳🇱 Нидерланды",
+      "server": "78.159.250.199",
       "server_port": 443,
-      "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
+      "uuid": "4054fdc2-ee80-4419-8a8e-d937df4719e2",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.wildberries.ru",
+        "server_name": "free.nalumi.site",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
-          "short_id": "843f1527bf032568"
+          "public_key": "drY21DHNOr6ezJLA2B10mzTExeJ9-gVBfTBNLwVBtWI",
+          "short_id": ""
         }
       }
     },
     {
       "type": "vless",
       "tag": "node-003 🇳🇱 Нидерланды",
-      "server": "81.163.22.118",
+      "server": "201.51.11.65",
       "server_port": 443,
-      "uuid": "aad8f18e-9ec8-42a7-8b9b-738b22ac9e18",
+      "uuid": "1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "get.videostreamer.ru",
+        "server_name": "absolute-disaster.org",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "r3YuHAE5GxO2URYSEJGfOmS8gB2alPns-dKg1vFp1So",
-          "short_id": "cce3fa8e19a5df"
+          "public_key": "GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8",
+          "short_id": ""
         }
-      },
-      "transport": {
-        "type": "grpc"
       }
     },
     {
       "type": "vless",
       "tag": "node-004 🇷🇺 Россия",
-      "server": "95.129.236.176",
+      "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
+      "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
         "server_name": "cdn.playremote.stream",
-        "alpn": [
-          "http/1.1"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -139,13 +135,15 @@
     {
       "type": "vless",
       "tag": "node-005 🇷🇺 Россия",
-      "server": "cdn.playremote.stream",
+      "server": "95.129.236.176",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
-      "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
         "server_name": "cdn.playremote.stream",
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -183,15 +181,37 @@
     },
     {
       "type": "vless",
-      "tag": "node-007 🇫🇮 Финляндия",
-      "server": "168.113.142.117",
-      "server_port": 80,
-      "uuid": "8ebd4fc0-ec85-4785-94cc-ce000378f94a",
+      "tag": "node-007 🇺🇸 США",
+      "server": "87.228.92.119",
+      "server_port": 39156,
+      "uuid": "bf6acab3-43b1-4bd2-b96f-3033076d3c67",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.juk.su",
+        "server_name": "271406t.us6.brisbyne.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "-KBzt9ibCbViMEiRz52IkmCdOzH1FPK8rNcH7gtuYQ4",
+          "short_id": "692d9ed6155c3a47"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-008 🇺🇸 США",
+      "server": "37.233.80.106",
+      "server_port": 443,
+      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
+      "tls": {
+        "enabled": true,
+        "server_name": "us.node.aleque-cdn.net",
         "alpn": [
-          "h2"
+          "h2",
+          "http/1.1"
         ],
         "utls": {
           "enabled": true,
@@ -199,73 +219,73 @@
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-008 🇫🇮 Финляндия",
-      "server": "85.192.34.9",
-      "server_port": 443,
-      "uuid": "1a1d0c59-47d3-45d8-8a25-f1d5db926019",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cur-hetz1.lunarcheck.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4",
-          "short_id": "abcd1234"
+        "type": "ws",
+        "path": "/entry/aleque/us",
+        "headers": {
+          "Host": "us.node.aleque-cdn.net"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "node-009 🇫🇷 Франция",
-      "server": "45.8.147.155",
+      "tag": "node-009 🇫🇮 Финляндия",
+      "server": "171.22.136.128",
       "server_port": 443,
-      "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
-      "flow": "xtls-rprx-vision",
+      "uuid": "ef0f300c-ea10-42e7-9930-ffecfac0e29c",
       "tls": {
         "enabled": true,
-        "server_name": "www.asus.com",
+        "server_name": "compass.kedrnet-01.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA",
-          "short_id": "66b0cc1f14a27ff9"
+          "public_key": "mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc",
+          "short_id": "6b9382aaa187f69a"
         }
       }
     },
     {
       "type": "vless",
       "tag": "node-010 🇸🇪 Швеция",
-      "server": "185.147.26.218",
+      "server": "188.68.220.238",
       "server_port": 443,
-      "uuid": "c22ecca7-0edd-558d-9c87-185d2f6582f1",
+      "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "id.vk.com",
+        "server_name": "tea-notes.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do",
+          "short_id": "9b4763fb945788d6"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-011 🇸🇪 Швеция",
+      "server": "45.131.41.209",
+      "server_port": 443,
+      "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "park-notes.online",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "jgFG50Yuw5A-La-S54Sge3vnkF3N0GVH6ZDXg15CbHg",
-          "short_id": "58a148ca1ae650b1"
+          "public_key": "0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE",
+          "short_id": "468c24cd9125cb78"
         }
-      },
-      "transport": {
-        "type": "grpc"
       }
     },
     {
@@ -273,15 +293,16 @@
       "tag": "auto",
       "outbounds": [
         "node-001 🇩🇪 Германия",
-        "node-002 🇩🇪 Германия",
+        "node-002 🇳🇱 Нидерланды",
         "node-003 🇳🇱 Нидерланды",
         "node-004 🇷🇺 Россия",
         "node-005 🇷🇺 Россия",
         "node-006 🇸🇦 Саудовская Аравия",
-        "node-007 🇫🇮 Финляндия",
-        "node-008 🇫🇮 Финляндия",
-        "node-009 🇫🇷 Франция",
-        "node-010 🇸🇪 Швеция"
+        "node-007 🇺🇸 США",
+        "node-008 🇺🇸 США",
+        "node-009 🇫🇮 Финляндия",
+        "node-010 🇸🇪 Швеция",
+        "node-011 🇸🇪 Швеция"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -294,15 +315,16 @@
       "outbounds": [
         "auto",
         "node-001 🇩🇪 Германия",
-        "node-002 🇩🇪 Германия",
+        "node-002 🇳🇱 Нидерланды",
         "node-003 🇳🇱 Нидерланды",
         "node-004 🇷🇺 Россия",
         "node-005 🇷🇺 Россия",
         "node-006 🇸🇦 Саудовская Аравия",
-        "node-007 🇫🇮 Финляндия",
-        "node-008 🇫🇮 Финляндия",
-        "node-009 🇫🇷 Франция",
+        "node-007 🇺🇸 США",
+        "node-008 🇺🇸 США",
+        "node-009 🇫🇮 Финляндия",
         "node-010 🇸🇪 Швеция",
+        "node-011 🇸🇪 Швеция",
         "direct"
       ],
       "default": "auto",
