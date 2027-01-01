@@ -133,27 +133,6 @@
     {
       "type": "vless",
       "tag": "node-005 🇳🇱 Нидерланды",
-      "server": "72.56.4.84",
-      "server_port": 443,
-      "uuid": "1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "absolute-disaster.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Im1i3eUtm7uDxUOA0rNWef9bILxsBvK_ElfejZTpQW0",
-          "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-006 🇳🇱 Нидерланды",
       "server": "81.163.22.118",
       "server_port": 443,
       "uuid": "aad8f18e-9ec8-42a7-8b9b-738b22ac9e18",
@@ -176,49 +155,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-007 🇵🇱 Польша",
-      "server": "83.222.27.108",
-      "server_port": 443,
-      "uuid": "1faa4667-7abe-4c8a-a53c-b71a783307f1",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "peterhof.onezone.gripe",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "AA98ikoyCR5_ON5Des48HtNrBpKmtCJSCOqi87e6egs",
-          "short_id": "79822f4e6eb64e0e"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-008 🇷🇺 Россия",
-      "server": "72.56.11.183",
-      "server_port": 2066,
-      "uuid": "008a610f-71bd-4e5c-b5c8-a4ca39eca542",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "kLCwYNBhCg68BQah9El1lNg6GQ7-7Y7xfTtIs6MiTEg",
-          "short_id": "1b2a3f"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-009 🇷🇺 Россия",
+      "tag": "node-006 🇷🇺 Россия",
       "server": "95.129.236.176",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -243,7 +180,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-010 🇷🇺 Россия",
+      "tag": "node-007 🇷🇺 Россия",
       "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -266,28 +203,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-011 🇫🇮 Финляндия",
-      "server": "85.193.94.110",
-      "server_port": 443,
-      "uuid": "1faa4667-7abe-4c8a-a53c-b71a783307f1",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "middleware-server-hel.pixelserve.xyz",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Jua_2LJ0AUo6ImBKHM59fOwpJrHdmmKmCDB5uDkJeAg",
-          "short_id": "5b1edc1cc824ba28"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-012 🇫🇮 Финляндия",
+      "tag": "node-008 🇫🇮 Финляндия",
       "server": "85.192.34.9",
       "server_port": 443,
       "uuid": "1a1d0c59-47d3-45d8-8a25-f1d5db926019",
@@ -308,7 +224,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-013 🇫🇷 Франция",
+      "tag": "node-009 🇫🇷 Франция",
       "server": "45.8.147.155",
       "server_port": 443,
       "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
@@ -336,14 +252,10 @@
         "node-003 🇩🇪 Германия",
         "node-004 🇩🇪 Германия",
         "node-005 🇳🇱 Нидерланды",
-        "node-006 🇳🇱 Нидерланды",
-        "node-007 🇵🇱 Польша",
-        "node-008 🇷🇺 Россия",
-        "node-009 🇷🇺 Россия",
-        "node-010 🇷🇺 Россия",
-        "node-011 🇫🇮 Финляндия",
-        "node-012 🇫🇮 Финляндия",
-        "node-013 🇫🇷 Франция"
+        "node-006 🇷🇺 Россия",
+        "node-007 🇷🇺 Россия",
+        "node-008 🇫🇮 Финляндия",
+        "node-009 🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -360,14 +272,10 @@
         "node-003 🇩🇪 Германия",
         "node-004 🇩🇪 Германия",
         "node-005 🇳🇱 Нидерланды",
-        "node-006 🇳🇱 Нидерланды",
-        "node-007 🇵🇱 Польша",
-        "node-008 🇷🇺 Россия",
-        "node-009 🇷🇺 Россия",
-        "node-010 🇷🇺 Россия",
-        "node-011 🇫🇮 Финляндия",
-        "node-012 🇫🇮 Финляндия",
-        "node-013 🇫🇷 Франция",
+        "node-006 🇷🇺 Россия",
+        "node-007 🇷🇺 Россия",
+        "node-008 🇫🇮 Финляндия",
+        "node-009 🇫🇷 Франция",
         "direct"
       ],
       "default": "auto",
