@@ -48,22 +48,20 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "node-001 🇬🇧 Великобритания",
-      "server": "92.53.64.180",
-      "server_port": 443,
-      "uuid": "9bd46712-b3ff-4345-93a6-ba7a7c1965e1",
+      "tag": "node-001 🇩🇪 Германия",
+      "server": "62.113.98.113",
+      "server_port": 8443,
+      "uuid": "7140910a-214d-4381-a258-6cee91703f7d",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "discard.dendi.top",
+        "server_name": "e3bf4e19.barboskin.shop",
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "1nH16i9FqfToTlOuJ_XEJnDHmtd3AbZ8vdARpONs2Fg",
-          "short_id": "bc609efa3b2d052f"
         }
       }
     },
@@ -91,6 +89,27 @@
     {
       "type": "vless",
       "tag": "node-003 🇩🇪 Германия",
+      "server": "157.22.192.233",
+      "server_port": 443,
+      "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.wildberries.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
+          "short_id": "843f1527bf032568"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-004 🇩🇪 Германия",
       "server": "212.109.218.189",
       "server_port": 443,
       "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
@@ -111,7 +130,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-004 🇳🇱 Нидерланды",
+      "tag": "node-005 🇳🇱 Нидерланды",
       "server": "168.113.187.116",
       "server_port": 443,
       "uuid": "ecf65acd-ea72-0002-be5f-cd23afb2722f",
@@ -130,7 +149,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-005 🇳🇱 Нидерланды",
+      "tag": "node-006 🇳🇱 Нидерланды",
       "server": "31.177.111.173",
       "server_port": 443,
       "uuid": "98582180-51b5-4d51-88c7-a6b56ad9217c",
@@ -150,27 +169,6 @@
         "path": "/2deee175bc8715b3ws",
         "headers": {
           "Host": "sigmacaspi.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-006 🇳🇱 Нидерланды",
-      "server": "sub-edge-08-1g.xrent.cloud",
-      "server_port": 10488,
-      "uuid": "5c6adb19-62ea-4ff5-bf94-d10c6c03802e",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ligastavok.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10",
-          "short_id": "f28145401b4f633a"
         }
       }
     },
@@ -270,10 +268,10 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "node-001 🇬🇧 Великобритания",
+        "node-001 🇩🇪 Германия",
         "node-002 🇩🇪 Германия",
         "node-003 🇩🇪 Германия",
-        "node-004 🇳🇱 Нидерланды",
+        "node-004 🇩🇪 Германия",
         "node-005 🇳🇱 Нидерланды",
         "node-006 🇳🇱 Нидерланды",
         "node-007 🇷🇺 Россия",
@@ -291,10 +289,10 @@
       "tag": "proxy",
       "outbounds": [
         "auto",
-        "node-001 🇬🇧 Великобритания",
+        "node-001 🇩🇪 Германия",
         "node-002 🇩🇪 Германия",
         "node-003 🇩🇪 Германия",
-        "node-004 🇳🇱 Нидерланды",
+        "node-004 🇩🇪 Германия",
         "node-005 🇳🇱 Нидерланды",
         "node-006 🇳🇱 Нидерланды",
         "node-007 🇷🇺 Россия",
