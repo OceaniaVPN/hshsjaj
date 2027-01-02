@@ -156,21 +156,21 @@
     {
       "type": "vless",
       "tag": "node-006 🇷🇺 Россия",
-      "server": "5.178.85.134",
+      "server": "78.159.250.199",
       "server_port": 443,
-      "uuid": "b219ab9a-60c9-4a9f-8797-d062f4a5ef45",
+      "uuid": "4054fdc2-ee80-4419-8a8e-d937df4719e2",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "crank.kachow.ink",
+        "server_name": "free.nalumi.site",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ",
-          "short_id": "5c12900f3fc5d9ee"
+          "public_key": "drY21DHNOr6ezJLA2B10mzTExeJ9-gVBfTBNLwVBtWI",
+          "short_id": ""
         }
       }
     },
@@ -202,6 +202,27 @@
     {
       "type": "vless",
       "tag": "node-008 🇷🇺 Россия",
+      "server": "5.178.85.134",
+      "server_port": 443,
+      "uuid": "b219ab9a-60c9-4a9f-8797-d062f4a5ef45",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "crank.kachow.ink",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ",
+          "short_id": "5c12900f3fc5d9ee"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-009 🇷🇺 Россия",
       "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -224,7 +245,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-009 🇫🇷 Франция",
+      "tag": "node-010 🇫🇷 Франция",
       "server": "45.8.147.155",
       "server_port": 443,
       "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
@@ -255,7 +276,8 @@
         "node-006 🇷🇺 Россия",
         "node-007 🇷🇺 Россия",
         "node-008 🇷🇺 Россия",
-        "node-009 🇫🇷 Франция"
+        "node-009 🇷🇺 Россия",
+        "node-010 🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -275,7 +297,8 @@
         "node-006 🇷🇺 Россия",
         "node-007 🇷🇺 Россия",
         "node-008 🇷🇺 Россия",
-        "node-009 🇫🇷 Франция",
+        "node-009 🇷🇺 Россия",
+        "node-010 🇫🇷 Франция",
         "direct"
       ],
       "default": "auto",
