@@ -157,23 +157,6 @@
       }
     },
     {
-      "name": "🇷🇺 Россия 3",
-      "type": "vless",
-      "server": "5.178.85.134",
-      "port": 443,
-      "uuid": "b219ab9a-60c9-4a9f-8797-d062f4a5ef45",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "crank.kachow.ink",
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ",
-        "short-id": "5c12900f3fc5d9ee"
-      },
-      "network": "tcp"
-    },
-    {
       "name": "🇫🇷 Франция",
       "type": "vless",
       "server": "45.8.147.155",
@@ -204,7 +187,6 @@
         "🇳🇱 Нидерланды 2",
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
-        "🇷🇺 Россия 3",
         "🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -225,7 +207,6 @@
         "🇳🇱 Нидерланды 2",
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
-        "🇷🇺 Россия 3",
         "🇫🇷 Франция",
         "DIRECT"
       ]
