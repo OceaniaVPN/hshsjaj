@@ -49,73 +49,50 @@
     {
       "type": "vless",
       "tag": "node-001 🇩🇪 Германия",
-      "server": "45.8.146.172",
+      "server": "157.22.192.233",
       "server_port": 443,
-      "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
+      "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.logitech.com",
+        "server_name": "www.wildberries.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg",
-          "short_id": "f78bf48629ccc913"
+          "public_key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
+          "short_id": "843f1527bf032568"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "node-002 🇩🇪 Германия",
-      "server": "212.109.218.189",
+      "tag": "node-002 🇷🇺 Россия",
+      "server": "cdn.playremote.stream",
       "server_port": 443,
-      "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
-      "flow": "xtls-rprx-vision",
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "www.lenovo.com",
+        "server_name": "cdn.playremote.stream",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE",
-          "short_id": "0c203e78519eb899"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-003 🇹🇭 Таиланд",
-      "server": "185.31.41.13",
-      "server_port": 443,
-      "uuid": "a1b2c3d4-7710-4e11-8a11-111111111205",
-      "tls": {
-        "enabled": true,
-        "server_name": "thelastvpn.alwaysdata.net",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
         "type": "ws",
-        "path": "/9e22c3d62b2a",
+        "path": "/session-ws",
         "headers": {
-          "Host": "thelastvpn.alwaysdata.net"
+          "Host": "cdn.playremote.stream"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "node-004 🇫🇷 Франция",
+      "tag": "node-003 🇫🇷 Франция",
       "server": "45.8.147.155",
       "server_port": 443,
       "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
@@ -139,9 +116,8 @@
       "tag": "auto",
       "outbounds": [
         "node-001 🇩🇪 Германия",
-        "node-002 🇩🇪 Германия",
-        "node-003 🇹🇭 Таиланд",
-        "node-004 🇫🇷 Франция"
+        "node-002 🇷🇺 Россия",
+        "node-003 🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -154,9 +130,8 @@
       "outbounds": [
         "auto",
         "node-001 🇩🇪 Германия",
-        "node-002 🇩🇪 Германия",
-        "node-003 🇹🇭 Таиланд",
-        "node-004 🇫🇷 Франция",
+        "node-002 🇷🇺 Россия",
+        "node-003 🇫🇷 Франция",
         "direct"
       ],
       "default": "auto",
