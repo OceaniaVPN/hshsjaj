@@ -11,6 +11,23 @@
   },
   "proxies": [
     {
+      "name": "🇩🇪 Германия",
+      "type": "vless",
+      "server": "157.22.192.233",
+      "port": 443,
+      "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "www.wildberries.ru",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
+        "short-id": "843f1527bf032568"
+      },
+      "network": "tcp"
+    },
+    {
       "name": "🇪🇸 Испания",
       "type": "vless",
       "server": "5.42.106.78",
@@ -68,43 +85,21 @@
       }
     },
     {
-      "name": "🇺🇸 США",
+      "name": "🇫🇷 Франция",
       "type": "vless",
-      "server": "87.228.92.119",
-      "port": 39156,
-      "uuid": "bf6acab3-43b1-4bd2-b96f-3033076d3c67",
+      "server": "45.8.147.155",
+      "port": 443,
+      "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
       "udp": true,
       "flow": "xtls-rprx-vision",
       "tls": true,
-      "servername": "271406t.us6.brisbyne.shop",
+      "servername": "www.asus.com",
       "client-fingerprint": "firefox",
       "reality-opts": {
-        "public-key": "-KBzt9ibCbViMEiRz52IkmCdOzH1FPK8rNcH7gtuYQ4",
-        "short-id": "692d9ed6155c3a47"
+        "public-key": "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA",
+        "short-id": "66b0cc1f14a27ff9"
       },
       "network": "tcp"
-    },
-    {
-      "name": "🇺🇸 США 2",
-      "type": "vless",
-      "server": "37.233.80.106",
-      "port": 443,
-      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
-      "udp": true,
-      "tls": true,
-      "servername": "us.node.aleque-cdn.net",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ],
-      "client-fingerprint": "firefox",
-      "network": "ws",
-      "ws-opts": {
-        "path": "/entry/aleque/us",
-        "headers": {
-          "Host": "us.node.aleque-cdn.net"
-        }
-      }
     },
     {
       "name": "🇪🇪 Эстония",
@@ -129,11 +124,11 @@
       "name": "Авто",
       "type": "url-test",
       "proxies": [
+        "🇩🇪 Германия",
         "🇪🇸 Испания",
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
-        "🇺🇸 США",
-        "🇺🇸 США 2",
+        "🇫🇷 Франция",
         "🇪🇪 Эстония"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -146,11 +141,11 @@
       "type": "select",
       "proxies": [
         "Авто",
+        "🇩🇪 Германия",
         "🇪🇸 Испания",
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
-        "🇺🇸 США",
-        "🇺🇸 США 2",
+        "🇫🇷 Франция",
         "🇪🇪 Эстония",
         "DIRECT"
       ]
