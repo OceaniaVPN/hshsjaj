@@ -85,6 +85,28 @@
       "network": "tcp"
     },
     {
+      "name": "🇺🇸 США 2",
+      "type": "vless",
+      "server": "37.233.80.106",
+      "port": 443,
+      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
+      "udp": true,
+      "tls": true,
+      "servername": "us.node.aleque-cdn.net",
+      "alpn": [
+        "h2",
+        "http/1.1"
+      ],
+      "client-fingerprint": "firefox",
+      "network": "ws",
+      "ws-opts": {
+        "path": "/entry/aleque/us",
+        "headers": {
+          "Host": "us.node.aleque-cdn.net"
+        }
+      }
+    },
+    {
       "name": "🇪🇪 Эстония",
       "type": "vless",
       "server": "45.147.177.81",
@@ -111,6 +133,7 @@
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
         "🇺🇸 США",
+        "🇺🇸 США 2",
         "🇪🇪 Эстония"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -127,6 +150,7 @@
         "🇷🇺 Россия",
         "🇷🇺 Россия 2",
         "🇺🇸 США",
+        "🇺🇸 США 2",
         "🇪🇪 Эстония",
         "DIRECT"
       ]
