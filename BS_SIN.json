@@ -49,109 +49,126 @@
     {
       "type": "vless",
       "tag": "node-001 🇩🇪 Германия",
-      "server": "185.22.235.213",
+      "server": "45.8.146.172",
       "server_port": 443,
-      "uuid": "0d86d510-382f-4f0b-8959-5b03ffbb82de",
+      "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "ru-ihc1-2.luma-node.com",
+        "server_name": "www.logitech.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "4389k1cxXKIfIjQJ3a5LjKx_nixymqQ4smXsLgr_hlw",
-          "short_id": "5c6c047dbd990bc4"
+          "public_key": "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg",
+          "short_id": "f78bf48629ccc913"
         }
       }
     },
     {
       "type": "vless",
       "tag": "node-002 🇩🇪 Германия",
-      "server": "5.178.85.230",
+      "server": "157.22.192.233",
       "server_port": 443,
-      "uuid": "92b4a249-a9f7-4686-9525-3839684af884",
+      "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "bs04.autorsm.pro",
+        "server_name": "www.wildberries.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "yI5xAICzP31u-BxKQemgzSTT6hLJWj4GTfhjnS1YZQ0",
-          "short_id": "adb42a2d34ccb5fa"
+          "public_key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
+          "short_id": "843f1527bf032568"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "node-003 🇷🇺 Россия",
-      "server": "cdn.playremote.stream",
+      "tag": "node-003 🇩🇪 Германия",
+      "server": "212.109.218.189",
       "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.playremote.stream",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/session-ws",
-        "headers": {
-          "Host": "cdn.playremote.stream"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-004 🇷🇺 Россия",
-      "server": "5.178.85.134",
-      "server_port": 443,
-      "uuid": "b219ab9a-60c9-4a9f-8797-d062f4a5ef45",
+      "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "crank.kachow.ink",
+        "server_name": "www.lenovo.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ",
-          "short_id": "5c12900f3fc5d9ee"
+          "public_key": "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE",
+          "short_id": "0c203e78519eb899"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "node-005 🇸🇪 Швеция",
-      "server": "45.131.41.209",
+      "tag": "node-004 🇳🇱 Нидерланды",
+      "server": "72.56.4.84",
       "server_port": 443,
-      "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
+      "uuid": "1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "park-notes.online",
+        "server_name": "absolute-disaster.org",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE",
-          "short_id": "468c24cd9125cb78"
+          "public_key": "Im1i3eUtm7uDxUOA0rNWef9bILxsBvK_ElfejZTpQW0",
+          "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-005 🇷🇺 Россия",
+      "server": "78.159.240.192",
+      "server_port": 443,
+      "uuid": "4054fdc2-ee80-4419-8a8e-d937df4719e2",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "free.nalumi.site",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "drY21DHNOr6ezJLA2B10mzTExeJ9-gVBfTBNLwVBtWI",
+          "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-006 🇫🇷 Франция",
+      "server": "45.8.147.155",
+      "server_port": 443,
+      "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.asus.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA",
+          "short_id": "66b0cc1f14a27ff9"
         }
       }
     },
@@ -161,9 +178,10 @@
       "outbounds": [
         "node-001 🇩🇪 Германия",
         "node-002 🇩🇪 Германия",
-        "node-003 🇷🇺 Россия",
-        "node-004 🇷🇺 Россия",
-        "node-005 🇸🇪 Швеция"
+        "node-003 🇩🇪 Германия",
+        "node-004 🇳🇱 Нидерланды",
+        "node-005 🇷🇺 Россия",
+        "node-006 🇫🇷 Франция"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -177,9 +195,10 @@
         "auto",
         "node-001 🇩🇪 Германия",
         "node-002 🇩🇪 Германия",
-        "node-003 🇷🇺 Россия",
-        "node-004 🇷🇺 Россия",
-        "node-005 🇸🇪 Швеция",
+        "node-003 🇩🇪 Германия",
+        "node-004 🇳🇱 Нидерланды",
+        "node-005 🇷🇺 Россия",
+        "node-006 🇫🇷 Франция",
         "direct"
       ],
       "default": "auto",
